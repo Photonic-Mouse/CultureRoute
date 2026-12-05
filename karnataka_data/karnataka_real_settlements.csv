@@ -1,0 +1,53 @@
+settlement_id,name,name_lower,local_names_json,state,district,sub_district,settlement_type,latitude,longitude,source_name,source_url,source_record_id,extract_date
+UNLOC:IN:AKM,Adakamaranahalli,adakamaranahalli,{},Karnataka,,,town,13.066667,77.433333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,AKM,2026-01-01
+SETTLE:IN:AIH,Aihole,aihole,"{""kn"": ""ಐಹೊಳೆ""}",Karnataka,Bagalkot,Hungund,village,16.0194,75.8821,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:AIH,2026-01-01
+SETTLE:IN:ANG,Anegundi,anegundi,"{""kn"": ""ಆನೆಗುಂದಿ""}",Karnataka,Koppal,Gangavathi,village,15.3524,76.4952,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:ANG,2026-01-01
+UNLOC:IN:DLH,Apllp Sez/Bangalore,apllp sez/bangalore,{},Karnataka,,,town,12.883333,77.616667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,DLH,2026-01-01
+UNLOC:IN:BBM,Badami,badami,{},Karnataka,,,town,15.916667,75.683333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BBM,2026-01-01
+SETTLE:IN:BBM,Badami,badami,"{""kn"": ""ಬಾದಾಮಿ"", ""hi"": ""बादामी""}",Karnataka,Bagalkot,Badami,town,15.9189,75.6842,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:BBM,2026-01-01
+UNLOC:IN:BLR,Bangalore,bangalore,{},Karnataka,,,town,12.983333,77.583333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BLR,2026-01-01
+UNLOC:IN:BPT,Bangarapet,bangarapet,{},Karnataka,,,town,12.983333,78.183333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BPT,2026-01-01
+UNLOC:IN:KJR,Bbrel Sez/Kundalahalli,bbrel sez/kundalahalli,{},Karnataka,,,town,13.05,77.683333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KJR,2026-01-01
+UNLOC:IN:KJM,Bd Sez/Bangalore,bd sez/bangalore,{},Karnataka,,,town,12.85,77.633333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KJM,2026-01-01
+UNLOC:IN:BJP,Bijapur,bijapur,{},Karnataka,,,town,16.833333,75.7,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BJP,2026-01-01
+UNLOC:IN:SBC,Biocon-SEZ/Bangalore,biocon-sez/bangalore,{},Karnataka,,,town,12.983333,77.583333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,SBC,2026-01-01
+UNLOC:IN:DHW,Dharwad,dharwad,{},Karnataka,,,town,15.466667,75.016667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,DHW,2026-01-01
+UNLOC:IN:HEB,GOCL SEZ/Bangalore,gocl sez/bangalore,{},Karnataka,,,town,12.983333,77.583333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HEB,2026-01-01
+SETTLE:IN:GGV,Gangavathi,gangavathi,"{""kn"": ""ಗಂಗಾವತಿ""}",Karnataka,Koppal,Gangavathi,town,15.43,76.53,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:GGV,2026-01-01
+UNLOC:IN:GBA,Gulbarga,gulbarga,{},Karnataka,,,town,17.333333,76.833333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,GBA,2026-01-01
+UNLOC:IN:HAS,Hassan,hassan,{},Karnataka,,,town,13.0,76.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HAS,2026-01-01
+UNLOC:IN:HPT,Hospet,hospet,{},Karnataka,,,town,15.266667,76.4,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HPT,2026-01-01
+UNLOC:IN:HSR,Hosur,hosur,{},Karnataka,,,town,12.716667,77.816667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HSR,2026-01-01
+UNLOC:IN:DWR,Il Sez/Hubli,il sez/hubli,{},Karnataka,,,town,15.333333,75.116667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,DWR,2026-01-01
+UNLOC:IN:HLE,Infosys Electronic City Sez/Begur Hobli,infosys electronic city sez/begur hobli,{},Karnataka,,,town,11.933333,76.683333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HLE,2026-01-01
+UNLOC:IN:WFT,Itpl Sezii/Whitefield,itpl sezii/whitefield,{},Karnataka,,,town,12.966667,77.75,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,WFT,2026-01-01
+UNLOC:IN:KKP,Kanakapura,kanakapura,{},Karnataka,,,town,12.55,77.416667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KKP,2026-01-01
+UNLOC:IN:MAB,Kanara,kanara,{},Karnataka,,,town,14.0,75.0,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MAB,2026-01-01
+UNLOC:IN:BNC,Kbits-SEZ/Bangalore,kbits-sez/bangalore,{},Karnataka,,,town,12.983333,77.583333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BNC,2026-01-01
+UNLOC:IN:HSF,Kiadbfp-SEZ/Hassan,kiadbfp-sez/hassan,{},Karnataka,,,town,13.0,76.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HSF,2026-01-01
+UNLOC:IN:HSP,Kiadbp-SEZ/Hassan,kiadbp-sez/hassan,{},Karnataka,,,town,13.0,76.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HSP,2026-01-01
+UNLOC:IN:HST,Kiadbt-SEZ/Hassan,kiadbt-sez/hassan,{},Karnataka,,,town,13.0,76.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HST,2026-01-01
+UNLOC:IN:KLR,Kolar,kolar,{},Karnataka,,,town,13.133333,78.133333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KLR,2026-01-01
+UNLOC:IN:YNT,Landt Cel Sezi/Bangalore North,landt cel sezi/bangalore north,{},Karnataka,,,town,13.016667,77.35,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,YNT,2026-01-01
+UNLOC:IN:YNL,Landt Cel Sezii/Bangalore North,landt cel sezii/bangalore north,{},Karnataka,,,town,13.0,77.333333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,YNL,2026-01-01
+UNLOC:IN:MAG,Magadi,magadi,{},Karnataka,,,town,12.966667,77.233333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MAG,2026-01-01
+UNLOC:IN:MLR,Malur,malur,{},Karnataka,,,town,13.0,77.933333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MLR,2026-01-01
+UNLOC:IN:MAI,Mangalore,mangalore,{},Karnataka,,,town,12.866667,74.883333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MAI,2026-01-01
+UNLOC:IN:MAQ,Mangalore SEZ,mangalore sez,{},Karnataka,,,town,12.866667,74.883333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MAQ,2026-01-01
+UNLOC:IN:MAV,Mavalli,mavalli,{},Karnataka,,,town,12.95,77.583333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MAV,2026-01-01
+UNLOC:IN:YNA,Modern Asset Sezi/Yelahanka Hobli,modern asset sezi/yelahanka hobli,{},Karnataka,,,town,13.1,77.616667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,YNA,2026-01-01
+UNLOC:IN:YMA,Modern Asset Sezii/Yelahanka Hobli,modern asset sezii/yelahanka hobli,{},Karnataka,,,town,13.1,77.6,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,YMA,2026-01-01
+UNLOC:IN:MUL,Mulgund,mulgund,{},Karnataka,,,town,15.25,75.533333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,MUL,2026-01-01
+UNLOC:IN:HOI,OPTO INFRA SEZ/Hassan,opto infra sez/hassan,{},Karnataka,,,town,13.0,76.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HOI,2026-01-01
+SETTLE:IN:PTD,Pattadakal,pattadakal,"{""kn"": ""ಪಟ್ಟದಕಲ್ಲು""}",Karnataka,Bagalkot,Badami,village,15.9492,75.8169,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:PTD,2026-01-01
+UNLOC:IN:BGQ,Quest-SEZ/Belgaum,quest-sez/belgaum,{},Karnataka,,,town,15.866667,74.5,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,BGQ,2026-01-01
+UNLOC:IN:RAR,Raichur,raichur,{},Karnataka,,,town,16.2,77.35,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,RAR,2026-01-01
+UNLOC:IN:CRL,Rga Sez/Chikkankannelli,rga sez/chikkankannelli,{},Karnataka,,,town,13.416667,76.616667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,CRL,2026-01-01
+UNLOC:IN:HBB,Sdpl Sez/Bangalore,sdpl sez/bangalore,{},Karnataka,,,town,12.9,77.566667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,HBB,2026-01-01
+UNLOC:IN:SMK,Shimoga,shimoga,{},Karnataka,,,town,13.916667,75.566667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,SMK,2026-01-01
+SETTLE:IN:SHR,Shravanabelagola,shravanabelagola,"{""kn"": ""ಶ್ರವಣಬೆಳಗೊಳ""}",Karnataka,Hassan,Channarayapatna,town,12.858,76.486,Census of India / Local Gazetteer,https://censusindia.gov.in/,SETTLE:IN:SHR,2026-01-01
+UNLOC:IN:SAP,Siddapur,siddapur,{},Karnataka,,,town,12.3,75.866667,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,SAP,2026-01-01
+UNLOC:IN:UDI,Synefra-SEZ/Udupi,synefra-sez/udupi,{},Karnataka,,,town,13.35,74.75,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,UDI,2026-01-01
+UNLOC:IN:KTK,Toranagallu,toranagallu,{},Karnataka,,,town,15.2,76.683333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KTK,2026-01-01
+UNLOC:IN:ZUM,Tumkur,tumkur,{},Karnataka,,,town,16.5,77.083333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,ZUM,2026-01-01
+UNLOC:IN:KJW,Wipro Sez/Kodathi,wipro sez/kodathi,{},Karnataka,,,town,13.466667,78.183333,UNECE UN/LOCODE 2026-1,https://unece.org/trade/cefact/unlocode,KJW,2026-01-01

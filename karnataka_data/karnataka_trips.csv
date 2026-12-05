@@ -1,0 +1,40 @@
+trip_id,owner_user_id,title,origin_city_id,destination_city_id,start_date,end_date,party_size,adults,children,trip_type,is_group_trip,status,home_currency,notes,created_at,updated_at,destination_city_name
+trp_11c3f9e5,usr_afacd025,Gokarna — May 2026,cty_a50bc5dd,cty_a97c33ad,2026-05-13,2026-05-15,2,2,0,friends,0,completed,LKR,,2026-04-10T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_672c1a74,usr_8eb4e3e7,Mysuru — May 2026,cty_f29656ff,cty_8fc1539e,2026-05-25,2026-06-02,2,2,0,friends,1,completed,INR,Flexible on dates by a day either way.,2026-04-04T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_994bc238,usr_db178dbf,Mysuru — Jun 2026,cty_95d040d8,cty_8fc1539e,2026-06-07,2026-06-12,3,3,0,backpacker,1,completed,NPR,,2026-02-14T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_26590ab5,usr_bff7bdb8,Gokarna — Jun 2026,cty_076e8e86,cty_a97c33ad,2026-06-08,2026-06-16,5,5,0,solo,1,completed,INR,,2026-03-21T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_d44e94e7,usr_e4f15778,Bengaluru — Jun 2026,cty_95d040d8,cty_17b8ef2f,2026-06-12,2026-06-16,1,1,0,solo,0,completed,NPR,Flexible on dates by a day either way.,2026-05-02T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_35d620ca,usr_54e0dc44,Gokarna — Jun 2026,cty_905fd8a1,cty_a97c33ad,2026-06-13,2026-06-21,6,5,1,senior,1,completed,SGD,Flexible on dates by a day either way.,2026-04-04T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_6579c710,usr_c24f45f3,Hampi — Jun 2026,cty_caf3c1ee,cty_bbb31d67,2026-06-14,2026-06-20,5,5,0,couple,1,completed,INR,,2026-04-12T09:00:00+05:30,2026-08-18T10:00:00+05:30,Hampi
+trp_1f82c042,usr_fc3617c0,Bengaluru — Jun 2026,cty_a5f16904,cty_17b8ef2f,2026-06-22,2026-06-29,1,1,0,couple,0,completed,THB,,2026-03-17T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_9e0e3864,usr_bc9d20fa,Gokarna — Jun 2026,,cty_a97c33ad,2026-06-27,2026-07-01,1,1,0,couple,0,completed,INR,,2026-04-27T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_152be4e1,usr_c582abb2,Gokarna — Jul 2026,cty_c97e6cd5,cty_a97c33ad,2026-07-11,2026-07-16,2,2,0,couple,1,completed,INR,Flexible on dates by a day either way.,2026-03-28T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_acaf45e7,usr_b96ef58c,Gokarna — Jul 2026,cty_ab50efee,cty_a97c33ad,2026-07-13,2026-07-17,4,4,1,senior,1,completed,INR,,2026-06-11T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_4950beba,usr_520d9624,Gokarna — Jul 2026,cty_f288c6a0,cty_a97c33ad,2026-07-15,2026-07-23,2,2,0,senior,1,completed,INR,Flexible on dates by a day either way.,2026-05-11T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_f6031e74,usr_b8779399,Gokarna — Jul 2026,cty_1ced6ede,cty_a97c33ad,2026-07-20,2026-07-26,2,2,0,couple,1,completed,AED,,2026-06-28T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_360afa3a,usr_1886c078,Mysuru — Jul 2026,cty_9aa02925,cty_8fc1539e,2026-07-21,2026-07-27,2,2,0,solo,0,completed,MVR,Flexible on dates by a day either way.,2026-06-12T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_a9612ee9,usr_61ab0eaf,Bengaluru — Jul 2026,cty_5d572c8a,cty_17b8ef2f,2026-07-22,2026-07-29,1,1,0,friends,0,completed,INR,,2026-03-25T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_2ee981f7,usr_0389057b,Gokarna — Jul 2026,cty_5698a7ab,cty_a97c33ad,2026-07-26,2026-07-30,2,2,0,solo,0,completed,INR,Flexible on dates by a day either way.,2026-05-06T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_7d8e2e3c,usr_44604a9d,Bengaluru — Jul 2026,cty_d401ef6b,cty_17b8ef2f,2026-07-27,2026-07-29,3,3,1,business,1,completed,INR,,2026-06-20T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_5263ffa3,usr_65303113,Bengaluru — Jul 2026,cty_c97e6cd5,cty_17b8ef2f,2026-07-28,2026-08-03,5,5,0,backpacker,1,completed,INR,,2026-05-18T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_db7b894e,usr_a5077371,Bengaluru — Aug 2026,cty_b6ccbb3b,cty_17b8ef2f,2026-08-01,2026-08-07,2,2,0,solo,1,completed,INR,,2026-04-18T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_01716435,usr_17bacb4e,Mysuru — Aug 2026,cty_bbb31d67,cty_8fc1539e,2026-08-16,2026-08-19,4,4,1,business,1,in_progress,INR,,2026-06-20T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_8c188c27,usr_40c95b13,Mysuru — Aug 2026,cty_43d0a650,cty_8fc1539e,2026-08-17,2026-08-20,1,1,0,business,0,in_progress,INR,,2026-04-29T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_940ac1af,usr_3f4f4c52,Mysuru — Aug 2026,cty_3503e391,cty_8fc1539e,2026-08-24,2026-08-27,2,2,0,solo,0,cancelled,INR,,2026-07-06T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_b4864e6f,usr_c221a5aa,Gokarna — Aug 2026,cty_c0f2d9de,cty_a97c33ad,2026-08-25,2026-09-02,4,4,0,business,1,planning,NPR,Flexible on dates by a day either way.,2026-05-03T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_c31653d2,usr_ab49979e,Gokarna — Aug 2026,cty_590d4b7b,cty_a97c33ad,2026-08-25,2026-08-29,1,1,0,senior,0,confirmed,INR,,2026-07-26T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_962e90a6,usr_96740172,Hampi — Aug 2026,cty_828a7777,cty_bbb31d67,2026-08-26,2026-09-02,2,2,0,backpacker,1,draft,INR,,2026-05-31T09:00:00+05:30,2026-08-18T10:00:00+05:30,Hampi
+trp_84855866,usr_9473419d,Bengaluru — Aug 2026,cty_d4f5e3a5,cty_17b8ef2f,2026-08-28,2026-08-31,5,4,1,solo,1,planning,INR,,2026-05-23T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_604a54fd,usr_76c235d5,Gokarna — Aug 2026,cty_7cb0b529,cty_a97c33ad,2026-08-30,2026-09-04,1,1,0,family,0,draft,INR,,2026-06-12T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_13f532df,usr_ab44eb3e,Mysuru — Sep 2026,cty_0d9ab6ff,cty_8fc1539e,2026-09-10,2026-09-12,5,5,1,family,1,confirmed,INR,Flexible on dates by a day either way.,2026-06-24T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_96b44a87,usr_5d24ab68,Bengaluru — Sep 2026,cty_34bbfdfe,cty_17b8ef2f,2026-09-10,2026-09-18,3,2,0,friends,1,confirmed,INR,,2026-06-28T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_8e5f0010,usr_76043d79,Bengaluru — Sep 2026,,cty_17b8ef2f,2026-09-24,2026-09-29,6,5,0,solo,1,planning,INR,Flexible on dates by a day either way.,2026-06-11T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_ebd8ca83,usr_c010ce3c,Mysuru — Oct 2026,cty_828a7777,cty_8fc1539e,2026-10-07,2026-10-10,2,2,0,family,0,confirmed,INR,,2026-08-08T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_cdf7d1fa,usr_8e84ba7a,Gokarna — Oct 2026,cty_c9f34ba7,cty_a97c33ad,2026-10-09,2026-10-16,1,1,0,friends,0,confirmed,MYR,,2026-08-10T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_f2b92037,usr_3d92578a,Gokarna — Oct 2026,cty_8fc1539e,cty_a97c33ad,2026-10-19,2026-10-21,6,6,0,family,1,planning,INR,,2026-07-07T09:00:00+05:30,2026-08-18T10:00:00+05:30,Gokarna
+trp_63451510,usr_44604a9d,Mysuru — Nov 2026,cty_d401ef6b,cty_8fc1539e,2026-11-20,2026-11-28,2,2,0,business,0,confirmed,INR,,2026-09-09T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru
+trp_6fb32210,usr_e076a69d,Hampi — Nov 2026,cty_c43cfa94,cty_bbb31d67,2026-11-28,2026-12-03,2,2,0,senior,0,planning,INR,,2026-10-23T09:00:00+05:30,2026-08-18T10:00:00+05:30,Hampi
+trp_d275f261,usr_fa851b11,Hampi — Nov 2026,,cty_bbb31d67,2026-11-28,2026-11-30,3,3,0,backpacker,1,cancelled,JPY,,2026-10-12T09:00:00+05:30,2026-08-18T10:00:00+05:30,Hampi
+trp_77576097,usr_9115fc7c,Bengaluru — Dec 2026,cty_009c9fd2,cty_17b8ef2f,2026-12-02,2026-12-08,6,6,1,senior,1,planning,LKR,Flexible on dates by a day either way.,2026-10-14T09:00:00+05:30,2026-08-18T10:00:00+05:30,Bengaluru
+trp_0e4ac002,usr_54e4f5fd,Hampi — Dec 2026,cty_aa759717,cty_bbb31d67,2026-12-03,2026-12-11,2,2,0,backpacker,0,draft,INR,,2026-10-05T09:00:00+05:30,2026-08-18T10:00:00+05:30,Hampi
+trp_cf3635ee,usr_5dec704e,Mysuru — Dec 2026,cty_43d0a650,cty_8fc1539e,2026-12-05,2026-12-10,1,1,0,couple,0,planning,INR,,2026-09-09T09:00:00+05:30,2026-08-18T10:00:00+05:30,Mysuru

@@ -1,0 +1,654 @@
+interaction_id,user_id,entity_type,entity_id,interaction_type,occurred_at,dwell_seconds,position_in_list,query_text,query_language,channel,session_id,implicit_rating,city_name,poi_name,poi_category
+uix_834e6961,usr_243cefe8,poi,poi_82ff3dc4,view,2025-07-15T00:45:00+05:30,37.0,22.0,,,web,ses_40268270cbc4,,Gokarna,Watchtower Terrace,viewpoint
+uix_1b641852,usr_13971676,poi,poi_650bd47a,view,2025-07-15T05:15:00+05:30,6.0,11.0,,,mobile_app,ses_fe22f3af8b9b,0.26,Hampi,Jain Temple Complex,religious
+uix_38f327dc,usr_74ed32ff,poi,poi_e70a02d6,click,2025-07-16T06:00:00+05:30,,15.0,,,web,ses_5dd51798584f,0.58,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_94f695e7,usr_a93726c0,poi,poi_465030ce,share,2025-07-16T09:30:00+05:30,,,,,mobile_app,ses_8057eb1e745f,,Gokarna,Backwater Channel,nature
+uix_0abf4658,usr_520d9624,poi,poi_465030ce,view,2025-07-16T09:45:00+05:30,24.0,10.0,,,mobile_app,ses_126a6d511997,0.26,Gokarna,Backwater Channel,nature
+uix_f4cac05d,usr_31078309,poi,poi_5a548df2,book,2025-07-18T05:00:00+05:30,,,,,web,ses_29dfb3078a9b,1.09,Bengaluru,Antique Lane,shopping
+uix_e2fbdcdc,usr_949a215d,poi,poi_4354eb74,search,2025-07-19T14:45:00+05:30,,,vegetarian friendly place near the temple,ta,web,ses_0896139ec067,0.07,Hampi,Backwater Channel,nature
+uix_4cbbe042,usr_243cefe8,poi,poi_8f578694,save,2025-07-20T00:30:00+05:30,,,,,web,ses_1a4763f90a93,0.78,Mysuru,Mysuru Stepwell,heritage
+uix_ceee5658,usr_1436bbd8,poi,poi_9737e8e9,save,2025-07-20T20:30:00+05:30,,,,,web,ses_398a33ec730c,0.84,Mysuru,Fishermen's Cove,beach
+uix_dde783c7,usr_e89cc9b1,poi,poi_30fe338a,click,2025-07-21T19:15:00+05:30,,22.0,,,mobile_app,ses_8b204e6006dd,,Bengaluru,Quiet Bay,beach
+uix_195eb649,usr_464e9998,poi,poi_78369b26,click,2025-07-22T12:15:00+05:30,,17.0,,,mobile_app,ses_4568f2a89c4c,0.58,Hampi,Fishermen's Cove,beach
+uix_1f0a16c9,usr_2d4d90ee,poi,poi_d10153d7,view,2025-07-22T13:30:00+05:30,10.0,1.0,,,partner,ses_a71adb3d3e4c,0.4,Gokarna,Hot Springs,wellness
+uix_e4ec86e7,usr_f3138597,poi,poi_7b530fba,click,2025-07-23T07:30:00+05:30,,23.0,,,web,ses_5163be585907,0.46,Gokarna,Hot Air Balloon Field,adventure
+uix_3998068e,usr_d7d11d69,poi,poi_def88fc1,view,2025-07-24T08:00:00+05:30,16.0,12.0,,,web,ses_86b0358887f5,0.29,Gokarna,Ridge Lookout,viewpoint
+uix_1cb34e4a,usr_ea269383,poi,poi_78369b26,view,2025-07-25T00:45:00+05:30,8.0,19.0,,,mobile_app,ses_16e79f149765,,Hampi,Fishermen's Cove,beach
+uix_9e1bfe6a,usr_e5415ac7,poi,poi_73a4c36d,view,2025-07-27T17:30:00+05:30,100.0,18.0,,,mobile_app,ses_8189b0d66c5e,,Gokarna,Yoga Shala,wellness
+uix_890a52d5,usr_858c4559,poi,poi_d9d0c25c,view,2025-07-27T21:30:00+05:30,20.0,15.0,,,web,ses_e5b9c2b919f3,0.39,Hampi,Hampi Lake,nature
+uix_0527e823,usr_9a5cd9cf,poi,poi_650bd47a,click,2025-07-28T04:15:00+05:30,,7.0,,,web,ses_e312b291267d,0.46,Hampi,Jain Temple Complex,religious
+uix_6af5b3b5,usr_643a1ad9,poi,poi_6931cf3c,save,2025-07-28T20:15:00+05:30,,,,,mobile_app,ses_9cb0a46e57b2,0.82,Hampi,Handloom Cooperative,shopping
+uix_1529723a,usr_db9c91fe,poi,poi_78369b26,view,2025-07-29T00:15:00+05:30,30.0,19.0,,,web,ses_e1cccfb11a96,,Hampi,Fishermen's Cove,beach
+uix_31598597,usr_ada33731,poi,poi_465030ce,view,2025-07-29T11:30:00+05:30,27.0,18.0,,,mobile_app,ses_1afb305d896c,0.32,Gokarna,Backwater Channel,nature
+uix_eac5caab,usr_5de9da21,poi,poi_9a0ae1b1,view,2025-07-30T23:15:00+05:30,119.0,21.0,,,web,ses_6ae943b79103,,Mysuru,Yoga Shala,wellness
+uix_531ddcd5,usr_76bba6d8,poi,poi_11738258,save,2025-07-31T05:45:00+05:30,,,,,web,ses_3afde2dc9d7e,0.83,Bengaluru,Bengaluru Lake,nature
+uix_90b0401e,usr_973048cc,poi,poi_e70a02d6,search,2025-07-31T18:45:00+05:30,,,quiet 4 star near the beach with a pool,ta,web,ses_2313b50e4981,0.07,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_08af8c76,usr_9cb9eedc,poi,poi_aef75f2a,like,2025-08-01T21:15:00+05:30,,,,,call_centre,ses_f6004b6ad6a1,0.85,Bengaluru,Rooftop Live Music,nightlife
+uix_2f2730ed,usr_fc8fd348,poi,poi_cca907ed,like,2025-08-01T21:45:00+05:30,,,,,mobile_app,ses_c184aa7ca271,,Hampi,North Beach,beach
+uix_af1d1e97,usr_1ef037a0,poi,poi_d10153d7,view,2025-08-02T01:45:00+05:30,42.0,14.0,,,mobile_app,ses_3dcaf034c4ff,,Gokarna,Hot Springs,wellness
+uix_420b7f5e,usr_05d0be25,poi,poi_3bab74a1,search,2025-08-02T06:15:00+05:30,,,street food tour in the evening,en-IN,mobile_app,ses_e6482cb5e30a,0.01,Bengaluru,Lighthouse Beach,beach
+uix_2528f3d9,usr_ea269383,poi,poi_e66efa5a,view,2025-08-02T11:15:00+05:30,100.0,19.0,,,web,ses_d42cb129bee7,0.24,Hampi,Rooftop Live Music,nightlife
+uix_653ecd6d,usr_f12ab863,poi,poi_b8364e1b,search,2025-08-03T02:00:00+05:30,,,street food tour in the evening,ta,mobile_app,ses_cbd81d3827d2,,Hampi,Chhatri Complex,heritage
+uix_7f2c45c6,usr_240785d4,poi,poi_aaf09068,search,2025-08-04T13:00:00+05:30,,,family hotel with a kids pool,en-IN,mobile_app,ses_7ac0fbd1b29e,0.11,Hampi,Rooftop Live Music,nightlife
+uix_bd234c04,usr_2aa556d6,poi,poi_5a548df2,click,2025-08-04T18:00:00+05:30,,24.0,,,mobile_app,ses_41a647539235,0.47,Bengaluru,Antique Lane,shopping
+uix_0b160271,usr_ef82139e,poi,poi_bf53b848,view,2025-08-05T09:15:00+05:30,7.0,17.0,,,web,ses_b36147c3671e,0.21,Hampi,Hilltop Shrine,religious
+uix_5e8741bd,usr_27018453,poi,poi_f9454648,view,2025-08-06T08:15:00+05:30,27.0,3.0,,,mobile_app,ses_4e96af183303,0.25,Gokarna,Ayurveda Centre,wellness
+uix_3b74f0f6,usr_05d0be25,poi,poi_73a4c36d,view,2025-08-08T10:15:00+05:30,269.0,14.0,,,mobile_app,ses_50e69c121676,0.34,Gokarna,Yoga Shala,wellness
+uix_2e4d2192,usr_7150c7a9,poi,poi_5a548df2,click,2025-08-08T11:15:00+05:30,,13.0,,,web,ses_fe65ff113638,0.51,Bengaluru,Antique Lane,shopping
+uix_bc6c7e87,usr_f8162b43,poi,poi_14a52384,search,2025-08-11T22:00:00+05:30,,,wildlife day trip under 3000,ta,mobile_app,ses_68526bbc9c9d,0.05,Hampi,Hampi Bazaar,shopping
+uix_f8aabdd0,usr_02d5e350,poi,poi_faf99e79,view,2025-08-13T07:30:00+05:30,115.0,4.0,,,mobile_app,ses_96057c758386,0.37,Hampi,North Beach,beach
+uix_bef9f8cc,usr_b2323a23,poi,poi_9737e8e9,view,2025-08-14T23:30:00+05:30,15.0,3.0,,,mobile_app,ses_a32b54a306d2,0.37,Mysuru,Fishermen's Cove,beach
+uix_b4565444,usr_8cace6bd,poi,poi_98ccdcef,search,2025-08-14T23:30:00+05:30,,,sunset viewpoint that is not crowded,hi,web,ses_8d74b67d8465,0.1,Gokarna,Kayaking at Gokarna,adventure
+uix_da93f891,usr_ea269383,poi,poi_41d6dac1,click,2025-08-15T01:30:00+05:30,,18.0,,,mobile_app,ses_b216eeb73b79,0.45,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_eb7f4fbe,usr_ca24d130,poi,poi_30fe338a,like,2025-08-15T17:15:00+05:30,,,,,mobile_app,ses_37e986fe214d,0.75,Bengaluru,Quiet Bay,beach
+uix_86b410cd,usr_d848a275,poi,poi_fe46427e,view,2025-08-16T08:00:00+05:30,66.0,23.0,,,mobile_app,ses_8b71189784f0,0.31,Hampi,Puppet Museum,museum
+uix_e7110269,usr_b0226153,poi,poi_650bd47a,view,2025-08-16T10:15:00+05:30,13.0,18.0,,,mobile_app,ses_fd71ebf6372a,,Hampi,Jain Temple Complex,religious
+uix_935353c0,usr_32856f40,poi,poi_e5aee907,click,2025-08-16T15:30:00+05:30,,17.0,,,mobile_app,ses_48b3b0b76cc0,0.47,Bengaluru,Ridge Lookout,viewpoint
+uix_df279395,usr_856079e2,poi,poi_c295f116,click,2025-08-16T15:45:00+05:30,,23.0,,,web,ses_cfb2a0f2eeb8,,Mysuru,Zipline Point,adventure
+uix_a3999000,usr_57995796,poi,poi_ec746686,click,2025-08-17T13:00:00+05:30,,24.0,,,web,ses_912c864b553d,,Hampi,Hampi Stepwell,heritage
+uix_b3136b24,usr_6c3fae7b,poi,poi_6931cf3c,view,2025-08-17T21:00:00+05:30,99.0,8.0,,,mobile_app,ses_b42b2e86b6ef,0.33,Hampi,Handloom Cooperative,shopping
+uix_0044a420,usr_d23b92e9,poi,poi_650bd47a,click,2025-08-18T03:45:00+05:30,,14.0,,,mobile_app,ses_a6fc41580bf1,0.43,Hampi,Jain Temple Complex,religious
+uix_9c97e37f,usr_07f03d4c,poi,poi_9418fe97,like,2025-08-18T12:15:00+05:30,,,,,mobile_app,ses_1f7b749cc6fe,0.88,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_1e9c0c2a,usr_34d33978,poi,poi_44db3209,search,2025-08-19T13:30:00+05:30,,,honeymoon package with a private pool,en-IN,mobile_app,ses_3f59252f4331,0.09,Mysuru,Mysuru Observatory,heritage
+uix_c1e0d445,usr_e21b6644,poi,poi_e70a02d6,save,2025-08-19T14:30:00+05:30,,,,,web,ses_df4097015160,0.94,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_59f42777,usr_759b4145,poi,poi_def88fc1,view,2025-08-19T16:00:00+05:30,24.0,16.0,,,web,ses_f3b4c906586a,0.39,Gokarna,Ridge Lookout,viewpoint
+uix_ab40c420,usr_57798fdb,poi,poi_97a3672d,like,2025-08-20T05:45:00+05:30,,,,,web,ses_55c174515d52,,Bengaluru,Bengaluru Bazaar,shopping
+uix_2dab059b,usr_693c20b9,poi,poi_cca907ed,view,2025-08-21T17:00:00+05:30,56.0,21.0,,,web,ses_79d49ca39a03,,Hampi,North Beach,beach
+uix_66ac54c4,usr_36c3dbed,poi,poi_98ccdcef,share,2025-08-22T08:00:00+05:30,,,,,mobile_app,ses_5a529b3dcd4c,0.64,Gokarna,Kayaking at Gokarna,adventure
+uix_3aaa83f8,usr_4d83499f,poi,poi_41d6dac1,search,2025-08-22T10:00:00+05:30,,,step free hotel in the old town,en-IN,mobile_app,ses_56bcea31aa02,0.18,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_69ffc831,usr_b78359f6,poi,poi_e70a02d6,click,2025-08-22T19:15:00+05:30,,8.0,,,web,ses_2d23a965bf9e,0.52,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_48bc9510,usr_ab2353de,poi,poi_8f578694,click,2025-08-23T18:30:00+05:30,,15.0,,,mobile_app,ses_2186c664dcb1,0.58,Mysuru,Mysuru Stepwell,heritage
+uix_62e5db08,usr_520d9624,poi,poi_aef75f2a,save,2025-08-23T20:15:00+05:30,,,,,agent,ses_4c7d9555dad5,0.92,Bengaluru,Rooftop Live Music,nightlife
+uix_bd5fc1d0,usr_6e20f92e,poi,poi_aef75f2a,click,2025-08-24T22:30:00+05:30,,11.0,,,web,ses_87f2d163d087,,Bengaluru,Rooftop Live Music,nightlife
+uix_071e4115,usr_ea269383,poi,poi_9f4c8d7a,click,2025-08-25T06:45:00+05:30,,12.0,,,web,ses_b7180ac668ca,,Gokarna,Textile Museum,museum
+uix_652f5abf,usr_5c38267a,poi,poi_c409f08b,search,2025-08-26T11:45:00+05:30,,,cheap homestay close to the station,hi,web,ses_4c023e95d2bc,0.11,Bengaluru,Butterfly Reserve,wildlife
+uix_24869a42,usr_7c7b9fd7,poi,poi_666004ed,view,2025-08-26T14:15:00+05:30,22.0,4.0,,,web,ses_14bc87886959,0.23,Mysuru,Rock Climbing Wall,adventure
+uix_f7e3063a,usr_e96d03fd,poi,poi_57db80c0,view,2025-08-26T22:15:00+05:30,22.0,15.0,,,web,ses_0bcbf9b20275,0.25,Mysuru,Mysuru Lake,nature
+uix_781995e0,usr_def3b524,poi,poi_b8364e1b,search,2025-08-27T18:30:00+05:30,,,step free hotel in the old town,hi,web,ses_374ac51811e3,0.02,Hampi,Chhatri Complex,heritage
+uix_7383119c,usr_d5dfb8d0,poi,poi_82ff3dc4,save,2025-08-27T18:45:00+05:30,,,,,web,ses_a7a849b970ad,0.78,Gokarna,Watchtower Terrace,viewpoint
+uix_2d2bba8c,usr_76bba6d8,poi,poi_2da4d492,like,2025-08-30T01:00:00+05:30,,,,,web,ses_ccb180f4a603,,Gokarna,Gokarna Lake,nature
+uix_ead8ee81,usr_4be86d73,poi,poi_3ca459f1,save,2025-08-30T05:45:00+05:30,,,,,mobile_app,ses_46b5d32f2f67,,Mysuru,Fishermen's Cove,beach
+uix_db9a9018,usr_fc8fd348,poi,poi_231377ba,save,2025-08-30T06:30:00+05:30,,,,,mobile_app,ses_f2607afc0e70,,Mysuru,Rock Garden,nature
+uix_0b68665f,usr_65b43f7e,poi,poi_e70a02d6,view,2025-08-30T08:15:00+05:30,73.0,5.0,,,web,ses_df75310f6745,0.28,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_8e637579,usr_240785d4,poi,poi_82ff3dc4,save,2025-08-30T13:15:00+05:30,,,,,mobile_app,ses_0b2e15d346b4,,Gokarna,Watchtower Terrace,viewpoint
+uix_3bd447e6,usr_240785d4,poi,poi_aef75f2a,view,2025-08-31T22:30:00+05:30,106.0,2.0,,,web,ses_3001bb56a610,,Bengaluru,Rooftop Live Music,nightlife
+uix_b95cc124,usr_0cc10db2,poi,poi_f9454648,view,2025-09-01T15:45:00+05:30,28.0,9.0,,,mobile_app,ses_9a9ce9e9e16b,0.24,Gokarna,Ayurveda Centre,wellness
+uix_0707a6aa,usr_5c38267a,poi,poi_231377ba,like,2025-09-01T18:00:00+05:30,,,,,web,ses_71c2de4abb2f,0.78,Mysuru,Rock Garden,nature
+uix_a1aa5afe,usr_6c3fae7b,poi,poi_11738258,search,2025-09-02T02:15:00+05:30,,,street food tour in the evening,hi,mobile_app,ses_6f426023811d,,Bengaluru,Bengaluru Lake,nature
+uix_8efe17ef,usr_b829ab46,poi,poi_f9454648,book,2025-09-02T14:00:00+05:30,,,,,mobile_app,ses_1ebdc88f87d2,1.0,Gokarna,Ayurveda Centre,wellness
+uix_39100772,usr_44604a9d,poi,poi_78369b26,view,2025-09-02T14:00:00+05:30,13.0,7.0,,,web,ses_7f0f82fa5649,,Hampi,Fishermen's Cove,beach
+uix_3fdcf962,usr_fedbd227,poi,poi_aaf09068,click,2025-09-03T06:00:00+05:30,,4.0,,,web,ses_e9103cbbae94,,Hampi,Rooftop Live Music,nightlife
+uix_e4238f65,usr_520d9624,poi,poi_c66c8fbc,view,2025-09-03T08:15:00+05:30,39.0,6.0,,,web,ses_6503381df904,,Mysuru,Sunset Point,nature
+uix_d7174bdb,usr_fc8fd348,poi,poi_d9d0c25c,click,2025-09-05T02:45:00+05:30,,5.0,,,web,ses_b6a7d4dfecb3,0.52,Hampi,Hampi Lake,nature
+uix_384b2d1b,usr_7c7b9fd7,poi,poi_9f4c8d7a,click,2025-09-06T13:30:00+05:30,,20.0,,,web,ses_d181585edacf,0.5,Gokarna,Textile Museum,museum
+uix_62532cb2,usr_b58bed55,poi,poi_fe46427e,search,2025-09-06T14:00:00+05:30,,,street food tour in the evening,hi,web,ses_12e02a0be7a1,0.06,Hampi,Puppet Museum,museum
+uix_8d4a3106,usr_243cefe8,poi,poi_b95f08bb,share,2025-09-06T20:45:00+05:30,,,,,mobile_app,ses_28ae4e6b657b,0.68,Mysuru,Mysuru Stepwell,heritage
+uix_943a09e4,usr_0c1ce238,poi,poi_cca907ed,click,2025-09-07T09:30:00+05:30,,10.0,,,mobile_app,ses_57bbe65c801d,0.5,Hampi,North Beach,beach
+uix_daa4f5f7,usr_b829ab46,poi,poi_44db3209,view,2025-09-08T08:15:00+05:30,5.0,9.0,,,call_centre,ses_97c1170b1ad6,,Mysuru,Mysuru Observatory,heritage
+uix_e8ccf30c,usr_b1a4b433,poi,poi_bf53b848,book,2025-09-08T23:30:00+05:30,,,,,mobile_app,ses_00367053fe5a,0.99,Hampi,Hilltop Shrine,religious
+uix_503d0400,usr_8cace6bd,poi,poi_01e251e5,view,2025-09-09T13:00:00+05:30,55.0,19.0,,,mobile_app,ses_acb1fc3f48b2,,Gokarna,Hot Springs,wellness
+uix_42a47579,usr_32a5a217,poi,poi_5a548df2,click,2025-09-10T06:45:00+05:30,,9.0,,,mobile_app,ses_e4ca51e5b107,,Bengaluru,Antique Lane,shopping
+uix_7596330a,usr_02d5e350,poi,poi_aef75f2a,like,2025-09-10T14:30:00+05:30,,,,,web,ses_13d7342b2f3e,0.75,Bengaluru,Rooftop Live Music,nightlife
+uix_8f573e90,usr_5f1e6e1c,poi,poi_8f578694,view,2025-09-10T17:15:00+05:30,54.0,13.0,,,mobile_app,ses_80d81364f89b,0.21,Mysuru,Mysuru Stepwell,heritage
+uix_be703f1d,usr_2d4d90ee,poi,poi_9f4c8d7a,click,2025-09-10T20:00:00+05:30,,5.0,,,mobile_app,ses_0d2ca92fcfa2,0.56,Gokarna,Textile Museum,museum
+uix_f062ac5c,usr_e27e3b52,poi,poi_e66efa5a,view,2025-09-10T21:00:00+05:30,22.0,22.0,,,mobile_app,ses_b7e218b17e86,0.27,Hampi,Rooftop Live Music,nightlife
+uix_5b83c81c,usr_a2dd8823,poi,poi_b8364e1b,search,2025-09-11T05:45:00+05:30,,,heritage walk with a guide,hi,web,ses_e5f5169a4cb2,,Hampi,Chhatri Complex,heritage
+uix_c1338d2a,usr_7c7b9fd7,poi,poi_c66c8fbc,click,2025-09-12T14:45:00+05:30,,21.0,,,agent,ses_982d9a5fad2a,,Mysuru,Sunset Point,nature
+uix_db9346e0,usr_e9d7fa81,poi,poi_44db3209,dismiss,2025-09-12T17:45:00+05:30,,,,,mobile_app,ses_711e94a71dd9,-0.66,Mysuru,Mysuru Observatory,heritage
+uix_76c739d2,usr_e9e3f281,poi,poi_3bab74a1,search,2025-09-12T20:15:00+05:30,,,street food tour in the evening,ta,web,ses_7d53af9d72d6,0.16,Bengaluru,Lighthouse Beach,beach
+uix_b54722e6,usr_12f95c97,poi,poi_d10153d7,click,2025-09-14T05:30:00+05:30,,24.0,,,web,ses_161663066926,0.44,Gokarna,Hot Springs,wellness
+uix_88fe94b7,usr_1f0f9af9,poi,poi_3bab74a1,like,2025-09-16T20:30:00+05:30,,,,,agent,ses_f3b4fa935f41,0.88,Bengaluru,Lighthouse Beach,beach
+uix_15331cf6,usr_520d9624,poi,poi_3ca459f1,like,2025-09-17T05:15:00+05:30,,,,,web,ses_4ea694d2321f,0.87,Mysuru,Fishermen's Cove,beach
+uix_d59eba47,usr_247f37bf,poi,poi_bf53b848,click,2025-09-17T08:15:00+05:30,,7.0,,,web,ses_bd491fc9cbd7,0.49,Hampi,Hilltop Shrine,religious
+uix_cd6de6ab,usr_04abf061,poi,poi_650bd47a,click,2025-09-17T23:00:00+05:30,,15.0,,,mobile_app,ses_8047dd4e931a,,Hampi,Jain Temple Complex,religious
+uix_7f627de8,usr_f885e8af,poi,poi_97a3672d,book,2025-09-18T11:15:00+05:30,,,,,web,ses_a2c744b30959,1.02,Bengaluru,Bengaluru Bazaar,shopping
+uix_f29ff749,usr_50db435c,poi,poi_98ccdcef,click,2025-09-20T01:15:00+05:30,,8.0,,,partner,ses_1a61328f9245,0.5,Gokarna,Kayaking at Gokarna,adventure
+uix_fffd87c1,usr_81dbf021,poi,poi_9a0ae1b1,click,2025-09-20T18:00:00+05:30,,21.0,,,web,ses_862a68553181,0.42,Mysuru,Yoga Shala,wellness
+uix_a9c8f95c,usr_7a1346e6,poi,poi_6f0e4bb1,view,2025-09-21T10:45:00+05:30,92.0,22.0,,,web,ses_46ddb5512197,0.29,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_bfec99e4,usr_8cace6bd,poi,poi_b95f08bb,view,2025-09-22T15:30:00+05:30,31.0,15.0,,,mobile_app,ses_f6846a3b65bc,,Mysuru,Mysuru Stepwell,heritage
+uix_14e89676,usr_76bba6d8,poi,poi_5a548df2,view,2025-09-22T23:45:00+05:30,16.0,17.0,,,web,ses_f6ae94104514,,Bengaluru,Antique Lane,shopping
+uix_8af157cb,usr_af8b77c2,poi,poi_d10153d7,view,2025-09-23T13:15:00+05:30,19.0,21.0,,,mobile_app,ses_118905ba1c57,,Gokarna,Hot Springs,wellness
+uix_6a353084,usr_c60b1837,poi,poi_6f0e4bb1,like,2025-09-25T06:00:00+05:30,,,,,mobile_app,ses_fc786df30d3e,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_34c8db28,usr_3a36b154,poi,poi_65bb95f4,like,2025-09-25T07:00:00+05:30,,,,,web,ses_2dc1ab540b0e,0.82,Bengaluru,Riverside Lounge,nightlife
+uix_700c195f,usr_65303113,poi,poi_7b530fba,click,2025-09-25T15:45:00+05:30,,20.0,,,web,ses_bb99f7879f84,0.46,Gokarna,Hot Air Balloon Field,adventure
+uix_ea142205,usr_a93726c0,poi,poi_01e251e5,click,2025-09-25T18:30:00+05:30,,18.0,,,web,ses_5a9f30aae08b,,Gokarna,Hot Springs,wellness
+uix_aaf25aeb,usr_5c93d2d8,poi,poi_9a7e2384,share,2025-09-25T23:00:00+05:30,,,,,call_centre,ses_8877d120544c,0.7,Mysuru,Hot Springs,wellness
+uix_2c18c7f0,usr_72d88a70,poi,poi_82ff3dc4,view,2025-09-26T23:15:00+05:30,2.0,18.0,,,call_centre,ses_bb6031bcda6a,0.37,Gokarna,Watchtower Terrace,viewpoint
+uix_d7446b50,usr_6f068e43,poi,poi_650bd47a,click,2025-09-27T05:00:00+05:30,,3.0,,,web,ses_efaf79491bcc,,Hampi,Jain Temple Complex,religious
+uix_5a9e132f,usr_44604a9d,poi,poi_65bb95f4,click,2025-09-27T17:00:00+05:30,,8.0,,,web,ses_c7eae8b14a81,0.54,Bengaluru,Riverside Lounge,nightlife
+uix_97705bb0,usr_76c235d5,poi,poi_5a548df2,view,2025-09-27T23:45:00+05:30,18.0,23.0,,,web,ses_bdc0410d31d4,0.27,Bengaluru,Antique Lane,shopping
+uix_38f5ba55,usr_5b790166,poi,poi_c295f116,save,2025-09-28T05:15:00+05:30,,,,,mobile_app,ses_5780bb048276,0.8,Mysuru,Zipline Point,adventure
+uix_a24f7dc9,usr_b1a4b433,poi,poi_01e251e5,view,2025-09-28T23:15:00+05:30,34.0,23.0,,,web,ses_42060b1c7ed3,,Gokarna,Hot Springs,wellness
+uix_1b22df9f,usr_db9c91fe,poi,poi_231377ba,dismiss,2025-09-29T11:00:00+05:30,,,,,mobile_app,ses_baeffa6a9b00,-0.52,Mysuru,Rock Garden,nature
+uix_0b3ca317,usr_196ca537,poi,poi_41d6dac1,view,2025-09-30T13:45:00+05:30,4.0,5.0,,,web,ses_d4a88985e175,0.23,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_980e32ac,usr_5d24ab68,poi,poi_6f0e4bb1,search,2025-10-01T02:45:00+05:30,,,cheap homestay close to the station,ta,agent,ses_7d3cbb00fc2c,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_4a5d7d12,usr_66c02924,poi,poi_3bab74a1,view,2025-10-01T10:45:00+05:30,12.0,5.0,,,web,ses_5badd0a2fb22,0.31,Bengaluru,Lighthouse Beach,beach
+uix_75aeb3b7,usr_d3b4799e,poi,poi_57db80c0,view,2025-10-01T20:00:00+05:30,32.0,21.0,,,web,ses_79b50dc0f83c,0.21,Mysuru,Mysuru Lake,nature
+uix_63a57291,usr_d848a275,poi,poi_2da4d492,view,2025-10-01T22:45:00+05:30,54.0,3.0,,,web,ses_12002e7b49d5,0.36,Gokarna,Gokarna Lake,nature
+uix_4751741c,usr_b58bed55,poi,poi_97a3672d,view,2025-10-02T09:30:00+05:30,4.0,17.0,,,mobile_app,ses_fa5a98c27d6e,0.31,Bengaluru,Bengaluru Bazaar,shopping
+uix_47f4c4e8,usr_db9c91fe,poi,poi_8df3456f,search,2025-10-03T02:00:00+05:30,,,honeymoon package with a private pool,hi,partner,ses_4d0142d8d49c,0.19,Mysuru,Crocodile Park,wildlife
+uix_40f43cda,usr_fc8fd348,poi,poi_11738258,view,2025-10-05T20:15:00+05:30,51.0,11.0,,,mobile_app,ses_03873e375d8c,0.34,Bengaluru,Bengaluru Lake,nature
+uix_58019bd0,usr_71b26f80,poi,poi_9a0ae1b1,view,2025-10-06T07:15:00+05:30,11.0,21.0,,,partner,ses_d2d6919de505,0.27,Mysuru,Yoga Shala,wellness
+uix_9067c3de,usr_fedbd227,poi,poi_9a0ae1b1,save,2025-10-08T04:45:00+05:30,,,,,web,ses_54fae1203244,0.88,Mysuru,Yoga Shala,wellness
+uix_db3d9198,usr_44604a9d,poi,poi_9f4c8d7a,search,2025-10-08T12:15:00+05:30,,,honeymoon package with a private pool,ta,web,ses_bea4ebf26b6b,0.07,Gokarna,Textile Museum,museum
+uix_bb84b460,usr_3666a349,poi,poi_f9454648,click,2025-10-08T23:00:00+05:30,,2.0,,,web,ses_c12464f63afa,0.54,Gokarna,Ayurveda Centre,wellness
+uix_1450a8b3,usr_5c93d2d8,poi,poi_9a7e2384,view,2025-10-09T13:15:00+05:30,13.0,18.0,,,mobile_app,ses_c3230d80d9d2,0.33,Mysuru,Hot Springs,wellness
+uix_41ed7c40,usr_8315dfdd,poi,poi_e70a02d6,view,2025-10-10T07:15:00+05:30,34.0,15.0,,,mobile_app,ses_d122de3d59af,,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_59b56516,usr_6edece59,poi,poi_8df3456f,view,2025-10-11T00:00:00+05:30,103.0,2.0,,,web,ses_7510322ce937,,Mysuru,Crocodile Park,wildlife
+uix_d12df546,usr_520d9624,poi,poi_9a7e2384,save,2025-10-12T11:45:00+05:30,,,,,web,ses_3abac832aef0,0.82,Mysuru,Hot Springs,wellness
+uix_71481ebd,usr_1cfaf7a0,poi,poi_bf53b848,click,2025-10-13T03:00:00+05:30,,17.0,,,mobile_app,ses_4c53d27eca45,0.59,Hampi,Hilltop Shrine,religious
+uix_e2f89f7e,usr_01834f7c,poi,poi_fe46427e,like,2025-10-13T14:15:00+05:30,,,,,web,ses_07db107a6de1,,Hampi,Puppet Museum,museum
+uix_e7a70e19,usr_76bba6d8,poi,poi_e66efa5a,click,2025-10-13T21:30:00+05:30,,7.0,,,web,ses_d4d109fecd60,0.4,Hampi,Rooftop Live Music,nightlife
+uix_94aaf6f9,usr_1436bbd8,poi,poi_a2cbcb8a,click,2025-10-14T05:00:00+05:30,,23.0,,,mobile_app,ses_d34357ec1247,0.46,Bengaluru,Cycling Loop,adventure
+uix_b3b7d526,usr_8cace6bd,poi,poi_9a0ae1b1,view,2025-10-14T07:15:00+05:30,57.0,14.0,,,agent,ses_331faaf3f7ac,0.38,Mysuru,Yoga Shala,wellness
+uix_e5fb132e,usr_a370271a,poi,poi_5a548df2,click,2025-10-14T08:30:00+05:30,,3.0,,,mobile_app,ses_081dd7c33836,0.41,Bengaluru,Antique Lane,shopping
+uix_55d4d4a4,usr_c95be507,poi,poi_3bc08018,click,2025-10-15T15:30:00+05:30,,15.0,,,web,ses_ea84c84d8945,0.5,Gokarna,Yoga Shala,wellness
+uix_2957b87e,usr_a93726c0,poi,poi_faf99e79,save,2025-10-16T04:30:00+05:30,,,,,mobile_app,ses_7e1dd7a97cfc,,Hampi,North Beach,beach
+uix_d35141fd,usr_15dd3b38,poi,poi_41d6dac1,save,2025-10-16T16:00:00+05:30,,,,,mobile_app,ses_031d433331b9,0.81,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_dbaae7b9,usr_5c93d2d8,poi,poi_3ca459f1,view,2025-10-17T06:15:00+05:30,18.0,15.0,,,mobile_app,ses_65db44c683d4,0.26,Mysuru,Fishermen's Cove,beach
+uix_139a4100,usr_b2a5bbd0,poi,poi_e66efa5a,click,2025-10-18T09:15:00+05:30,,3.0,,,web,ses_614ce7f69a2f,0.53,Hampi,Rooftop Live Music,nightlife
+uix_6a8489f1,usr_67d03584,poi,poi_231377ba,view,2025-10-18T17:15:00+05:30,16.0,1.0,,,mobile_app,ses_b21336811365,0.37,Mysuru,Rock Garden,nature
+uix_a93d64f7,usr_65b43f7e,poi,poi_b8364e1b,like,2025-10-18T17:45:00+05:30,,,,,mobile_app,ses_1f0bda8e6a72,,Hampi,Chhatri Complex,heritage
+uix_5c655890,usr_61710d50,poi,poi_97a3672d,click,2025-10-20T03:30:00+05:30,,22.0,,,web,ses_1a119a8ac48a,0.51,Bengaluru,Bengaluru Bazaar,shopping
+uix_33ec30d8,usr_b50df034,poi,poi_30fe338a,view,2025-10-21T08:30:00+05:30,46.0,9.0,,,mobile_app,ses_121df29fa7d8,0.31,Bengaluru,Quiet Bay,beach
+uix_97cada4f,usr_57995796,poi,poi_ec746686,save,2025-10-22T13:00:00+05:30,,,,,mobile_app,ses_c504a98a6fd7,0.77,Hampi,Hampi Stepwell,heritage
+uix_fb0bf3b9,usr_61ab0eaf,poi,poi_78369b26,view,2025-10-23T01:30:00+05:30,71.0,11.0,,,mobile_app,ses_9b2f73fd675d,0.24,Hampi,Fishermen's Cove,beach
+uix_efcec4c1,usr_2c93ab7f,poi,poi_6931cf3c,view,2025-10-23T08:30:00+05:30,70.0,13.0,,,web,ses_63fd7776d66d,,Hampi,Handloom Cooperative,shopping
+uix_e5b97ecc,usr_5bbebfef,poi,poi_2da4d492,view,2025-10-24T04:00:00+05:30,26.0,2.0,,,web,ses_6d470e872826,0.37,Gokarna,Gokarna Lake,nature
+uix_5a23af89,usr_07f03d4c,poi,poi_41d6dac1,click,2025-10-24T15:30:00+05:30,,11.0,,,mobile_app,ses_b65a3e61a783,0.54,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_eadf2283,usr_af8b77c2,poi,poi_666004ed,view,2025-10-25T03:15:00+05:30,10.0,10.0,,,web,ses_fe77e6261449,,Mysuru,Rock Climbing Wall,adventure
+uix_0f60e02b,usr_e2490a9e,poi,poi_4354eb74,click,2025-10-25T15:45:00+05:30,,21.0,,,web,ses_c42e7a5350e6,0.54,Hampi,Backwater Channel,nature
+uix_97950b31,usr_4405382c,poi,poi_57db80c0,search,2025-10-25T18:15:00+05:30,,,sunset viewpoint that is not crowded,en-IN,web,ses_fc74bacd0f24,0.08,Mysuru,Mysuru Lake,nature
+uix_58dd42aa,usr_31078309,poi,poi_0181afcd,like,2025-10-25T21:15:00+05:30,,,,,web,ses_7c2b0d22feee,0.89,Hampi,"Gallery of Modern Art, Hampi",museum
+uix_ff87c281,usr_985ca955,poi,poi_c66c8fbc,click,2025-10-26T04:00:00+05:30,,3.0,,,web,ses_07f0ef4579eb,,Mysuru,Sunset Point,nature
+uix_f4837fac,usr_ce269698,poi,poi_f08b4e0f,view,2025-10-27T19:00:00+05:30,40.0,19.0,,,web,ses_67ec46fc24a5,0.24,Gokarna,Rooftop Live Music,nightlife
+uix_12eb0d31,usr_b86dd891,poi,poi_01e251e5,save,2025-10-27T21:45:00+05:30,,,,,call_centre,ses_5006d3739efc,0.82,Gokarna,Hot Springs,wellness
+uix_36e854b0,usr_5b790166,poi,poi_bf53b848,like,2025-10-28T18:00:00+05:30,,,,,mobile_app,ses_544d7f9ce979,0.85,Hampi,Hilltop Shrine,religious
+uix_979b8b27,usr_3f50fbcb,poi,poi_c66c8fbc,click,2025-10-28T21:15:00+05:30,,14.0,,,mobile_app,ses_4bab160ace75,0.41,Mysuru,Sunset Point,nature
+uix_94087fee,usr_3d92578a,poi,poi_65bb95f4,book,2025-10-29T00:30:00+05:30,,,,,mobile_app,ses_eed672b5da33,0.99,Bengaluru,Riverside Lounge,nightlife
+uix_ac8767be,usr_b58bed55,poi,poi_7b530fba,search,2025-10-29T07:00:00+05:30,,,family hotel with a kids pool,ta,agent,ses_70924adc6f84,0.15,Gokarna,Hot Air Balloon Field,adventure
+uix_707ceb03,usr_90afe18c,poi,poi_73a4c36d,search,2025-10-29T16:45:00+05:30,,,street food tour in the evening,hi,mobile_app,ses_78a5e8f6365e,0.16,Gokarna,Yoga Shala,wellness
+uix_0bc7068f,usr_b1a4b433,poi,poi_ec746686,like,2025-10-29T19:15:00+05:30,,,,,web,ses_daf2ca14c6d3,0.89,Hampi,Hampi Stepwell,heritage
+uix_57ee9ebd,usr_e9d7fa81,poi,poi_b8364e1b,view,2025-10-30T00:00:00+05:30,29.0,22.0,,,web,ses_938da3095ed5,0.25,Hampi,Chhatri Complex,heritage
+uix_f64840f1,usr_6e6d6fef,poi,poi_5c5a5450,click,2025-10-30T20:00:00+05:30,,10.0,,,call_centre,ses_98268f852576,0.47,Mysuru,Hot Springs,wellness
+uix_5884eec1,usr_af8b77c2,poi,poi_cca907ed,book,2025-10-31T16:30:00+05:30,,,,,web,ses_ce8886358e45,0.97,Hampi,North Beach,beach
+uix_0e01ca69,usr_f60ade8b,poi,poi_3bab74a1,view,2025-11-01T03:00:00+05:30,5.0,24.0,,,web,ses_02f51333e211,0.29,Bengaluru,Lighthouse Beach,beach
+uix_6440d82a,usr_45175b03,poi,poi_14a52384,view,2025-11-01T16:15:00+05:30,28.0,19.0,,,mobile_app,ses_ee786b8b48aa,0.36,Hampi,Hampi Bazaar,shopping
+uix_8f38fb5d,usr_243cefe8,poi,poi_def88fc1,save,2025-11-02T04:15:00+05:30,,,,,mobile_app,ses_4bfc284496da,0.85,Gokarna,Ridge Lookout,viewpoint
+uix_86df2c48,usr_b0226153,poi,poi_78369b26,search,2025-11-02T04:30:00+05:30,,,heritage walk with a guide,en-IN,mobile_app,ses_321382cf868a,,Hampi,Fishermen's Cove,beach
+uix_e80ad228,usr_fedbd227,poi,poi_e5aee907,click,2025-11-03T08:45:00+05:30,,20.0,,,mobile_app,ses_f99a30ad8e08,0.41,Bengaluru,Ridge Lookout,viewpoint
+uix_a26a9418,usr_72d88a70,poi,poi_faf99e79,click,2025-11-03T17:45:00+05:30,,12.0,,,partner,ses_05666aad3c3c,0.45,Hampi,North Beach,beach
+uix_703c0630,usr_4d83499f,poi,poi_bf53b848,view,2025-11-04T05:15:00+05:30,13.0,13.0,,,partner,ses_335ab9b3639a,0.25,Hampi,Hilltop Shrine,religious
+uix_b1819701,usr_712600f0,poi,poi_30fe338a,view,2025-11-04T17:00:00+05:30,11.0,2.0,,,web,ses_63f7a6e4db18,0.25,Bengaluru,Quiet Bay,beach
+uix_3c891777,usr_b2c6fdd5,poi,poi_9737e8e9,like,2025-11-05T21:45:00+05:30,,,,,web,ses_c57a9b5e8b9c,0.71,Mysuru,Fishermen's Cove,beach
+uix_80447b88,usr_3c70603f,poi,poi_b95f08bb,dismiss,2025-11-07T23:15:00+05:30,,,,,web,ses_84dfdf7699ff,-0.65,Mysuru,Mysuru Stepwell,heritage
+uix_cfe349ee,usr_9db3efff,poi,poi_41d6dac1,click,2025-11-08T06:15:00+05:30,,20.0,,,web,ses_b6cf81e081c5,0.45,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_1718c0ac,usr_c8025f92,poi,poi_666004ed,view,2025-11-08T17:15:00+05:30,4.0,2.0,,,partner,ses_ef11fe79cd15,0.35,Mysuru,Rock Climbing Wall,adventure
+uix_d8acdee4,usr_196ca537,poi,poi_aef75f2a,like,2025-11-08T20:00:00+05:30,,,,,web,ses_b8dee0b9e23b,,Bengaluru,Rooftop Live Music,nightlife
+uix_4421f1ff,usr_bff7bdb8,poi,poi_bf53b848,save,2025-11-09T02:30:00+05:30,,,,,mobile_app,ses_961be17435b7,,Hampi,Hilltop Shrine,religious
+uix_18000513,usr_0b483652,poi,poi_82ff3dc4,view,2025-11-10T10:30:00+05:30,6.0,1.0,,,mobile_app,ses_787dda9bd63f,,Gokarna,Watchtower Terrace,viewpoint
+uix_313eed7d,usr_8f0039c0,poi,poi_30fe338a,dismiss,2025-11-10T12:00:00+05:30,,,,,web,ses_613efbb8ea3e,-0.51,Bengaluru,Quiet Bay,beach
+uix_ca3ce222,usr_1217680f,poi,poi_6f0e4bb1,book,2025-11-11T06:00:00+05:30,,,,,web,ses_a0c738ef2fcd,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_e00560ac,usr_5c38267a,poi,poi_f08b4e0f,dismiss,2025-11-12T07:15:00+05:30,,,,,web,ses_32f119feb22e,-0.68,Gokarna,Rooftop Live Music,nightlife
+uix_160061a5,usr_ef82139e,poi,poi_7b530fba,click,2025-11-12T18:30:00+05:30,,23.0,,,web,ses_9ae439bd8824,0.47,Gokarna,Hot Air Balloon Field,adventure
+uix_06d5ca32,usr_ba25cb52,poi,poi_9f4c8d7a,view,2025-11-12T23:30:00+05:30,2.0,6.0,,,call_centre,ses_5c84fa0b8057,0.33,Gokarna,Textile Museum,museum
+uix_71664a94,usr_7e340c2a,poi,poi_c66c8fbc,like,2025-11-13T03:45:00+05:30,,,,,web,ses_d8c6961df618,0.76,Mysuru,Sunset Point,nature
+uix_5557d9eb,usr_8cace6bd,poi,poi_31a91abe,view,2025-11-13T10:00:00+05:30,15.0,16.0,,,mobile_app,ses_5a484f680418,0.37,Bengaluru,Tea Estate Trail,nature
+uix_ffc962d2,usr_4cb26745,poi,poi_6931cf3c,like,2025-11-13T15:00:00+05:30,,,,,partner,ses_42467595b858,0.86,Hampi,Handloom Cooperative,shopping
+uix_fe5b4d48,usr_6c5b2519,poi,poi_e66efa5a,save,2025-11-13T16:45:00+05:30,,,,,web,ses_0c7a269049ba,0.93,Hampi,Rooftop Live Music,nightlife
+uix_c0034eb9,usr_8317ab30,poi,poi_ec746686,view,2025-11-15T01:45:00+05:30,13.0,24.0,,,web,ses_f9bc61a0905c,0.37,Hampi,Hampi Stepwell,heritage
+uix_d048fb9c,usr_05d0be25,poi,poi_98ccdcef,view,2025-11-15T01:45:00+05:30,16.0,10.0,,,mobile_app,ses_20d3acaf7363,0.38,Gokarna,Kayaking at Gokarna,adventure
+uix_7a70cdbc,usr_1a6892bf,poi,poi_0181afcd,view,2025-11-15T13:45:00+05:30,12.0,4.0,,,mobile_app,ses_c15e94b3b56b,,Hampi,"Gallery of Modern Art, Hampi",museum
+uix_6bc70740,usr_6edece59,poi,poi_8f578694,search,2025-11-16T15:45:00+05:30,,,quiet 4 star near the beach with a pool,en-IN,web,ses_420587be292a,0.08,Mysuru,Mysuru Stepwell,heritage
+uix_860c3c04,usr_36c3dbed,poi,poi_9a7e2384,view,2025-11-16T18:45:00+05:30,23.0,7.0,,,mobile_app,ses_853737337e36,0.3,Mysuru,Hot Springs,wellness
+uix_201e84bd,usr_aef2d4f6,poi,poi_01e251e5,search,2025-11-17T16:45:00+05:30,,,step free hotel in the old town,ta,web,ses_10b8d42718b4,0.14,Gokarna,Hot Springs,wellness
+uix_40b6b0d5,usr_664c590c,poi,poi_82ff3dc4,save,2025-11-18T03:15:00+05:30,,,,,web,ses_16a22d72dce7,0.92,Gokarna,Watchtower Terrace,viewpoint
+uix_264b00b1,usr_ada33731,poi,poi_7b530fba,click,2025-11-20T06:30:00+05:30,,5.0,,,mobile_app,ses_084a9164e607,0.49,Gokarna,Hot Air Balloon Field,adventure
+uix_74d598e0,usr_1549bc70,poi,poi_aef75f2a,click,2025-11-22T15:45:00+05:30,,14.0,,,call_centre,ses_243db75fe5a0,0.6,Bengaluru,Rooftop Live Music,nightlife
+uix_d4b4235f,usr_5b790166,poi,poi_d10153d7,view,2025-11-23T18:15:00+05:30,33.0,11.0,,,mobile_app,ses_dc45c8f850d3,0.25,Gokarna,Hot Springs,wellness
+uix_cd1c6a3a,usr_378b6f36,poi,poi_def88fc1,view,2025-11-23T22:00:00+05:30,59.0,4.0,,,mobile_app,ses_b4c00313bd18,0.22,Gokarna,Ridge Lookout,viewpoint
+uix_ac675387,usr_7af770b2,poi,poi_57db80c0,view,2025-11-23T23:15:00+05:30,16.0,11.0,,,mobile_app,ses_0aa143f93477,,Mysuru,Mysuru Lake,nature
+uix_c787e632,usr_5c93d2d8,poi,poi_8df3456f,view,2025-11-24T14:00:00+05:30,22.0,7.0,,,web,ses_0c529a6c6263,0.22,Mysuru,Crocodile Park,wildlife
+uix_2eba3a28,usr_31078309,poi,poi_c07155aa,click,2025-11-24T23:00:00+05:30,,7.0,,,mobile_app,ses_396c3329a3cf,0.42,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_f42e9665,usr_b34877aa,poi,poi_9f4c8d7a,search,2025-11-25T20:30:00+05:30,,,honeymoon package with a private pool,hi,mobile_app,ses_2e2022175f43,,Gokarna,Textile Museum,museum
+uix_9680e035,usr_8cace6bd,poi,poi_faf99e79,save,2025-11-25T21:45:00+05:30,,,,,mobile_app,ses_1c64dff4664d,,Hampi,North Beach,beach
+uix_d0c9b2d6,usr_94de7192,poi,poi_9a0ae1b1,click,2025-11-27T00:00:00+05:30,,14.0,,,mobile_app,ses_e90ec5d53c70,0.41,Mysuru,Yoga Shala,wellness
+uix_7db16d5c,usr_76bba6d8,poi,poi_3bab74a1,view,2025-11-27T16:30:00+05:30,40.0,19.0,,,call_centre,ses_fbfe06b7cb39,0.23,Bengaluru,Lighthouse Beach,beach
+uix_daa2b984,usr_8a133f67,poi,poi_c66c8fbc,view,2025-11-29T04:30:00+05:30,160.0,4.0,,,web,ses_9d216f3ac3a5,0.25,Mysuru,Sunset Point,nature
+uix_6ad70c37,usr_7af770b2,poi,poi_78369b26,view,2025-11-30T11:15:00+05:30,21.0,9.0,,,agent,ses_439ef1cc8a0a,0.37,Hampi,Fishermen's Cove,beach
+uix_3bde002c,usr_5e79c66a,poi,poi_650bd47a,view,2025-11-30T13:00:00+05:30,18.0,4.0,,,web,ses_eecdc0c8968c,0.31,Hampi,Jain Temple Complex,religious
+uix_3b0ff106,usr_12f95c97,poi,poi_aef75f2a,save,2025-11-30T14:45:00+05:30,,,,,mobile_app,ses_6c25098ff7d1,0.92,Bengaluru,Rooftop Live Music,nightlife
+uix_c0bf472a,usr_05e40dfc,poi,poi_6f0e4bb1,view,2025-12-01T04:15:00+05:30,8.0,4.0,,,mobile_app,ses_d62dc5c49f73,0.2,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_7af76df0,usr_df582802,poi,poi_c295f116,view,2025-12-01T05:15:00+05:30,9.0,13.0,,,web,ses_e2155c0f0fc9,,Mysuru,Zipline Point,adventure
+uix_1332a21e,usr_40edb5af,poi,poi_231377ba,view,2025-12-01T06:15:00+05:30,36.0,13.0,,,mobile_app,ses_621c932c0b35,0.26,Mysuru,Rock Garden,nature
+uix_1fd995be,usr_13971676,poi,poi_def88fc1,share,2025-12-01T10:30:00+05:30,,,,,mobile_app,ses_4164d529caba,,Gokarna,Ridge Lookout,viewpoint
+uix_56f402dd,usr_bcc051ad,poi,poi_666004ed,view,2025-12-01T12:00:00+05:30,9.0,16.0,,,web,ses_81c9ac38b4a1,0.2,Mysuru,Rock Climbing Wall,adventure
+uix_680d19d7,usr_bf1a0bc8,poi,poi_97a3672d,search,2025-12-02T06:45:00+05:30,,,step free hotel in the old town,en-IN,mobile_app,ses_a782b0d87bcc,,Bengaluru,Bengaluru Bazaar,shopping
+uix_1313df37,usr_b829ab46,poi,poi_aef75f2a,search,2025-12-02T10:30:00+05:30,,,honeymoon package with a private pool,hi,web,ses_8b3a19e784c0,0.04,Bengaluru,Rooftop Live Music,nightlife
+uix_1c8e47de,usr_70139660,poi,poi_c295f116,like,2025-12-03T08:00:00+05:30,,,,,mobile_app,ses_7f1fb4176529,0.87,Mysuru,Zipline Point,adventure
+uix_0eaa17ba,usr_b10b045a,poi,poi_9f4c8d7a,search,2025-12-04T11:45:00+05:30,,,vegetarian friendly place near the temple,hi,web,ses_93cd3de7f078,0.06,Gokarna,Textile Museum,museum
+uix_74a973a8,usr_57798fdb,poi,poi_98ccdcef,save,2025-12-05T01:15:00+05:30,,,,,mobile_app,ses_19d054119593,0.83,Gokarna,Kayaking at Gokarna,adventure
+uix_f21ed351,usr_11c77a9c,poi,poi_3bab74a1,view,2025-12-05T07:30:00+05:30,56.0,1.0,,,mobile_app,ses_d5f31a0bb14c,0.2,Bengaluru,Lighthouse Beach,beach
+uix_e70d36b4,usr_243cefe8,poi,poi_14a52384,view,2025-12-06T16:00:00+05:30,21.0,24.0,,,web,ses_3b2bd05da782,0.23,Hampi,Hampi Bazaar,shopping
+uix_a72c73ce,usr_af8b77c2,poi,poi_e66efa5a,like,2025-12-06T18:15:00+05:30,,,,,mobile_app,ses_53c994f4c397,0.85,Hampi,Rooftop Live Music,nightlife
+uix_de10a2f7,usr_05a65b61,poi,poi_666004ed,view,2025-12-08T08:45:00+05:30,6.0,23.0,,,web,ses_5c25768076bd,,Mysuru,Rock Climbing Wall,adventure
+uix_283b8b95,usr_ea41e115,poi,poi_d10153d7,search,2025-12-08T20:30:00+05:30,,,step free hotel in the old town,ta,web,ses_fa6d8ff9cf3b,0.18,Gokarna,Hot Springs,wellness
+uix_efa139af,usr_32a5a217,poi,poi_9a7e2384,view,2025-12-09T01:00:00+05:30,156.0,4.0,,,web,ses_57abb7b58e1e,0.21,Mysuru,Hot Springs,wellness
+uix_2f76a6d6,usr_d23b92e9,poi,poi_3bab74a1,click,2025-12-09T17:45:00+05:30,,24.0,,,mobile_app,ses_7822cbdd5b21,0.54,Bengaluru,Lighthouse Beach,beach
+uix_9996d51a,usr_2c93ab7f,poi,poi_def88fc1,click,2025-12-11T10:15:00+05:30,,10.0,,,mobile_app,ses_474d8e022cb8,,Gokarna,Ridge Lookout,viewpoint
+uix_817700bf,usr_8f0039c0,poi,poi_6f0e4bb1,dismiss,2025-12-12T11:00:00+05:30,,,,,web,ses_c217cbc246ee,-0.67,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_f37c6bf8,usr_05d0be25,poi,poi_57db80c0,like,2025-12-12T13:00:00+05:30,,,,,web,ses_3b48aeb923c6,0.82,Mysuru,Mysuru Lake,nature
+uix_1007ec1f,usr_07f03d4c,poi,poi_9737e8e9,like,2025-12-13T13:00:00+05:30,,,,,mobile_app,ses_d25e4e04e7f2,0.88,Mysuru,Fishermen's Cove,beach
+uix_b1a909ca,usr_a25f0129,poi,poi_e70a02d6,save,2025-12-13T20:45:00+05:30,,,,,mobile_app,ses_1ebce48848ea,,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_9632bc74,usr_693c20b9,poi,poi_55ce6c84,click,2025-12-14T16:45:00+05:30,,20.0,,,mobile_app,ses_d1cd69f77d48,,Mysuru,Chhatri Complex,heritage
+uix_272bd255,usr_1cfaf7a0,poi,poi_9a0ae1b1,click,2025-12-14T22:45:00+05:30,,1.0,,,mobile_app,ses_9f04fba67377,,Mysuru,Yoga Shala,wellness
+uix_344bd688,usr_21fe0c1f,poi,poi_650bd47a,view,2025-12-15T03:00:00+05:30,2.0,19.0,,,web,ses_2d4562f3bbb5,0.32,Hampi,Jain Temple Complex,religious
+uix_2e61c1ff,usr_e9e3f281,poi,poi_41d6dac1,dismiss,2025-12-15T11:15:00+05:30,,,,,agent,ses_3735b1789187,-0.66,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_393d718c,usr_0c1ce238,poi,poi_65bb95f4,click,2025-12-15T16:15:00+05:30,,11.0,,,mobile_app,ses_e12f73cab57f,0.53,Bengaluru,Riverside Lounge,nightlife
+uix_bf5504c4,usr_bc67142c,poi,poi_97a3672d,view,2025-12-15T19:30:00+05:30,26.0,12.0,,,web,ses_a1bbaf619181,0.37,Bengaluru,Bengaluru Bazaar,shopping
+uix_22719908,usr_2c93ab7f,poi,poi_d9d0c25c,click,2025-12-16T07:45:00+05:30,,11.0,,,mobile_app,ses_f96ba7f451ad,0.5,Hampi,Hampi Lake,nature
+uix_d4adeb4c,usr_36c3dbed,poi,poi_7b530fba,save,2025-12-17T03:30:00+05:30,,,,,mobile_app,ses_45df7d155156,,Gokarna,Hot Air Balloon Field,adventure
+uix_1b9e2284,usr_f6db29eb,poi,poi_78369b26,view,2025-12-17T10:45:00+05:30,20.0,17.0,,,mobile_app,ses_a2d791a6a7a7,0.34,Hampi,Fishermen's Cove,beach
+uix_7b22137a,usr_8e56e75b,poi,poi_fe46427e,view,2025-12-18T00:45:00+05:30,69.0,13.0,,,mobile_app,ses_1975bc25ce1b,0.37,Hampi,Puppet Museum,museum
+uix_784d9a58,usr_34f98272,poi,poi_231377ba,search,2025-12-18T09:45:00+05:30,,,wildlife day trip under 3000,hi,mobile_app,ses_75965f1b390c,0.18,Mysuru,Rock Garden,nature
+uix_95c6f0ea,usr_1f670e21,poi,poi_11738258,click,2025-12-18T14:00:00+05:30,,10.0,,,web,ses_bcee63046ad3,0.55,Bengaluru,Bengaluru Lake,nature
+uix_e3572207,usr_12f95c97,poi,poi_f6421157,share,2025-12-18T16:45:00+05:30,,,,,web,ses_551f6baf2eb8,0.71,Gokarna,Gokarna Viewpoint,viewpoint
+uix_6ba30252,usr_b8779399,poi,poi_aaf09068,save,2025-12-18T17:45:00+05:30,,,,,web,ses_59b4d819ee7f,0.83,Hampi,Rooftop Live Music,nightlife
+uix_ab46fc22,usr_d56927f7,poi,poi_650bd47a,like,2025-12-20T06:15:00+05:30,,,,,mobile_app,ses_a9e414182c73,0.8,Hampi,Jain Temple Complex,religious
+uix_92022d07,usr_1a6892bf,poi,poi_44db3209,search,2025-12-20T10:15:00+05:30,,,cheap homestay close to the station,en-IN,call_centre,ses_c9fada7624af,0.04,Mysuru,Mysuru Observatory,heritage
+uix_6615df88,usr_d56927f7,poi,poi_6f0e4bb1,search,2025-12-20T19:00:00+05:30,,,step free hotel in the old town,en-IN,web,ses_921da3f0620e,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_9c5b85ab,usr_fedbd227,poi,poi_97a3672d,share,2025-12-22T01:45:00+05:30,,,,,web,ses_2ac2907ab491,,Bengaluru,Bengaluru Bazaar,shopping
+uix_3e2ace87,usr_13971676,poi,poi_c295f116,click,2025-12-22T13:15:00+05:30,,19.0,,,mobile_app,ses_e1fc7ba24970,0.4,Mysuru,Zipline Point,adventure
+uix_0f05bc1a,usr_b10b045a,poi,poi_d9d0c25c,book,2025-12-23T08:30:00+05:30,,,,,partner,ses_7812837a9ad1,,Hampi,Hampi Lake,nature
+uix_c77188f4,usr_1f2ffeef,poi,poi_b8364e1b,view,2025-12-25T06:00:00+05:30,7.0,3.0,,,web,ses_d93d0a2627c4,0.26,Hampi,Chhatri Complex,heritage
+uix_73888d6f,usr_8180c222,poi,poi_57db80c0,search,2025-12-25T17:30:00+05:30,,,heritage walk with a guide,hi,mobile_app,ses_08e5b0c56671,,Mysuru,Mysuru Lake,nature
+uix_fdbfdc40,usr_d1c73fb8,poi,poi_aef75f2a,view,2025-12-25T18:15:00+05:30,11.0,5.0,,,web,ses_d8e083cb39dc,,Bengaluru,Rooftop Live Music,nightlife
+uix_76378d26,usr_5c38267a,poi,poi_41d6dac1,dismiss,2025-12-26T10:30:00+05:30,,,,,mobile_app,ses_143392f69afe,-0.66,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_a92875d9,usr_78afc45f,poi,poi_650bd47a,view,2025-12-26T17:30:00+05:30,6.0,1.0,,,mobile_app,ses_d9bb6831f852,0.36,Hampi,Jain Temple Complex,religious
+uix_70ed53dd,usr_378b6f36,poi,poi_5c5a5450,view,2025-12-27T14:15:00+05:30,403.0,3.0,,,mobile_app,ses_a1e8c9d1dde9,0.25,Mysuru,Hot Springs,wellness
+uix_fc7b8888,usr_8e56e75b,poi,poi_9737e8e9,save,2025-12-28T12:15:00+05:30,,,,,web,ses_71ad1677cf24,0.84,Mysuru,Fishermen's Cove,beach
+uix_4dd72b0a,usr_c36e8fdb,poi,poi_3bc08018,view,2025-12-29T10:45:00+05:30,33.0,14.0,,,web,ses_937d35e5f58a,0.4,Gokarna,Yoga Shala,wellness
+uix_65dfa969,usr_e2490a9e,poi,poi_c07155aa,save,2025-12-29T20:45:00+05:30,,,,,web,ses_ae24d9905167,,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_08cd8324,usr_b34877aa,poi,poi_faf99e79,dismiss,2025-12-30T19:00:00+05:30,,,,,mobile_app,ses_0b80d3989d7f,-0.53,Hampi,North Beach,beach
+uix_e2da17ff,usr_57995796,poi,poi_55ce6c84,click,2025-12-31T02:15:00+05:30,,20.0,,,web,ses_cf78f5e6e508,0.42,Mysuru,Chhatri Complex,heritage
+uix_cc7036b9,usr_57995796,poi,poi_3bc08018,view,2026-01-01T10:00:00+05:30,15.0,11.0,,,web,ses_7475b867efc4,0.39,Gokarna,Yoga Shala,wellness
+uix_6a183b2c,usr_36c3dbed,poi,poi_666004ed,view,2026-01-01T21:45:00+05:30,43.0,7.0,,,web,ses_1b6afe13da63,,Mysuru,Rock Climbing Wall,adventure
+uix_37aab53a,usr_20ea4b19,poi,poi_231377ba,like,2026-01-02T01:15:00+05:30,,,,,web,ses_1d99f43d77a2,0.82,Mysuru,Rock Garden,nature
+uix_5a315fe4,usr_2fc3b9a7,poi,poi_c07155aa,view,2026-01-03T18:30:00+05:30,48.0,20.0,,,web,ses_eb277fb64b49,0.29,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_4b66755b,usr_ef82139e,poi,poi_97a3672d,view,2026-01-05T09:30:00+05:30,11.0,11.0,,,partner,ses_7fa3ed941dbf,0.25,Bengaluru,Bengaluru Bazaar,shopping
+uix_711e1e99,usr_2bd5e70b,poi,poi_65bb95f4,view,2026-01-06T08:45:00+05:30,8.0,12.0,,,partner,ses_aca0e78dcb13,0.27,Bengaluru,Riverside Lounge,nightlife
+uix_a77dec56,usr_ca24d130,poi,poi_f9454648,search,2026-01-06T17:15:00+05:30,,,step free hotel in the old town,hi,mobile_app,ses_0a7047ceb909,0.16,Gokarna,Ayurveda Centre,wellness
+uix_0fb3d4aa,usr_0e3a6945,poi,poi_01e251e5,like,2026-01-06T22:45:00+05:30,,,,,mobile_app,ses_9e39c7b10e10,0.72,Gokarna,Hot Springs,wellness
+uix_5e0e1926,usr_0b483652,poi,poi_f6421157,view,2026-01-07T20:15:00+05:30,12.0,15.0,,,web,ses_14595044d76e,0.34,Gokarna,Gokarna Viewpoint,viewpoint
+uix_db020667,usr_2209582f,poi,poi_b8364e1b,view,2026-01-08T10:00:00+05:30,44.0,7.0,,,agent,ses_20f4a24408ef,0.35,Hampi,Chhatri Complex,heritage
+uix_6032b875,usr_e2966606,poi,poi_c07155aa,dismiss,2026-01-08T13:45:00+05:30,,,,,web,ses_e60cbf24ffd9,-0.52,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_2cedc75d,usr_e459a18c,poi,poi_57db80c0,like,2026-01-08T19:15:00+05:30,,,,,web,ses_094f93b56aaa,,Mysuru,Mysuru Lake,nature
+uix_504e8072,usr_c0f6428b,poi,poi_650bd47a,view,2026-01-08T21:45:00+05:30,31.0,3.0,,,web,ses_3a8171a2f18e,0.35,Hampi,Jain Temple Complex,religious
+uix_be935916,usr_88af6903,poi,poi_8f578694,search,2026-01-09T11:30:00+05:30,,,vegetarian friendly place near the temple,ta,mobile_app,ses_c245edcd2a29,0.19,Mysuru,Mysuru Stepwell,heritage
+uix_77cd1a26,usr_520d9624,poi,poi_65bb95f4,click,2026-01-10T10:30:00+05:30,,18.0,,,mobile_app,ses_0486ebf6e47b,0.49,Bengaluru,Riverside Lounge,nightlife
+uix_b99f5959,usr_4be86d73,poi,poi_cca907ed,view,2026-01-10T23:45:00+05:30,12.0,1.0,,,mobile_app,ses_2a843cb1496a,0.32,Hampi,North Beach,beach
+uix_3bc3da94,usr_44604a9d,poi,poi_55ce6c84,share,2026-01-11T03:45:00+05:30,,,,,mobile_app,ses_1e2198c8f3a7,,Mysuru,Chhatri Complex,heritage
+uix_a63767db,usr_8e84ba7a,poi,poi_44db3209,click,2026-01-11T08:30:00+05:30,,17.0,,,partner,ses_5b40525c2573,,Mysuru,Mysuru Observatory,heritage
+uix_89bdf986,usr_f7512c22,poi,poi_30fe338a,like,2026-01-11T18:15:00+05:30,,,,,partner,ses_aeb1364ba890,0.81,Bengaluru,Quiet Bay,beach
+uix_0a2ac463,usr_f271c461,poi,poi_97a3672d,view,2026-01-11T21:00:00+05:30,4.0,1.0,,,mobile_app,ses_d7be6ca0ac8e,0.37,Bengaluru,Bengaluru Bazaar,shopping
+uix_03a6818e,usr_ea269383,poi,poi_9f4c8d7a,save,2026-01-12T03:45:00+05:30,,,,,mobile_app,ses_9ee509d18b5e,0.78,Gokarna,Textile Museum,museum
+uix_bf48537e,usr_8f0039c0,poi,poi_6931cf3c,search,2026-01-12T16:15:00+05:30,,,sunset viewpoint that is not crowded,hi,partner,ses_5cff77297c83,,Hampi,Handloom Cooperative,shopping
+uix_2e8943fe,usr_ea269383,poi,poi_c66c8fbc,click,2026-01-13T20:15:00+05:30,,16.0,,,web,ses_19d2c8817331,0.51,Mysuru,Sunset Point,nature
+uix_2146cb09,usr_e5415ac7,poi,poi_666004ed,click,2026-01-14T08:00:00+05:30,,9.0,,,mobile_app,ses_11b8ac430a28,0.5,Mysuru,Rock Climbing Wall,adventure
+uix_34c6ebb6,usr_b8c5bfe0,poi,poi_97a3672d,view,2026-01-14T23:30:00+05:30,19.0,9.0,,,web,ses_994ce6a725e7,0.26,Bengaluru,Bengaluru Bazaar,shopping
+uix_682093f8,usr_2c93ab7f,poi,poi_78369b26,click,2026-01-15T13:00:00+05:30,,15.0,,,web,ses_b72382d34676,,Hampi,Fishermen's Cove,beach
+uix_dc3e39eb,usr_6e6d6fef,poi,poi_465030ce,click,2026-01-15T20:30:00+05:30,,19.0,,,web,ses_007c28abe3fd,0.56,Gokarna,Backwater Channel,nature
+uix_28539b85,usr_98a69060,poi,poi_41d6dac1,dismiss,2026-01-16T02:45:00+05:30,,,,,web,ses_51909897bb9e,-0.58,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_82ddb82f,usr_42202df5,poi,poi_f6421157,view,2026-01-17T13:00:00+05:30,7.0,11.0,,,mobile_app,ses_f49a3323e95a,0.27,Gokarna,Gokarna Viewpoint,viewpoint
+uix_1b568958,usr_76bba6d8,poi,poi_97a3672d,view,2026-01-19T01:45:00+05:30,16.0,12.0,,,partner,ses_8c3bc810f0cf,0.27,Bengaluru,Bengaluru Bazaar,shopping
+uix_a8d34e48,usr_12f95c97,poi,poi_55ce6c84,click,2026-01-20T15:00:00+05:30,,20.0,,,mobile_app,ses_db5cdae7fbcd,,Mysuru,Chhatri Complex,heritage
+uix_58fd9a1d,usr_b50df034,poi,poi_6931cf3c,search,2026-01-21T20:30:00+05:30,,,cheap homestay close to the station,ta,web,ses_8b0b4f00a2ad,0.08,Hampi,Handloom Cooperative,shopping
+uix_75ba042e,usr_68f38693,poi,poi_aaf09068,view,2026-01-24T05:45:00+05:30,13.0,12.0,,,web,ses_5067192ee5ad,0.31,Hampi,Rooftop Live Music,nightlife
+uix_830641a8,usr_0cc10db2,poi,poi_b8364e1b,view,2026-01-24T17:00:00+05:30,16.0,1.0,,,web,ses_66551f6ba9a1,0.23,Hampi,Chhatri Complex,heritage
+uix_b96aefb9,usr_e6dca418,poi,poi_faf99e79,click,2026-01-25T05:00:00+05:30,,1.0,,,web,ses_caf652f7fed2,0.5,Hampi,North Beach,beach
+uix_0e7ae882,usr_d3b4799e,poi,poi_aef75f2a,view,2026-01-25T19:30:00+05:30,24.0,3.0,,,mobile_app,ses_103c826c971d,0.32,Bengaluru,Rooftop Live Music,nightlife
+uix_a79528da,usr_805d11a5,poi,poi_231377ba,view,2026-01-26T10:00:00+05:30,93.0,22.0,,,web,ses_2cddf00ec8b9,0.33,Mysuru,Rock Garden,nature
+uix_b11af05f,usr_5385053d,poi,poi_5c5a5450,view,2026-01-26T17:15:00+05:30,53.0,22.0,,,partner,ses_d80a46ca44b9,0.21,Mysuru,Hot Springs,wellness
+uix_641d5c63,usr_f885e8af,poi,poi_e5aee907,like,2026-01-27T02:15:00+05:30,,,,,mobile_app,ses_e20d57cddd6c,,Bengaluru,Ridge Lookout,viewpoint
+uix_a8daa3f2,usr_dc1bd238,poi,poi_9418fe97,view,2026-01-28T12:45:00+05:30,47.0,19.0,,,web,ses_f818bcdc2b82,0.21,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_147331c3,usr_1436bbd8,poi,poi_faf99e79,like,2026-01-28T17:00:00+05:30,,,,,agent,ses_ed0f51953359,,Hampi,North Beach,beach
+uix_196e190d,usr_31078309,poi,poi_4354eb74,click,2026-01-28T19:45:00+05:30,,18.0,,,mobile_app,ses_1366dbd291e6,0.53,Hampi,Backwater Channel,nature
+uix_160e3188,usr_9694b4a3,poi,poi_9418fe97,view,2026-01-29T08:30:00+05:30,69.0,2.0,,,call_centre,ses_bd4fc938334e,0.36,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_c09e0940,usr_55a04c8d,poi,poi_9737e8e9,view,2026-01-29T12:45:00+05:30,21.0,9.0,,,web,ses_5fa7ae917b52,,Mysuru,Fishermen's Cove,beach
+uix_c8abe15e,usr_da5d7284,poi,poi_c409f08b,view,2026-01-31T05:30:00+05:30,11.0,20.0,,,web,ses_0d44e334149b,0.28,Bengaluru,Butterfly Reserve,wildlife
+uix_98274e8f,usr_fedbd227,poi,poi_44db3209,view,2026-01-31T23:15:00+05:30,30.0,15.0,,,web,ses_9b45070f942f,,Mysuru,Mysuru Observatory,heritage
+uix_6a99e13f,usr_57995796,poi,poi_11738258,view,2026-02-01T03:00:00+05:30,13.0,16.0,,,mobile_app,ses_f1b2f35a855c,0.34,Bengaluru,Bengaluru Lake,nature
+uix_084ede8e,usr_357e579a,poi,poi_aaf09068,share,2026-02-01T11:30:00+05:30,,,,,web,ses_af58ee1d2e2a,0.64,Hampi,Rooftop Live Music,nightlife
+uix_16862988,usr_d5abc35a,poi,poi_f6421157,share,2026-02-02T05:30:00+05:30,,,,,mobile_app,ses_2ef3752140f2,0.65,Gokarna,Gokarna Viewpoint,viewpoint
+uix_d55e3b46,usr_f7512c22,poi,poi_a2cbcb8a,save,2026-02-03T10:15:00+05:30,,,,,web,ses_6259ddff02a2,,Bengaluru,Cycling Loop,adventure
+uix_10792746,usr_1a6892bf,poi,poi_9418fe97,view,2026-02-04T01:00:00+05:30,52.0,4.0,,,web,ses_9bec0f104d15,0.37,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_8e6d451b,usr_d5dfb8d0,poi,poi_7b530fba,save,2026-02-04T19:45:00+05:30,,,,,web,ses_a4a43207169f,0.82,Gokarna,Hot Air Balloon Field,adventure
+uix_906a93d1,usr_e5415ac7,poi,poi_57db80c0,view,2026-02-04T22:30:00+05:30,19.0,9.0,,,web,ses_f773bb73ca00,,Mysuru,Mysuru Lake,nature
+uix_8126aad0,usr_ce38459a,poi,poi_e66efa5a,search,2026-02-05T22:15:00+05:30,,,family hotel with a kids pool,en-IN,web,ses_d76e8a00dfb6,,Hampi,Rooftop Live Music,nightlife
+uix_3d359a46,usr_76c235d5,poi,poi_2da4d492,click,2026-02-06T06:30:00+05:30,,21.0,,,mobile_app,ses_feaf802031f4,,Gokarna,Gokarna Lake,nature
+uix_5d8aa6a6,usr_4bf78f59,poi,poi_9a7e2384,click,2026-02-06T07:45:00+05:30,,13.0,,,web,ses_9c5c537c8641,0.52,Mysuru,Hot Springs,wellness
+uix_2af1f3e6,usr_b50df034,poi,poi_65bb95f4,like,2026-02-06T15:45:00+05:30,,,,,mobile_app,ses_7137c67f6233,0.77,Bengaluru,Riverside Lounge,nightlife
+uix_705a4073,usr_65b43f7e,poi,poi_f08b4e0f,save,2026-02-06T19:30:00+05:30,,,,,web,ses_cc49167affe9,0.88,Gokarna,Rooftop Live Music,nightlife
+uix_8d97de56,usr_651a4d17,poi,poi_7b530fba,click,2026-02-06T20:30:00+05:30,,15.0,,,mobile_app,ses_8315f8496a3d,0.52,Gokarna,Hot Air Balloon Field,adventure
+uix_fc52f879,usr_108e6f0f,poi,poi_57db80c0,search,2026-02-08T08:15:00+05:30,,,vegetarian friendly place near the temple,hi,mobile_app,ses_c142345e95e1,0.04,Mysuru,Mysuru Lake,nature
+uix_a960db69,usr_949a215d,poi,poi_65bb95f4,click,2026-02-08T15:15:00+05:30,,11.0,,,web,ses_a00e49ff703b,0.6,Bengaluru,Riverside Lounge,nightlife
+uix_e6391ab2,usr_c222c53a,poi,poi_01e251e5,like,2026-02-09T08:00:00+05:30,,,,,web,ses_0aa760054eba,0.76,Gokarna,Hot Springs,wellness
+uix_fde68aad,usr_1436bbd8,poi,poi_3bab74a1,search,2026-02-09T19:30:00+05:30,,,honeymoon package with a private pool,en-IN,web,ses_9a8f2b611f5c,0.0,Bengaluru,Lighthouse Beach,beach
+uix_1c54879b,usr_5a747250,poi,poi_fe46427e,save,2026-02-10T04:00:00+05:30,,,,,web,ses_9fda6934c5f2,0.93,Hampi,Puppet Museum,museum
+uix_cee209c3,usr_b10b045a,poi,poi_e66efa5a,view,2026-02-12T04:30:00+05:30,25.0,8.0,,,web,ses_106aedbe71a9,0.2,Hampi,Rooftop Live Music,nightlife
+uix_48251971,usr_ef2f6a43,poi,poi_3bab74a1,view,2026-02-12T08:00:00+05:30,104.0,24.0,,,mobile_app,ses_47d836a56d44,0.38,Bengaluru,Lighthouse Beach,beach
+uix_eff412f7,usr_8eb4e3e7,poi,poi_8f578694,view,2026-02-12T11:30:00+05:30,38.0,17.0,,,web,ses_e094d4928b78,0.36,Mysuru,Mysuru Stepwell,heritage
+uix_28e076e6,usr_6ec8f18d,poi,poi_31a91abe,view,2026-02-12T15:15:00+05:30,7.0,10.0,,,call_centre,ses_6abbb822da97,,Bengaluru,Tea Estate Trail,nature
+uix_0c05d1ea,usr_64eaee79,poi,poi_9f4c8d7a,like,2026-02-13T03:45:00+05:30,,,,,mobile_app,ses_1455b63d4e82,,Gokarna,Textile Museum,museum
+uix_5475a794,usr_72d88a70,poi,poi_231377ba,click,2026-02-16T17:00:00+05:30,,5.0,,,mobile_app,ses_97bdc55813b9,0.49,Mysuru,Rock Garden,nature
+uix_b1fe6417,usr_96b84c82,poi,poi_666004ed,book,2026-02-16T17:15:00+05:30,,,,,web,ses_a91cb3052303,1.09,Mysuru,Rock Climbing Wall,adventure
+uix_ee7c639d,usr_76bba6d8,poi,poi_78369b26,dismiss,2026-02-17T12:45:00+05:30,,,,,mobile_app,ses_43e982960004,-0.6,Hampi,Fishermen's Cove,beach
+uix_da171a6a,usr_759b4145,poi,poi_9a0ae1b1,share,2026-02-18T16:00:00+05:30,,,,,web,ses_93af808a0e96,0.76,Mysuru,Yoga Shala,wellness
+uix_67170dbd,usr_f7077299,poi,poi_9f4c8d7a,search,2026-02-20T03:30:00+05:30,,,quiet 4 star near the beach with a pool,ta,web,ses_8676873d3ea1,0.17,Gokarna,Textile Museum,museum
+uix_b69ea000,usr_0b483652,poi,poi_ec746686,view,2026-02-20T04:45:00+05:30,34.0,19.0,,,web,ses_f35de5112653,,Hampi,Hampi Stepwell,heritage
+uix_b73bb492,usr_3f50fbcb,poi,poi_c66c8fbc,view,2026-02-20T06:15:00+05:30,137.0,2.0,,,mobile_app,ses_4f0c14bd6389,0.34,Mysuru,Sunset Point,nature
+uix_24940201,usr_378b6f36,poi,poi_5a548df2,click,2026-02-22T02:30:00+05:30,,11.0,,,partner,ses_c1acda79bb70,,Bengaluru,Antique Lane,shopping
+uix_cf4aa8d2,usr_d23b92e9,poi,poi_55ce6c84,view,2026-02-22T05:30:00+05:30,161.0,24.0,,,mobile_app,ses_dcf6d0215996,0.35,Mysuru,Chhatri Complex,heritage
+uix_2fa813c6,usr_0b8f3bdc,poi,poi_9418fe97,click,2026-02-22T23:30:00+05:30,,11.0,,,mobile_app,ses_1ed0c0866239,0.51,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_5c357eae,usr_6e20f92e,poi,poi_d9d0c25c,view,2026-02-23T02:00:00+05:30,10.0,21.0,,,web,ses_7c92f8f0ecb5,0.28,Hampi,Hampi Lake,nature
+uix_1408e166,usr_1f2ffeef,poi,poi_231377ba,click,2026-02-23T09:00:00+05:30,,14.0,,,mobile_app,ses_3291203431e7,0.52,Mysuru,Rock Garden,nature
+uix_4a9e03d2,usr_e5415ac7,poi,poi_65bb95f4,view,2026-02-23T09:00:00+05:30,21.0,19.0,,,mobile_app,ses_7e98322d6857,0.37,Bengaluru,Riverside Lounge,nightlife
+uix_ed429d1c,usr_8cace6bd,poi,poi_44db3209,view,2026-02-23T17:00:00+05:30,16.0,24.0,,,web,ses_3311a66f36ab,0.35,Mysuru,Mysuru Observatory,heritage
+uix_4726beae,usr_4f7fc3a8,poi,poi_b95f08bb,like,2026-02-24T01:45:00+05:30,,,,,mobile_app,ses_f76090574de4,0.87,Mysuru,Mysuru Stepwell,heritage
+uix_64fb3e15,usr_6c3fae7b,poi,poi_2da4d492,click,2026-02-24T05:45:00+05:30,,16.0,,,web,ses_a56323fceda8,0.41,Gokarna,Gokarna Lake,nature
+uix_27fbd920,usr_243cefe8,poi,poi_9418fe97,click,2026-02-24T09:15:00+05:30,,24.0,,,web,ses_3edf36241849,0.4,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_2d408faf,usr_f60ade8b,poi,poi_4354eb74,click,2026-02-24T12:45:00+05:30,,5.0,,,mobile_app,ses_447f1630a991,0.57,Hampi,Backwater Channel,nature
+uix_313c3d65,usr_3038e2f7,poi,poi_5a548df2,view,2026-02-27T04:00:00+05:30,66.0,4.0,,,web,ses_e9fdb1bc2472,0.37,Bengaluru,Antique Lane,shopping
+uix_aa3fb236,usr_243cefe8,poi,poi_c409f08b,view,2026-02-27T21:45:00+05:30,16.0,21.0,,,mobile_app,ses_173dda2e829b,0.4,Bengaluru,Butterfly Reserve,wildlife
+uix_554692d8,usr_d5dfb8d0,poi,poi_c295f116,save,2026-02-28T06:15:00+05:30,,,,,web,ses_3a2f2c980a78,0.81,Mysuru,Zipline Point,adventure
+uix_39cc4b60,usr_a6999f45,poi,poi_9f4c8d7a,view,2026-03-01T14:30:00+05:30,34.0,20.0,,,web,ses_2fa43134ca6c,0.4,Gokarna,Textile Museum,museum
+uix_5435181c,usr_f885e8af,poi,poi_55ce6c84,view,2026-03-02T09:15:00+05:30,88.0,16.0,,,mobile_app,ses_646c43b1ca84,,Mysuru,Chhatri Complex,heritage
+uix_70a05a20,usr_8b7cab66,poi,poi_ec746686,view,2026-03-02T10:45:00+05:30,34.0,3.0,,,mobile_app,ses_f950d98684dc,0.35,Hampi,Hampi Stepwell,heritage
+uix_b6722a4e,usr_464e9998,poi,poi_9737e8e9,save,2026-03-02T15:45:00+05:30,,,,,mobile_app,ses_130c283ee50d,0.86,Mysuru,Fishermen's Cove,beach
+uix_3d9af859,usr_1f2ffeef,poi,poi_30fe338a,view,2026-03-03T12:30:00+05:30,35.0,22.0,,,mobile_app,ses_213a513958db,,Bengaluru,Quiet Bay,beach
+uix_900773f2,usr_36c3dbed,poi,poi_31a91abe,view,2026-03-03T14:15:00+05:30,4.0,9.0,,,web,ses_51a7c4f253bc,0.4,Bengaluru,Tea Estate Trail,nature
+uix_1f77e69c,usr_651a4d17,poi,poi_82ff3dc4,view,2026-03-03T20:45:00+05:30,34.0,1.0,,,web,ses_976249c12fec,0.23,Gokarna,Watchtower Terrace,viewpoint
+uix_680fa698,usr_6c3fae7b,poi,poi_78369b26,view,2026-03-05T10:30:00+05:30,7.0,16.0,,,mobile_app,ses_3721021b8d92,0.24,Hampi,Fishermen's Cove,beach
+uix_1b0d0305,usr_7d0ce609,poi,poi_650bd47a,view,2026-03-05T15:45:00+05:30,23.0,17.0,,,web,ses_96673d82d0a2,,Hampi,Jain Temple Complex,religious
+uix_585d66e5,usr_2b11a6c9,poi,poi_f6421157,share,2026-03-06T00:00:00+05:30,,,,,web,ses_00fe5aa0cfd4,0.69,Gokarna,Gokarna Viewpoint,viewpoint
+uix_cf76113f,usr_95492664,poi,poi_ec746686,click,2026-03-07T02:45:00+05:30,,22.0,,,mobile_app,ses_86ed9e6096bb,0.53,Hampi,Hampi Stepwell,heritage
+uix_c6aad010,usr_d56927f7,poi,poi_aef75f2a,search,2026-03-07T04:00:00+05:30,,,sunset viewpoint that is not crowded,hi,call_centre,ses_ffe3ae312990,0.07,Bengaluru,Rooftop Live Music,nightlife
+uix_da441061,usr_f855344d,poi,poi_57db80c0,book,2026-03-07T17:15:00+05:30,,,,,partner,ses_0b9456ff40a2,1.04,Mysuru,Mysuru Lake,nature
+uix_c96897bd,usr_9d604e2e,poi,poi_fe46427e,book,2026-03-07T17:15:00+05:30,,,,,mobile_app,ses_e4b1944ab34e,1.07,Hampi,Puppet Museum,museum
+uix_2a49ce54,usr_1436bbd8,poi,poi_9a7e2384,view,2026-03-07T19:00:00+05:30,18.0,18.0,,,mobile_app,ses_f3e40a0054db,,Mysuru,Hot Springs,wellness
+uix_551163e5,usr_5e79c66a,poi,poi_a2cbcb8a,click,2026-03-08T00:15:00+05:30,,15.0,,,mobile_app,ses_555853f8926b,0.5,Bengaluru,Cycling Loop,adventure
+uix_9d22a8d4,usr_7c7b9fd7,poi,poi_f6421157,click,2026-03-08T06:30:00+05:30,,1.0,,,web,ses_bcd74c7c3cdb,0.53,Gokarna,Gokarna Viewpoint,viewpoint
+uix_33f02b99,usr_fc8fd348,poi,poi_65bb95f4,click,2026-03-08T08:15:00+05:30,,2.0,,,web,ses_9b28de8706e1,,Bengaluru,Riverside Lounge,nightlife
+uix_edab98c8,usr_5e79c66a,poi,poi_98ccdcef,search,2026-03-09T21:00:00+05:30,,,wildlife day trip under 3000,hi,mobile_app,ses_212398360ad7,0.08,Gokarna,Kayaking at Gokarna,adventure
+uix_e91998b4,usr_7da99ef5,poi,poi_cca907ed,click,2026-03-10T01:15:00+05:30,,23.0,,,mobile_app,ses_6a2d3315b1d5,0.4,Hampi,North Beach,beach
+uix_03936650,usr_ea269383,poi,poi_41d6dac1,view,2026-03-10T04:45:00+05:30,67.0,18.0,,,web,ses_a54f5c214cc2,0.23,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_fe7f1bb8,usr_fc8fd348,poi,poi_faf99e79,click,2026-03-11T23:45:00+05:30,,17.0,,,web,ses_2a9e7bc96fed,0.44,Hampi,North Beach,beach
+uix_fdcf703a,usr_e9e3f281,poi,poi_98ccdcef,book,2026-03-12T13:15:00+05:30,,,,,web,ses_569b385d5de3,,Gokarna,Kayaking at Gokarna,adventure
+uix_2f81b128,usr_520d9624,poi,poi_5c5a5450,save,2026-03-12T22:00:00+05:30,,,,,web,ses_268417d84d9b,,Mysuru,Hot Springs,wellness
+uix_f548bbfd,usr_d1c73fb8,poi,poi_c07155aa,view,2026-03-12T22:00:00+05:30,140.0,7.0,,,mobile_app,ses_b6f06b64b587,0.36,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_4063835a,usr_410809ba,poi,poi_57db80c0,click,2026-03-13T07:15:00+05:30,,10.0,,,web,ses_d9c155e2c4bf,0.4,Mysuru,Mysuru Lake,nature
+uix_b8102ed0,usr_71b26f80,poi,poi_44db3209,view,2026-03-13T23:00:00+05:30,38.0,12.0,,,mobile_app,ses_bd6cbfc87b93,0.34,Mysuru,Mysuru Observatory,heritage
+uix_8c54e609,usr_65b43f7e,poi,poi_f9454648,view,2026-03-16T23:00:00+05:30,53.0,2.0,,,mobile_app,ses_c8f2bcda0b84,0.31,Gokarna,Ayurveda Centre,wellness
+uix_3a5f2e37,usr_0c1ce238,poi,poi_2da4d492,like,2026-03-17T13:30:00+05:30,,,,,mobile_app,ses_f374324b2366,0.74,Gokarna,Gokarna Lake,nature
+uix_41e7d35f,usr_fedbd227,poi,poi_9418fe97,search,2026-03-18T13:45:00+05:30,,,quiet 4 star near the beach with a pool,en-IN,call_centre,ses_5ceaf02be307,0.13,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_f1882a44,usr_5c93d2d8,poi,poi_9737e8e9,like,2026-03-18T17:30:00+05:30,,,,,mobile_app,ses_a33ffc2fcbfb,0.84,Mysuru,Fishermen's Cove,beach
+uix_68af1e86,usr_5f22c672,poi,poi_6931cf3c,view,2026-03-20T07:00:00+05:30,7.0,5.0,,,mobile_app,ses_15c5c45de06a,0.35,Hampi,Handloom Cooperative,shopping
+uix_39278867,usr_b10b045a,poi,poi_78369b26,view,2026-03-20T09:00:00+05:30,28.0,5.0,,,web,ses_4926d23e36b6,,Hampi,Fishermen's Cove,beach
+uix_cf0a4047,usr_33bed572,poi,poi_bf53b848,view,2026-03-21T01:15:00+05:30,34.0,17.0,,,mobile_app,ses_04651fc47a09,0.21,Hampi,Hilltop Shrine,religious
+uix_102566a7,usr_fc8fd348,poi,poi_e66efa5a,like,2026-03-21T07:45:00+05:30,,,,,web,ses_49ec792a3270,0.86,Hampi,Rooftop Live Music,nightlife
+uix_108b959e,usr_36c3dbed,poi,poi_9737e8e9,save,2026-03-21T09:30:00+05:30,,,,,mobile_app,ses_76bea3179eb5,0.79,Mysuru,Fishermen's Cove,beach
+uix_363c0ad1,usr_5c93d2d8,poi,poi_5c5a5450,search,2026-03-21T10:00:00+05:30,,,wildlife day trip under 3000,en-IN,web,ses_8ecc1e41de1f,,Mysuru,Hot Springs,wellness
+uix_96aa9d64,usr_1436bbd8,poi,poi_55ce6c84,dismiss,2026-03-21T16:30:00+05:30,,,,,partner,ses_cd6cac7e104a,,Mysuru,Chhatri Complex,heritage
+uix_6cca4b7c,usr_f855344d,poi,poi_231377ba,view,2026-03-21T20:30:00+05:30,29.0,24.0,,,mobile_app,ses_c4e9e40ec1be,0.3,Mysuru,Rock Garden,nature
+uix_cdd39649,usr_d848a275,poi,poi_aaf09068,view,2026-03-22T00:30:00+05:30,47.0,21.0,,,mobile_app,ses_7360c498a475,0.39,Hampi,Rooftop Live Music,nightlife
+uix_2b245059,usr_5dec704e,poi,poi_3ca459f1,view,2026-03-22T10:15:00+05:30,89.0,19.0,,,web,ses_8b108dd498b4,0.26,Mysuru,Fishermen's Cove,beach
+uix_8d3e06f3,usr_d848a275,poi,poi_aaf09068,click,2026-03-22T10:15:00+05:30,,16.0,,,web,ses_4fc8d033af6f,0.43,Hampi,Rooftop Live Music,nightlife
+uix_10e56911,usr_2dd33665,poi,poi_e70a02d6,save,2026-03-22T16:15:00+05:30,,,,,web,ses_00ff80f33639,,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_c677e4a7,usr_d20b2a69,poi,poi_30fe338a,book,2026-03-22T16:15:00+05:30,,,,,mobile_app,ses_635b224a6cb6,1.02,Bengaluru,Quiet Bay,beach
+uix_00299390,usr_aef2d4f6,poi,poi_6f0e4bb1,search,2026-03-23T19:00:00+05:30,,,honeymoon package with a private pool,ta,mobile_app,ses_bd660da33788,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_86c8de33,usr_ea41e115,poi,poi_ec746686,like,2026-03-24T04:15:00+05:30,,,,,mobile_app,ses_7e6dd206e7b8,,Hampi,Hampi Stepwell,heritage
+uix_9ed71e9d,usr_3038e2f7,poi,poi_f6421157,like,2026-03-25T18:30:00+05:30,,,,,web,ses_b032c65cf8bb,0.71,Gokarna,Gokarna Viewpoint,viewpoint
+uix_cc172dfa,usr_e2490a9e,poi,poi_c07155aa,click,2026-03-25T22:30:00+05:30,,24.0,,,mobile_app,ses_f85484f42525,0.53,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_2881861f,usr_fc8fd348,poi,poi_8f578694,view,2026-03-26T21:15:00+05:30,75.0,15.0,,,mobile_app,ses_87829a457973,0.38,Mysuru,Mysuru Stepwell,heritage
+uix_56939949,usr_96b84c82,poi,poi_9a0ae1b1,save,2026-03-27T00:45:00+05:30,,,,,partner,ses_7323deb26ae2,0.79,Mysuru,Yoga Shala,wellness
+uix_8695775b,usr_44604a9d,poi,poi_82ff3dc4,dismiss,2026-03-27T18:15:00+05:30,,,,,mobile_app,ses_3c7eda87c925,-0.55,Gokarna,Watchtower Terrace,viewpoint
+uix_fc393c0d,usr_96a8d3c5,poi,poi_ec746686,click,2026-03-29T08:45:00+05:30,,3.0,,,mobile_app,ses_3709c0b8efa6,,Hampi,Hampi Stepwell,heritage
+uix_c4e5867c,usr_3438d3c4,poi,poi_def88fc1,view,2026-03-29T11:15:00+05:30,59.0,24.0,,,web,ses_664605fd3c2b,0.29,Gokarna,Ridge Lookout,viewpoint
+uix_262358ea,usr_c0b1d0d3,poi,poi_231377ba,search,2026-03-30T01:30:00+05:30,,,heritage walk with a guide,en-IN,mobile_app,ses_7abfb16ad536,0.14,Mysuru,Rock Garden,nature
+uix_8339c7ad,usr_1f2ffeef,poi,poi_41d6dac1,click,2026-03-30T02:45:00+05:30,,4.0,,,web,ses_abf4b4de30f5,0.52,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_b078cad6,usr_12f95c97,poi,poi_7b530fba,save,2026-03-30T03:45:00+05:30,,,,,mobile_app,ses_757be20a8046,,Gokarna,Hot Air Balloon Field,adventure
+uix_b0cd3cc2,usr_34d33978,poi,poi_98ccdcef,view,2026-03-30T04:30:00+05:30,17.0,9.0,,,web,ses_525964061d88,0.32,Gokarna,Kayaking at Gokarna,adventure
+uix_e4079e8c,usr_4caa1cc0,poi,poi_8df3456f,dismiss,2026-03-30T19:30:00+05:30,,,,,mobile_app,ses_e689f8993293,,Mysuru,Crocodile Park,wildlife
+uix_e258a5a7,usr_71b26f80,poi,poi_f08b4e0f,click,2026-03-31T13:15:00+05:30,,6.0,,,mobile_app,ses_6a3773038c0c,0.57,Gokarna,Rooftop Live Music,nightlife
+uix_d9720ed0,usr_454b4262,poi,poi_55ce6c84,save,2026-04-01T22:30:00+05:30,,,,,web,ses_c4d65fcc0299,0.88,Mysuru,Chhatri Complex,heritage
+uix_ef7c402b,usr_7b329574,poi,poi_3bc08018,book,2026-04-02T00:15:00+05:30,,,,,web,ses_bee20524d381,0.95,Gokarna,Yoga Shala,wellness
+uix_52e2c3f5,usr_b6d5d98c,poi,poi_30fe338a,view,2026-04-02T05:15:00+05:30,14.0,20.0,,,call_centre,ses_46a7f24239e5,,Bengaluru,Quiet Bay,beach
+uix_1f8f0260,usr_24f139e5,poi,poi_aaf09068,view,2026-04-02T19:30:00+05:30,63.0,3.0,,,mobile_app,ses_e1cb0851438a,0.23,Hampi,Rooftop Live Music,nightlife
+uix_ae01f5cc,usr_57995796,poi,poi_aef75f2a,view,2026-04-02T21:30:00+05:30,66.0,23.0,,,web,ses_c0215f130536,,Bengaluru,Rooftop Live Music,nightlife
+uix_4bfae32a,usr_12f95c97,poi,poi_a2cbcb8a,view,2026-04-03T05:45:00+05:30,66.0,16.0,,,web,ses_fe3688191ebd,0.23,Bengaluru,Cycling Loop,adventure
+uix_92111307,usr_1dc8f83e,poi,poi_14a52384,view,2026-04-03T08:00:00+05:30,30.0,6.0,,,mobile_app,ses_ed0ffd20be42,0.24,Hampi,Hampi Bazaar,shopping
+uix_36a69e7a,usr_f60ade8b,poi,poi_3ca459f1,view,2026-04-03T16:00:00+05:30,20.0,20.0,,,mobile_app,ses_bfaff0963cfa,0.39,Mysuru,Fishermen's Cove,beach
+uix_b4ce87a8,usr_5c38267a,poi,poi_650bd47a,view,2026-04-04T00:15:00+05:30,47.0,23.0,,,mobile_app,ses_26caceb1c1fc,0.31,Hampi,Jain Temple Complex,religious
+uix_cfd9d15c,usr_378b6f36,poi,poi_bf53b848,view,2026-04-04T01:00:00+05:30,29.0,2.0,,,mobile_app,ses_72585b02bdd6,0.29,Hampi,Hilltop Shrine,religious
+uix_232600e7,usr_57995796,poi,poi_b95f08bb,view,2026-04-04T07:30:00+05:30,30.0,14.0,,,web,ses_42d542b88456,0.28,Mysuru,Mysuru Stepwell,heritage
+uix_0d686762,usr_02d5e350,poi,poi_c07155aa,like,2026-04-04T07:30:00+05:30,,,,,web,ses_76b7cd8000de,0.86,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_374e15e0,usr_5303ee80,poi,poi_c07155aa,view,2026-04-04T17:15:00+05:30,8.0,2.0,,,agent,ses_eedca5c77471,0.24,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_59361842,usr_651a4d17,poi,poi_f9454648,view,2026-04-05T03:00:00+05:30,43.0,17.0,,,mobile_app,ses_d22e203cf07c,0.37,Gokarna,Ayurveda Centre,wellness
+uix_9f01f3a1,usr_3093604a,poi,poi_3bc08018,click,2026-04-05T16:15:00+05:30,,22.0,,,web,ses_5fbaa4ba7374,0.46,Gokarna,Yoga Shala,wellness
+uix_25060a3d,usr_d0571b95,poi,poi_82ff3dc4,view,2026-04-05T22:45:00+05:30,28.0,9.0,,,mobile_app,ses_7b697ebeda87,0.25,Gokarna,Watchtower Terrace,viewpoint
+uix_999e5282,usr_f7512c22,poi,poi_c07155aa,search,2026-04-07T03:30:00+05:30,,,wildlife day trip under 3000,ta,web,ses_9a2ca948db50,0.13,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_fb053e95,usr_b50df034,poi,poi_c07155aa,dismiss,2026-04-07T18:45:00+05:30,,,,,web,ses_99f18e1823cf,-0.55,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_1a241f62,usr_3d2f73ea,poi,poi_cca907ed,click,2026-04-07T23:45:00+05:30,,24.0,,,mobile_app,ses_f9053d74a4e6,,Hampi,North Beach,beach
+uix_c3d35f4e,usr_693c20b9,poi,poi_98ccdcef,view,2026-04-08T01:15:00+05:30,8.0,18.0,,,call_centre,ses_a8f0d74c1012,,Gokarna,Kayaking at Gokarna,adventure
+uix_9c3eb807,usr_e9e3f281,poi,poi_3ca459f1,book,2026-04-08T07:00:00+05:30,,,,,mobile_app,ses_f2c1c16bbb55,1.1,Mysuru,Fishermen's Cove,beach
+uix_ee068b7b,usr_da5d7284,poi,poi_44db3209,search,2026-04-09T07:45:00+05:30,,,step free hotel in the old town,hi,web,ses_bca052601cf1,,Mysuru,Mysuru Observatory,heritage
+uix_445d19f8,usr_f7512c22,poi,poi_14a52384,view,2026-04-10T21:45:00+05:30,6.0,5.0,,,mobile_app,ses_b83b682683b0,0.24,Hampi,Hampi Bazaar,shopping
+uix_d322455a,usr_d7d11d69,poi,poi_f6421157,click,2026-04-10T23:00:00+05:30,,24.0,,,mobile_app,ses_4bf475cedc25,0.55,Gokarna,Gokarna Viewpoint,viewpoint
+uix_a686da60,usr_378b6f36,poi,poi_5c5a5450,save,2026-04-11T13:45:00+05:30,,,,,partner,ses_e8012744b331,0.84,Mysuru,Hot Springs,wellness
+uix_e25dda0c,usr_fedbd227,poi,poi_57db80c0,view,2026-04-11T18:15:00+05:30,78.0,5.0,,,mobile_app,ses_07d241571fdb,0.27,Mysuru,Mysuru Lake,nature
+uix_d61b50af,usr_fc8fd348,poi,poi_41d6dac1,view,2026-04-12T00:30:00+05:30,133.0,10.0,,,web,ses_af6d53b1b92e,0.26,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_f90433ec,usr_240785d4,poi,poi_8df3456f,view,2026-04-12T18:15:00+05:30,42.0,17.0,,,web,ses_1433b2f3ee86,0.23,Mysuru,Crocodile Park,wildlife
+uix_514de771,usr_858c4559,poi,poi_f9454648,like,2026-04-13T09:00:00+05:30,,,,,mobile_app,ses_2897accb382f,0.77,Gokarna,Ayurveda Centre,wellness
+uix_46ad4c57,usr_520d9624,poi,poi_e5aee907,like,2026-04-13T23:00:00+05:30,,,,,web,ses_5a69fc9b42c9,,Bengaluru,Ridge Lookout,viewpoint
+uix_f64c051d,usr_c95be507,poi,poi_4354eb74,search,2026-04-14T01:00:00+05:30,,,street food tour in the evening,ta,web,ses_bb4df806f20c,0.16,Hampi,Backwater Channel,nature
+uix_1193f8d4,usr_1436bbd8,poi,poi_f9454648,search,2026-04-14T04:00:00+05:30,,,heritage walk with a guide,ta,agent,ses_edd1651470ae,0.06,Gokarna,Ayurveda Centre,wellness
+uix_d05a1d73,usr_72d88a70,poi,poi_9418fe97,view,2026-04-14T22:00:00+05:30,7.0,7.0,,,web,ses_80f30b14037c,0.32,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_c13e1d49,usr_e5415ac7,poi,poi_5c5a5450,view,2026-04-15T20:15:00+05:30,18.0,22.0,,,web,ses_64b65961edc4,,Mysuru,Hot Springs,wellness
+uix_2a99ec51,usr_d848a275,poi,poi_aef75f2a,book,2026-04-16T04:15:00+05:30,,,,,web,ses_188f72810b36,0.92,Bengaluru,Rooftop Live Music,nightlife
+uix_bbbb5ea2,usr_2c93ab7f,poi,poi_78369b26,like,2026-04-18T10:00:00+05:30,,,,,web,ses_47be12ecbf59,,Hampi,Fishermen's Cove,beach
+uix_f73eea56,usr_b1a4b433,poi,poi_6931cf3c,view,2026-04-18T18:00:00+05:30,51.0,3.0,,,web,ses_042424a518bf,0.38,Hampi,Handloom Cooperative,shopping
+uix_19015ddf,usr_27d59335,poi,poi_f6421157,view,2026-04-18T20:00:00+05:30,8.0,11.0,,,mobile_app,ses_493e0c1c6b04,,Gokarna,Gokarna Viewpoint,viewpoint
+uix_00790a44,usr_6c3fae7b,poi,poi_82ff3dc4,like,2026-04-19T19:00:00+05:30,,,,,mobile_app,ses_f29ffef8ebc6,,Gokarna,Watchtower Terrace,viewpoint
+uix_b4e0238f,usr_e851fdeb,poi,poi_3ca459f1,view,2026-04-20T02:15:00+05:30,107.0,23.0,,,web,ses_f03562fef8cf,0.26,Mysuru,Fishermen's Cove,beach
+uix_c439561a,usr_afacd025,poi,poi_8df3456f,click,2026-04-23T06:00:00+05:30,,3.0,,,mobile_app,ses_050826fd5c8c,0.49,Mysuru,Crocodile Park,wildlife
+uix_ab904b10,usr_2fc3b9a7,poi,poi_e66efa5a,view,2026-04-24T03:15:00+05:30,25.0,3.0,,,web,ses_09cf9b99ced9,0.25,Hampi,Rooftop Live Music,nightlife
+uix_4bd3d6f8,usr_ca24d130,poi,poi_650bd47a,book,2026-04-24T15:30:00+05:30,,,,,web,ses_ef28fd7ddb03,1.06,Hampi,Jain Temple Complex,religious
+uix_67a5729c,usr_76bba6d8,poi,poi_57db80c0,view,2026-04-24T19:30:00+05:30,22.0,5.0,,,mobile_app,ses_427fdcaa5bfc,0.2,Mysuru,Mysuru Lake,nature
+uix_0a2f6259,usr_d1c73fb8,poi,poi_9f4c8d7a,view,2026-04-24T23:30:00+05:30,9.0,12.0,,,mobile_app,ses_8544cdcd0be7,,Gokarna,Textile Museum,museum
+uix_57b847e5,usr_44604a9d,poi,poi_55ce6c84,click,2026-04-25T02:15:00+05:30,,11.0,,,mobile_app,ses_182b8a417f4e,0.59,Mysuru,Chhatri Complex,heritage
+uix_dd186693,usr_24f139e5,poi,poi_c409f08b,view,2026-04-26T10:15:00+05:30,68.0,14.0,,,web,ses_e46728e6ea51,0.39,Bengaluru,Butterfly Reserve,wildlife
+uix_e283473f,usr_66c02924,poi,poi_b95f08bb,save,2026-04-26T12:30:00+05:30,,,,,mobile_app,ses_a0cc1584c069,,Mysuru,Mysuru Stepwell,heritage
+uix_ac4192f1,usr_506012f1,poi,poi_78369b26,view,2026-04-26T14:00:00+05:30,17.0,10.0,,,mobile_app,ses_80dc86d6546e,,Hampi,Fishermen's Cove,beach
+uix_77b1e53e,usr_2fc3b9a7,poi,poi_e5aee907,view,2026-04-26T15:00:00+05:30,82.0,19.0,,,web,ses_4fe687ff5a98,0.27,Bengaluru,Ridge Lookout,viewpoint
+uix_023feff6,usr_ea41e115,poi,poi_c295f116,view,2026-04-27T03:00:00+05:30,7.0,12.0,,,web,ses_edeeb19b6442,0.21,Mysuru,Zipline Point,adventure
+uix_2e3b9491,usr_050830ac,poi,poi_d10153d7,book,2026-04-27T18:15:00+05:30,,,,,web,ses_89d5c8121ac2,1.03,Gokarna,Hot Springs,wellness
+uix_c78964cf,usr_f3138597,poi,poi_c409f08b,view,2026-04-28T04:15:00+05:30,41.0,18.0,,,web,ses_adc5a34f5682,0.39,Bengaluru,Butterfly Reserve,wildlife
+uix_de9f3514,usr_1f2ffeef,poi,poi_ec746686,view,2026-04-28T13:00:00+05:30,9.0,22.0,,,web,ses_198ff7f31e51,0.26,Hampi,Hampi Stepwell,heritage
+uix_e521fd4b,usr_ca24d130,poi,poi_97a3672d,view,2026-04-29T07:00:00+05:30,15.0,23.0,,,mobile_app,ses_65b0e2eec174,0.24,Bengaluru,Bengaluru Bazaar,shopping
+uix_54eb8154,usr_6edece59,poi,poi_2da4d492,view,2026-04-30T09:15:00+05:30,24.0,14.0,,,web,ses_2e8bc3067614,0.34,Gokarna,Gokarna Lake,nature
+uix_2ad5fcdc,usr_5e79c66a,poi,poi_9418fe97,share,2026-04-30T17:00:00+05:30,,,,,agent,ses_6514f97ed061,0.67,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_a8eeec23,usr_ba25cb52,poi,poi_31a91abe,book,2026-05-01T14:30:00+05:30,,,,,web,ses_5c2e843392e5,,Bengaluru,Tea Estate Trail,nature
+uix_7f862e6a,usr_95d28a5d,poi,poi_c07155aa,search,2026-05-02T20:45:00+05:30,,,family hotel with a kids pool,en-IN,mobile_app,ses_d7b0eeac6841,0.18,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_b842c835,usr_72d88a70,poi,poi_3ca459f1,click,2026-05-02T21:45:00+05:30,,4.0,,,agent,ses_3b081def3a0a,,Mysuru,Fishermen's Cove,beach
+uix_049e4ed9,usr_57995796,poi,poi_465030ce,view,2026-05-03T14:00:00+05:30,31.0,2.0,,,mobile_app,ses_ee2c08cdedcf,0.22,Gokarna,Backwater Channel,nature
+uix_f8723556,usr_e7080930,poi,poi_c295f116,view,2026-05-03T16:15:00+05:30,33.0,7.0,,,mobile_app,ses_e38ecbfa8139,0.21,Mysuru,Zipline Point,adventure
+uix_2f09bc92,usr_7d0ce609,poi,poi_14a52384,click,2026-05-03T22:00:00+05:30,,7.0,,,partner,ses_f93d0bf756e5,0.48,Hampi,Hampi Bazaar,shopping
+uix_65986cf8,usr_90afe18c,poi,poi_aef75f2a,search,2026-05-04T20:00:00+05:30,,,wildlife day trip under 3000,hi,mobile_app,ses_7796f6aa22bf,0.13,Bengaluru,Rooftop Live Music,nightlife
+uix_651b8e3c,usr_2209582f,poi,poi_4354eb74,view,2026-05-06T01:00:00+05:30,40.0,8.0,,,mobile_app,ses_9fb5961f3bcb,0.26,Hampi,Backwater Channel,nature
+uix_a76da4d7,usr_6c3fae7b,poi,poi_98ccdcef,like,2026-05-07T13:45:00+05:30,,,,,web,ses_f2bc017ec3fc,0.75,Gokarna,Kayaking at Gokarna,adventure
+uix_c5837832,usr_e5415ac7,poi,poi_5c5a5450,save,2026-05-07T17:00:00+05:30,,,,,web,ses_898369a1246e,0.94,Mysuru,Hot Springs,wellness
+uix_5fe9a3f6,usr_67d03584,poi,poi_8f578694,search,2026-05-08T08:15:00+05:30,,,step free hotel in the old town,ta,web,ses_2d63243dc4a3,0.13,Mysuru,Mysuru Stepwell,heritage
+uix_2cfcf7ad,usr_8eb4e3e7,poi,poi_e70a02d6,dismiss,2026-05-09T17:45:00+05:30,,,,,web,ses_496dc824a730,-0.6,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_6fae59c4,usr_7c7b9fd7,poi,poi_11738258,click,2026-05-09T18:45:00+05:30,,20.0,,,web,ses_4c9d59a82b4d,0.49,Bengaluru,Bengaluru Lake,nature
+uix_a70f74b5,usr_61ab0eaf,poi,poi_5a548df2,view,2026-05-11T01:30:00+05:30,22.0,11.0,,,web,ses_7e554f0fbc6c,0.36,Bengaluru,Antique Lane,shopping
+uix_6c3a3074,usr_240785d4,poi,poi_c07155aa,click,2026-05-12T14:15:00+05:30,,10.0,,,web,ses_5a1098cbdfbb,0.49,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_04c09725,usr_0ae483ef,poi,poi_d9d0c25c,click,2026-05-12T22:00:00+05:30,,7.0,,,mobile_app,ses_ae569a310ead,0.51,Hampi,Hampi Lake,nature
+uix_7ad101c8,usr_6e20f92e,poi,poi_faf99e79,like,2026-05-13T04:30:00+05:30,,,,,mobile_app,ses_3de4b7d7d643,0.79,Hampi,North Beach,beach
+uix_29cbfdf2,usr_3d92578a,poi,poi_3ca459f1,click,2026-05-13T17:00:00+05:30,,22.0,,,web,ses_bc4131010f6e,,Mysuru,Fishermen's Cove,beach
+uix_34432253,usr_664c590c,poi,poi_6f0e4bb1,book,2026-05-14T21:00:00+05:30,,,,,web,ses_86b7d47f27aa,0.99,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_bae3bc26,usr_32ad88b8,poi,poi_82ff3dc4,view,2026-05-15T14:45:00+05:30,101.0,5.0,,,mobile_app,ses_9a038cdf404f,0.24,Gokarna,Watchtower Terrace,viewpoint
+uix_685e5092,usr_fd729274,poi,poi_bf53b848,view,2026-05-15T15:45:00+05:30,25.0,12.0,,,web,ses_4bf2548e84c1,0.3,Hampi,Hilltop Shrine,religious
+uix_d3c71886,usr_57995796,poi,poi_2da4d492,click,2026-05-15T19:15:00+05:30,,3.0,,,mobile_app,ses_30d447eab24d,0.45,Gokarna,Gokarna Lake,nature
+uix_d125f53b,usr_ecfbc9b2,poi,poi_b95f08bb,view,2026-05-15T22:45:00+05:30,17.0,22.0,,,mobile_app,ses_60d6244d37cd,0.33,Mysuru,Mysuru Stepwell,heritage
+uix_984348ec,usr_44604a9d,poi,poi_aef75f2a,view,2026-05-16T05:15:00+05:30,42.0,11.0,,,web,ses_267f8bfaa5dc,0.2,Bengaluru,Rooftop Live Music,nightlife
+uix_966f120b,usr_842437da,poi,poi_41d6dac1,dismiss,2026-05-17T16:30:00+05:30,,,,,web,ses_1a71164b5279,-0.62,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_fb244fd3,usr_57995796,poi,poi_2da4d492,dismiss,2026-05-18T03:30:00+05:30,,,,,web,ses_d26e3746caea,,Gokarna,Gokarna Lake,nature
+uix_270cf385,usr_858c4559,poi,poi_5a548df2,dismiss,2026-05-19T01:00:00+05:30,,,,,mobile_app,ses_f2adadf7b1de,-0.68,Bengaluru,Antique Lane,shopping
+uix_0b908cc8,usr_acaaf191,poi,poi_9737e8e9,search,2026-05-19T01:30:00+05:30,,,vegetarian friendly place near the temple,hi,mobile_app,ses_8829262a5c16,0.17,Mysuru,Fishermen's Cove,beach
+uix_e74bff3e,usr_1a6892bf,poi,poi_3ca459f1,view,2026-05-20T04:45:00+05:30,12.0,17.0,,,web,ses_f7b573c9d847,,Mysuru,Fishermen's Cove,beach
+uix_3800a376,usr_949a215d,poi,poi_9418fe97,save,2026-05-20T21:00:00+05:30,,,,,web,ses_f2721e017d2c,0.82,Gokarna,Gokarna Bird Sanctuary,wildlife
+uix_b0b0936f,usr_b50df034,poi,poi_6931cf3c,view,2026-05-21T16:15:00+05:30,14.0,2.0,,,mobile_app,ses_ce9a1f1b1a3a,0.24,Hampi,Handloom Cooperative,shopping
+uix_d5847c47,usr_b829ab46,poi,poi_31a91abe,click,2026-05-22T09:15:00+05:30,,8.0,,,web,ses_9dc736da2d1a,0.41,Bengaluru,Tea Estate Trail,nature
+uix_9218e257,usr_6e20f92e,poi,poi_97a3672d,view,2026-05-23T03:00:00+05:30,145.0,20.0,,,partner,ses_cb070061f653,,Bengaluru,Bengaluru Bazaar,shopping
+uix_147f2d3e,usr_3f50fbcb,poi,poi_ec746686,view,2026-05-23T09:30:00+05:30,39.0,11.0,,,web,ses_d51676377b99,0.23,Hampi,Hampi Stepwell,heritage
+uix_392dbd9c,usr_12f95c97,poi,poi_cca907ed,search,2026-05-25T13:30:00+05:30,,,heritage walk with a guide,en-IN,web,ses_7ed8739b8230,0.1,Hampi,North Beach,beach
+uix_000c42b9,usr_98a69060,poi,poi_98ccdcef,click,2026-05-25T23:45:00+05:30,,2.0,,,web,ses_959193d28a13,0.48,Gokarna,Kayaking at Gokarna,adventure
+uix_e421afb0,usr_b50df034,poi,poi_8f578694,view,2026-05-26T03:15:00+05:30,25.0,22.0,,,web,ses_ef0513cc433a,0.25,Mysuru,Mysuru Stepwell,heritage
+uix_c3cf28e3,usr_65b43f7e,poi,poi_9f4c8d7a,share,2026-05-26T13:00:00+05:30,,,,,partner,ses_2b4e4c5ad8a5,0.71,Gokarna,Textile Museum,museum
+uix_e339c966,usr_b50df034,poi,poi_f08b4e0f,search,2026-05-26T14:00:00+05:30,,,street food tour in the evening,ta,web,ses_a3e09f144498,0.13,Gokarna,Rooftop Live Music,nightlife
+uix_442ef99c,usr_65b43f7e,poi,poi_57db80c0,book,2026-05-27T09:00:00+05:30,,,,,mobile_app,ses_87430547286d,0.96,Mysuru,Mysuru Lake,nature
+uix_4f962f25,usr_3093604a,poi,poi_82ff3dc4,like,2026-05-27T14:00:00+05:30,,,,,mobile_app,ses_e776bd22cc3b,0.87,Gokarna,Watchtower Terrace,viewpoint
+uix_7a1aa3a8,usr_973048cc,poi,poi_aef75f2a,view,2026-05-28T08:15:00+05:30,16.0,19.0,,,web,ses_cf53ca3f516e,0.24,Bengaluru,Rooftop Live Music,nightlife
+uix_34ff05d5,usr_e2490a9e,poi,poi_01e251e5,view,2026-05-28T12:00:00+05:30,13.0,4.0,,,web,ses_fc245f5c2e7b,,Gokarna,Hot Springs,wellness
+uix_7fe4963e,usr_6303c026,poi,poi_8f578694,book,2026-05-30T10:15:00+05:30,,,,,mobile_app,ses_56b2fcfa5e1d,1.08,Mysuru,Mysuru Stepwell,heritage
+uix_1eb6c911,usr_bedf358a,poi,poi_82ff3dc4,view,2026-05-30T18:00:00+05:30,35.0,4.0,,,web,ses_df35ccef1b47,,Gokarna,Watchtower Terrace,viewpoint
+uix_66528b02,usr_74ed32ff,poi,poi_b8364e1b,search,2026-05-31T08:15:00+05:30,,,family hotel with a kids pool,ta,mobile_app,ses_c3b55876739c,0.16,Hampi,Chhatri Complex,heritage
+uix_f7cf2f78,usr_0c1ce238,poi,poi_aaf09068,click,2026-05-31T08:15:00+05:30,,6.0,,,web,ses_b63bcb22cb90,,Hampi,Rooftop Live Music,nightlife
+uix_db6a77e9,usr_3d1b88d6,poi,poi_7b530fba,click,2026-05-31T19:30:00+05:30,,2.0,,,web,ses_29e3b5d57de9,,Gokarna,Hot Air Balloon Field,adventure
+uix_f797d7a6,usr_378b6f36,poi,poi_8df3456f,view,2026-06-01T07:00:00+05:30,19.0,18.0,,,web,ses_ff1e8e585855,0.38,Mysuru,Crocodile Park,wildlife
+uix_dafb1d38,usr_76c235d5,poi,poi_4354eb74,click,2026-06-01T11:45:00+05:30,,16.0,,,web,ses_eda381e64183,0.6,Hampi,Backwater Channel,nature
+uix_4d451e60,usr_c61e810b,poi,poi_aaf09068,share,2026-06-01T21:15:00+05:30,,,,,mobile_app,ses_2dc7da198417,0.68,Hampi,Rooftop Live Music,nightlife
+uix_3b01c468,usr_96b84c82,poi,poi_41d6dac1,view,2026-06-03T01:15:00+05:30,18.0,20.0,,,mobile_app,ses_d1aae9beaf57,,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_ada62720,usr_8fd32aa8,poi,poi_30fe338a,view,2026-06-04T03:30:00+05:30,20.0,23.0,,,web,ses_c067032bdc49,0.38,Bengaluru,Quiet Bay,beach
+uix_57ac4072,usr_d8ec0000,poi,poi_5c5a5450,like,2026-06-04T14:45:00+05:30,,,,,mobile_app,ses_0cec6fe3a0d9,,Mysuru,Hot Springs,wellness
+uix_935b8af7,usr_44604a9d,poi,poi_bf53b848,like,2026-06-05T15:45:00+05:30,,,,,web,ses_f0f28013b0a8,0.82,Hampi,Hilltop Shrine,religious
+uix_371e5161,usr_1217680f,poi,poi_231377ba,search,2026-06-08T11:00:00+05:30,,,cheap homestay close to the station,ta,web,ses_b9d68f0181f9,0.04,Mysuru,Rock Garden,nature
+uix_e187336b,usr_949a215d,poi,poi_3bc08018,click,2026-06-08T20:30:00+05:30,,11.0,,,mobile_app,ses_5ecc7d4f33a8,,Gokarna,Yoga Shala,wellness
+uix_1fe47feb,usr_0b483652,poi,poi_7b530fba,view,2026-06-09T08:15:00+05:30,8.0,3.0,,,mobile_app,ses_4bcaab5c48cf,,Gokarna,Hot Air Balloon Field,adventure
+uix_a6e175da,usr_8700ba48,poi,poi_ec746686,like,2026-06-09T10:45:00+05:30,,,,,mobile_app,ses_49d87d4684a9,0.73,Hampi,Hampi Stepwell,heritage
+uix_8cbf02d1,usr_045378e4,poi,poi_7b530fba,view,2026-06-09T16:15:00+05:30,14.0,5.0,,,mobile_app,ses_fa20c555a73f,0.32,Gokarna,Hot Air Balloon Field,adventure
+uix_a08be5b2,usr_1a6892bf,poi,poi_faf99e79,view,2026-06-12T21:45:00+05:30,10.0,10.0,,,mobile_app,ses_4780e04c6ca5,0.34,Hampi,North Beach,beach
+uix_ffc17926,usr_5cdbb1d3,poi,poi_73a4c36d,view,2026-06-13T05:15:00+05:30,26.0,10.0,,,web,ses_835d72671878,0.21,Gokarna,Yoga Shala,wellness
+uix_84636b26,usr_65b43f7e,poi,poi_9a0ae1b1,view,2026-06-13T17:45:00+05:30,34.0,2.0,,,agent,ses_1c8866571f75,0.29,Mysuru,Yoga Shala,wellness
+uix_6ab65ba1,usr_805d11a5,poi,poi_650bd47a,view,2026-06-14T11:45:00+05:30,24.0,10.0,,,mobile_app,ses_3d7eee9bcc2b,0.21,Hampi,Jain Temple Complex,religious
+uix_33ba6829,usr_fedbd227,poi,poi_465030ce,click,2026-06-15T11:15:00+05:30,,24.0,,,mobile_app,ses_c6267469e3be,0.57,Gokarna,Backwater Channel,nature
+uix_f17d1e9e,usr_8a133f67,poi,poi_b95f08bb,book,2026-06-15T16:45:00+05:30,,,,,web,ses_64691c3af5bf,1.06,Mysuru,Mysuru Stepwell,heritage
+uix_eea91ae6,usr_8659fe93,poi,poi_78369b26,click,2026-06-15T22:00:00+05:30,,20.0,,,mobile_app,ses_dea2339aab31,0.52,Hampi,Fishermen's Cove,beach
+uix_6d123d95,usr_67d03584,poi,poi_4354eb74,view,2026-06-16T01:45:00+05:30,16.0,16.0,,,web,ses_240923195bc5,0.32,Hampi,Backwater Channel,nature
+uix_8afd142d,usr_70139660,poi,poi_30fe338a,save,2026-06-17T08:00:00+05:30,,,,,web,ses_de6d025db63c,,Bengaluru,Quiet Bay,beach
+uix_51b2a8d5,usr_d848a275,poi,poi_4354eb74,view,2026-06-18T18:00:00+05:30,47.0,9.0,,,mobile_app,ses_38a3c37223ac,0.23,Hampi,Backwater Channel,nature
+uix_56c4c0f6,usr_541840e2,poi,poi_f9454648,book,2026-06-19T07:15:00+05:30,,,,,web,ses_684d325d5fd2,,Gokarna,Ayurveda Centre,wellness
+uix_e8d6a63f,usr_36c3dbed,poi,poi_5a548df2,click,2026-06-19T13:30:00+05:30,,18.0,,,mobile_app,ses_50d0d252d6cc,0.48,Bengaluru,Antique Lane,shopping
+uix_bfc7d27c,usr_0b483652,poi,poi_2da4d492,view,2026-06-19T22:45:00+05:30,5.0,20.0,,,mobile_app,ses_a7e4ff9fd10c,,Gokarna,Gokarna Lake,nature
+uix_2127fecb,usr_da5d7284,poi,poi_2da4d492,view,2026-06-20T00:15:00+05:30,14.0,14.0,,,agent,ses_9e1d9dd2223a,0.35,Gokarna,Gokarna Lake,nature
+uix_3a41d461,usr_1f670e21,poi,poi_4354eb74,save,2026-06-21T01:45:00+05:30,,,,,web,ses_cf90900d57e2,0.93,Hampi,Backwater Channel,nature
+uix_e0c1bf19,usr_67d03584,poi,poi_3ca459f1,book,2026-06-21T03:00:00+05:30,,,,,web,ses_0fabb318a7f4,0.99,Mysuru,Fishermen's Cove,beach
+uix_64dad0f0,usr_8659fe93,poi,poi_465030ce,view,2026-06-21T12:30:00+05:30,69.0,4.0,,,mobile_app,ses_924428d30a81,0.24,Gokarna,Backwater Channel,nature
+uix_11b524ab,usr_67d03584,poi,poi_e66efa5a,search,2026-06-21T21:30:00+05:30,,,cheap homestay close to the station,ta,web,ses_522d548b44a1,0.19,Hampi,Rooftop Live Music,nightlife
+uix_e71b1137,usr_243cefe8,poi,poi_5a548df2,view,2026-06-22T00:00:00+05:30,21.0,17.0,,,mobile_app,ses_30abbcffb346,,Bengaluru,Antique Lane,shopping
+uix_5f95baf2,usr_f885e8af,poi,poi_73a4c36d,view,2026-06-23T00:30:00+05:30,9.0,5.0,,,web,ses_39ab9e98098b,0.26,Gokarna,Yoga Shala,wellness
+uix_671dde2a,usr_f855344d,poi,poi_bf53b848,save,2026-06-23T09:45:00+05:30,,,,,web,ses_a43fc516b285,0.76,Hampi,Hilltop Shrine,religious
+uix_97e7f1e9,usr_9db3efff,poi,poi_55ce6c84,view,2026-06-24T05:45:00+05:30,5.0,10.0,,,mobile_app,ses_532b23bfc17b,,Mysuru,Chhatri Complex,heritage
+uix_9e91b998,usr_5c38267a,poi,poi_bf53b848,dismiss,2026-06-24T08:15:00+05:30,,,,,mobile_app,ses_1ddddeffa659,-0.63,Hampi,Hilltop Shrine,religious
+uix_f406417f,usr_f7512c22,poi,poi_c295f116,like,2026-06-24T15:15:00+05:30,,,,,web,ses_5ef364fd4f75,0.86,Mysuru,Zipline Point,adventure
+uix_d7778e09,usr_196ca537,poi,poi_78369b26,click,2026-06-24T16:30:00+05:30,,14.0,,,web,ses_ea3cb322d11c,,Hampi,Fishermen's Cove,beach
+uix_a0b8cf3b,usr_fc8fd348,poi,poi_650bd47a,dismiss,2026-06-25T03:30:00+05:30,,,,,mobile_app,ses_9a207f220edb,-0.51,Hampi,Jain Temple Complex,religious
+uix_46b286c1,usr_f60ade8b,poi,poi_55ce6c84,view,2026-06-25T07:00:00+05:30,10.0,10.0,,,mobile_app,ses_26f5c7711f62,0.27,Mysuru,Chhatri Complex,heritage
+uix_d56a43ef,usr_02b3a36d,poi,poi_6f0e4bb1,like,2026-06-25T08:15:00+05:30,,,,,web,ses_8c9c49e1ae93,0.85,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_e1b5b178,usr_4cb26745,poi,poi_9737e8e9,view,2026-06-25T18:00:00+05:30,26.0,10.0,,,web,ses_25573d9c2cb6,,Mysuru,Fishermen's Cove,beach
+uix_5ae248ca,usr_5dec704e,poi,poi_4354eb74,click,2026-06-27T16:45:00+05:30,,18.0,,,mobile_app,ses_82c9fa42a76d,0.54,Hampi,Backwater Channel,nature
+uix_28e2d3bd,usr_2dfc4f4b,poi,poi_cca907ed,search,2026-06-28T02:45:00+05:30,,,quiet 4 star near the beach with a pool,en-IN,web,ses_b99b6bd4d246,,Hampi,North Beach,beach
+uix_17ce4416,usr_c8025f92,poi,poi_e66efa5a,view,2026-06-28T05:45:00+05:30,14.0,19.0,,,web,ses_988b7da56573,0.34,Hampi,Rooftop Live Music,nightlife
+uix_1ab1d711,usr_7a1346e6,poi,poi_41d6dac1,click,2026-06-28T08:30:00+05:30,,9.0,,,web,ses_43d30f76b889,0.54,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_e74b6bb3,usr_31078309,poi,poi_97a3672d,search,2026-06-29T03:30:00+05:30,,,family hotel with a kids pool,ta,web,ses_d5c6f0d4128c,0.12,Bengaluru,Bengaluru Bazaar,shopping
+uix_13a98fe9,usr_b10b6018,poi,poi_e70a02d6,search,2026-06-29T04:30:00+05:30,,,quiet 4 star near the beach with a pool,ta,web,ses_933d5855723f,,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_bd77ea24,usr_5e79c66a,poi,poi_e66efa5a,view,2026-06-30T10:45:00+05:30,38.0,17.0,,,web,ses_6bf93636acf2,0.37,Hampi,Rooftop Live Music,nightlife
+uix_39771574,usr_a6999f45,poi,poi_73a4c36d,click,2026-06-30T16:00:00+05:30,,11.0,,,partner,ses_67a5879a8c19,0.53,Gokarna,Yoga Shala,wellness
+uix_74d77ad7,usr_4b3af420,poi,poi_65bb95f4,view,2026-06-30T19:15:00+05:30,33.0,24.0,,,web,ses_dec05205ffc6,0.35,Bengaluru,Riverside Lounge,nightlife
+uix_87dcec34,usr_ce9ee3ae,poi,poi_78369b26,search,2026-07-01T06:45:00+05:30,,,heritage walk with a guide,hi,mobile_app,ses_095e0df9b9a4,0.05,Hampi,Fishermen's Cove,beach
+uix_fbbcafcb,usr_5dc5530b,poi,poi_650bd47a,view,2026-07-01T23:00:00+05:30,31.0,3.0,,,mobile_app,ses_828cfd4ca8d6,0.39,Hampi,Jain Temple Complex,religious
+uix_ef562e7b,usr_8fb432fb,poi,poi_e5aee907,view,2026-07-02T04:00:00+05:30,13.0,10.0,,,mobile_app,ses_a181270c3a8e,,Bengaluru,Ridge Lookout,viewpoint
+uix_94a44da1,usr_8cace6bd,poi,poi_78369b26,click,2026-07-03T21:00:00+05:30,,21.0,,,web,ses_5aeab80e1d94,0.44,Hampi,Fishermen's Cove,beach
+uix_e59cf538,usr_3b70ae01,poi,poi_3bc08018,save,2026-07-05T07:30:00+05:30,,,,,web,ses_c35a4b5dec6f,,Gokarna,Yoga Shala,wellness
+uix_ab801eb9,usr_b10b6018,poi,poi_faf99e79,view,2026-07-05T10:15:00+05:30,24.0,9.0,,,web,ses_aa2ab6c034f9,0.27,Hampi,North Beach,beach
+uix_d0b0e569,usr_96b84c82,poi,poi_44db3209,dismiss,2026-07-05T14:15:00+05:30,,,,,mobile_app,ses_bc6f8d36b4dc,-0.61,Mysuru,Mysuru Observatory,heritage
+uix_5e8d6664,usr_60cacdee,poi,poi_bf53b848,save,2026-07-05T16:00:00+05:30,,,,,call_centre,ses_84d64ce20ad1,0.91,Hampi,Hilltop Shrine,religious
+uix_0d4447ae,usr_0deee6d9,poi,poi_c295f116,view,2026-07-07T16:00:00+05:30,40.0,5.0,,,mobile_app,ses_40551ad8ffac,0.29,Mysuru,Zipline Point,adventure
+uix_7488c688,usr_3038e2f7,poi,poi_5a548df2,view,2026-07-08T04:30:00+05:30,88.0,16.0,,,web,ses_bcb8c1c95565,0.29,Bengaluru,Antique Lane,shopping
+uix_cda00c73,usr_32ad88b8,poi,poi_def88fc1,view,2026-07-09T14:00:00+05:30,44.0,13.0,,,web,ses_f12f460187b7,0.35,Gokarna,Ridge Lookout,viewpoint
+uix_28007471,usr_2c93ab7f,poi,poi_5a548df2,view,2026-07-10T13:00:00+05:30,13.0,22.0,,,partner,ses_c3e8d92f9f2d,0.23,Bengaluru,Antique Lane,shopping
+uix_22ef73c4,usr_2209582f,poi,poi_4354eb74,click,2026-07-10T18:30:00+05:30,,21.0,,,mobile_app,ses_5ee7dcde3bc0,0.51,Hampi,Backwater Channel,nature
+uix_e15bc1f6,usr_d0571b95,poi,poi_e5aee907,view,2026-07-12T04:30:00+05:30,33.0,3.0,,,mobile_app,ses_d15c77308020,0.37,Bengaluru,Ridge Lookout,viewpoint
+uix_1c318827,usr_12f95c97,poi,poi_7b530fba,search,2026-07-14T05:30:00+05:30,,,family hotel with a kids pool,hi,web,ses_ce5982beadff,0.07,Gokarna,Hot Air Balloon Field,adventure
+uix_59fb87ec,usr_e5415ac7,poi,poi_8df3456f,save,2026-07-14T12:00:00+05:30,,,,,web,ses_48a768ebb99e,,Mysuru,Crocodile Park,wildlife
+uix_de964c3b,usr_12f95c97,poi,poi_0181afcd,click,2026-07-14T17:30:00+05:30,,5.0,,,web,ses_a753e9dbd81b,0.4,Hampi,"Gallery of Modern Art, Hampi",museum
+uix_aad7b9e7,usr_8cace6bd,poi,poi_d9d0c25c,book,2026-07-14T18:00:00+05:30,,,,,mobile_app,ses_c26a8c3a6d1a,,Hampi,Hampi Lake,nature
+uix_3faea690,usr_64eaee79,poi,poi_ec746686,click,2026-07-15T13:00:00+05:30,,24.0,,,mobile_app,ses_904d37765faf,0.41,Hampi,Hampi Stepwell,heritage
+uix_5beb2985,usr_7e13fee1,poi,poi_65bb95f4,save,2026-07-15T21:15:00+05:30,,,,,mobile_app,ses_79acbc3daa04,0.87,Bengaluru,Riverside Lounge,nightlife
+uix_2db53769,usr_32a5a217,poi,poi_01e251e5,view,2026-07-16T06:00:00+05:30,20.0,18.0,,,mobile_app,ses_1e649806cad6,,Gokarna,Hot Springs,wellness
+uix_66342b83,usr_6c3fae7b,poi,poi_11738258,view,2026-07-16T07:15:00+05:30,74.0,10.0,,,mobile_app,ses_3ab6041f3a3c,0.21,Bengaluru,Bengaluru Lake,nature
+uix_752e7f20,usr_6c3fae7b,poi,poi_57db80c0,like,2026-07-17T06:15:00+05:30,,,,,web,ses_921a42f85c1e,0.74,Mysuru,Mysuru Lake,nature
+uix_f2343e08,usr_d56927f7,poi,poi_98ccdcef,view,2026-07-17T10:45:00+05:30,11.0,5.0,,,mobile_app,ses_dd3f3a11677b,,Gokarna,Kayaking at Gokarna,adventure
+uix_36ce1fe2,usr_ef82139e,poi,poi_e5aee907,view,2026-07-18T20:15:00+05:30,54.0,5.0,,,web,ses_14bc33faa4f0,0.34,Bengaluru,Ridge Lookout,viewpoint
+uix_d2cff7ce,usr_55a04c8d,poi,poi_2da4d492,click,2026-07-19T00:15:00+05:30,,15.0,,,web,ses_ba0fb9b202cb,0.56,Gokarna,Gokarna Lake,nature
+uix_f71f4e4c,usr_ea269383,poi,poi_ec746686,share,2026-07-19T04:00:00+05:30,,,,,web,ses_c025401b77d4,0.68,Hampi,Hampi Stepwell,heritage
+uix_cfe0451c,usr_ea41e115,poi,poi_55ce6c84,view,2026-07-20T11:00:00+05:30,45.0,18.0,,,mobile_app,ses_1a9d3671124d,0.29,Mysuru,Chhatri Complex,heritage
+uix_10856cae,usr_6c5b2519,poi,poi_3ca459f1,save,2026-07-21T03:30:00+05:30,,,,,mobile_app,ses_335232618d1f,,Mysuru,Fishermen's Cove,beach
+uix_faebe648,usr_2209582f,poi,poi_7b530fba,view,2026-07-21T15:00:00+05:30,54.0,9.0,,,web,ses_4cede950f9a9,0.27,Gokarna,Hot Air Balloon Field,adventure
+uix_9cf79baa,usr_5c93d2d8,poi,poi_f9454648,view,2026-07-23T11:30:00+05:30,21.0,5.0,,,mobile_app,ses_616c248ae405,,Gokarna,Ayurveda Centre,wellness
+uix_c9a01159,usr_243cefe8,poi,poi_b95f08bb,click,2026-07-23T15:15:00+05:30,,17.0,,,web,ses_7ca563073298,,Mysuru,Mysuru Stepwell,heritage
+uix_ce34f12b,usr_13971676,poi,poi_aaf09068,click,2026-07-23T19:15:00+05:30,,12.0,,,mobile_app,ses_b86f14c82c9c,0.42,Hampi,Rooftop Live Music,nightlife
+uix_e63ddc99,usr_05d0be25,poi,poi_73a4c36d,view,2026-07-24T13:30:00+05:30,11.0,16.0,,,mobile_app,ses_9e09fea3e1cd,0.3,Gokarna,Yoga Shala,wellness
+uix_e10da0db,usr_b50df034,poi,poi_c66c8fbc,click,2026-07-25T18:00:00+05:30,,16.0,,,web,ses_4a802221ec67,0.41,Mysuru,Sunset Point,nature
+uix_348ee70e,usr_67d03584,poi,poi_3bc08018,view,2026-07-25T18:30:00+05:30,15.0,17.0,,,mobile_app,ses_48e20828c5a4,0.35,Gokarna,Yoga Shala,wellness
+uix_6209b23e,usr_3d1b88d6,poi,poi_01e251e5,view,2026-07-25T21:45:00+05:30,13.0,4.0,,,web,ses_061d099a3afd,,Gokarna,Hot Springs,wellness
+uix_c4bcb007,usr_d245dd5d,poi,poi_e66efa5a,view,2026-07-26T12:45:00+05:30,11.0,19.0,,,mobile_app,ses_a21c1576d3c0,0.39,Hampi,Rooftop Live Music,nightlife
+uix_1c082a85,usr_5e79c66a,poi,poi_e66efa5a,click,2026-07-26T18:45:00+05:30,,2.0,,,mobile_app,ses_7d54e4dcd218,0.48,Hampi,Rooftop Live Music,nightlife
+uix_45e3e2b8,usr_4794cd34,poi,poi_c07155aa,view,2026-07-27T08:00:00+05:30,66.0,9.0,,,web,ses_a939694f0a1e,0.3,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_266a6e4c,usr_76bba6d8,poi,poi_f9454648,view,2026-07-27T19:30:00+05:30,26.0,3.0,,,web,ses_b6fb95d7c05f,0.35,Gokarna,Ayurveda Centre,wellness
+uix_ad20984c,usr_e2490a9e,poi,poi_8f578694,view,2026-07-28T09:30:00+05:30,48.0,14.0,,,web,ses_75a9ad5857db,,Mysuru,Mysuru Stepwell,heritage
+uix_8a65011f,usr_1cfaf7a0,poi,poi_9a0ae1b1,view,2026-07-28T19:15:00+05:30,11.0,1.0,,,mobile_app,ses_35d8528b1d2a,0.23,Mysuru,Yoga Shala,wellness
+uix_1e58f6f6,usr_76c235d5,poi,poi_7b530fba,search,2026-07-29T06:15:00+05:30,,,sunset viewpoint that is not crowded,en-IN,web,ses_769b272e2d5e,0.11,Gokarna,Hot Air Balloon Field,adventure
+uix_12a45e24,usr_d848a275,poi,poi_6931cf3c,save,2026-07-29T15:30:00+05:30,,,,,mobile_app,ses_d5bc86956010,0.87,Hampi,Handloom Cooperative,shopping
+uix_5a06dfb4,usr_2209582f,poi,poi_c07155aa,search,2026-08-02T16:15:00+05:30,,,heritage walk with a guide,hi,mobile_app,ses_5dd5755df6b9,0.15,Bengaluru,Bengaluru Bird Sanctuary,wildlife
+uix_fdbf6468,usr_b10b045a,poi,poi_b8364e1b,search,2026-08-02T18:00:00+05:30,,,heritage walk with a guide,en-IN,web,ses_23729f3bf77d,0.2,Hampi,Chhatri Complex,heritage
+uix_3275a18b,usr_1217680f,poi,poi_e70a02d6,view,2026-08-04T02:15:00+05:30,18.0,9.0,,,call_centre,ses_240c625b1c32,0.36,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_e08ee1fc,usr_1436bbd8,poi,poi_cca907ed,click,2026-08-04T07:00:00+05:30,,17.0,,,web,ses_63e2474913f3,0.48,Hampi,North Beach,beach
+uix_c6683a53,usr_dc032205,poi,poi_7b530fba,view,2026-08-04T16:45:00+05:30,35.0,4.0,,,web,ses_fbe9263e9010,,Gokarna,Hot Air Balloon Field,adventure
+uix_48babc6e,usr_1217680f,poi,poi_9a7e2384,save,2026-08-04T19:00:00+05:30,,,,,web,ses_683919b52ff3,0.85,Mysuru,Hot Springs,wellness
+uix_b59a19bb,usr_f4293e56,poi,poi_f9454648,search,2026-08-06T08:30:00+05:30,,,heritage walk with a guide,hi,web,ses_237618b8d9f9,,Gokarna,Ayurveda Centre,wellness
+uix_3e1d8c4f,usr_07f03d4c,poi,poi_57db80c0,click,2026-08-06T17:45:00+05:30,,7.0,,,web,ses_b5c190cb9811,,Mysuru,Mysuru Lake,nature
+uix_1ae61086,usr_ca24d130,poi,poi_e66efa5a,view,2026-08-07T01:15:00+05:30,31.0,16.0,,,mobile_app,ses_d98b765a99d7,0.36,Hampi,Rooftop Live Music,nightlife
+uix_e3392667,usr_7c7b9fd7,poi,poi_231377ba,view,2026-08-07T19:00:00+05:30,53.0,23.0,,,mobile_app,ses_3b4f1fbe6432,0.35,Mysuru,Rock Garden,nature
+uix_977c76e5,usr_9dee989f,poi,poi_98ccdcef,like,2026-08-08T09:15:00+05:30,,,,,mobile_app,ses_03d3793122d1,,Gokarna,Kayaking at Gokarna,adventure
+uix_118b5e7d,usr_96b84c82,poi,poi_e70a02d6,search,2026-08-08T15:30:00+05:30,,,sunset viewpoint that is not crowded,hi,mobile_app,ses_cb4ae3d62bff,0.15,Bengaluru,"Gallery of Modern Art, Bengaluru",museum
+uix_549849ce,usr_1f2ffeef,poi,poi_a2cbcb8a,view,2026-08-08T19:30:00+05:30,170.0,2.0,,,web,ses_a0ad5544c5b8,0.23,Bengaluru,Cycling Loop,adventure
+uix_dabbfc0f,usr_31078309,poi,poi_4354eb74,view,2026-08-09T15:45:00+05:30,35.0,4.0,,,mobile_app,ses_4558a7abbceb,0.22,Hampi,Backwater Channel,nature
+uix_347fc8bd,usr_2209582f,poi,poi_2da4d492,click,2026-08-10T01:30:00+05:30,,2.0,,,mobile_app,ses_b6c3f978a196,0.58,Gokarna,Gokarna Lake,nature
+uix_7f792b2b,usr_b83115d3,poi,poi_55ce6c84,dismiss,2026-08-10T13:45:00+05:30,,,,,web,ses_a0825940dcef,-0.6,Mysuru,Chhatri Complex,heritage
+uix_580604d4,usr_66c02924,poi,poi_cca907ed,view,2026-08-11T13:30:00+05:30,16.0,18.0,,,mobile_app,ses_5ef1d81ec9c8,0.36,Hampi,North Beach,beach
+uix_517676f5,usr_27d59335,poi,poi_14a52384,like,2026-08-12T07:15:00+05:30,,,,,mobile_app,ses_50956ee930a4,0.8,Hampi,Hampi Bazaar,shopping
+uix_89f35bd3,usr_3cb7beb3,poi,poi_6f0e4bb1,click,2026-08-12T16:30:00+05:30,,23.0,,,web,ses_7b84db30c69e,,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_078a1245,usr_e2490a9e,poi,poi_11738258,like,2026-08-12T17:00:00+05:30,,,,,partner,ses_f5a2860ef209,0.79,Bengaluru,Bengaluru Lake,nature
+uix_128cb376,usr_0b05ac58,poi,poi_41d6dac1,book,2026-08-13T19:30:00+05:30,,,,,web,ses_e60ae3de18b1,0.91,Bengaluru,"Jazz Cellar, Bengaluru",nightlife
+uix_a206ffbf,usr_36c3dbed,poi,poi_b95f08bb,click,2026-08-13T23:15:00+05:30,,1.0,,,mobile_app,ses_0d1eb6b7887b,0.51,Mysuru,Mysuru Stepwell,heritage
+uix_1e63fa56,usr_27018453,poi,poi_31a91abe,view,2026-08-14T03:15:00+05:30,8.0,15.0,,,partner,ses_e82ff41fe0cf,0.3,Bengaluru,Tea Estate Trail,nature
+uix_530aad48,usr_7150c7a9,poi,poi_b95f08bb,click,2026-08-14T03:30:00+05:30,,18.0,,,web,ses_0c7079a64dc1,,Mysuru,Mysuru Stepwell,heritage
+uix_a20750b3,usr_ef82139e,poi,poi_6f0e4bb1,view,2026-08-14T05:30:00+05:30,22.0,3.0,,,mobile_app,ses_5cfb873dd847,0.31,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_1661042d,usr_2c93ab7f,poi,poi_6f0e4bb1,like,2026-08-14T14:30:00+05:30,,,,,web,ses_d68bc442d961,0.87,Bengaluru,Bengaluru Viewpoint,viewpoint
+uix_8bef14cc,usr_d17a8cab,poi,poi_f6421157,book,2026-08-16T01:45:00+05:30,,,,,web,ses_1dce1e105553,1.06,Gokarna,Gokarna Viewpoint,viewpoint
+uix_bb05a656,usr_506012f1,poi,poi_9f4c8d7a,view,2026-08-16T06:45:00+05:30,22.0,4.0,,,web,ses_abd6ad16f880,0.34,Gokarna,Textile Museum,museum
+uix_f8f8bb6e,usr_a8caec17,poi,poi_5a548df2,view,2026-08-16T11:30:00+05:30,47.0,2.0,,,web,ses_7fe699c1b068,0.4,Bengaluru,Antique Lane,shopping
+uix_67c095fa,usr_e5415ac7,poi,poi_8df3456f,search,2026-08-16T14:00:00+05:30,,,quiet 4 star near the beach with a pool,ta,mobile_app,ses_b6ca429442e7,0.08,Mysuru,Crocodile Park,wildlife
+uix_7e48ab79,usr_e851fdeb,poi,poi_65bb95f4,click,2026-08-16T17:45:00+05:30,,10.0,,,mobile_app,ses_284b9dfe8999,0.57,Bengaluru,Riverside Lounge,nightlife
+uix_bab32c78,usr_a6eaecde,poi,poi_def88fc1,view,2026-08-16T21:45:00+05:30,13.0,12.0,,,mobile_app,ses_eb7ced52dc6d,0.23,Gokarna,Ridge Lookout,viewpoint

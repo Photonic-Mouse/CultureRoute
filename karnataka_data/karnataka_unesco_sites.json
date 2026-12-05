@@ -1,0 +1,37 @@
+[
+  {
+    "wikidata_uri": "http://www.wikidata.org/entity/Q4527",
+    "name": "Western Ghats",
+    "longitude": 77.061111111,
+    "latitude": 10.169722222,
+    "state": "Karnataka"
+  },
+  {
+    "wikidata_uri": "http://www.wikidata.org/entity/Q26732",
+    "name": "Hampi",
+    "longitude": 76.462162,
+    "latitude": 15.334547,
+    "state": "Karnataka"
+  },
+  {
+    "wikidata_uri": "http://www.wikidata.org/entity/Q66023123",
+    "name": "Sacred Ensembles of the Hoysalas",
+    "longitude": 75.994072,
+    "latitude": 13.212453,
+    "state": "Karnataka"
+  },
+  {
+    "wikidata_uri": "http://www.wikidata.org/entity/Q817250",
+    "name": "Pattadakal Group of Monuments",
+    "longitude": 75.814638888,
+    "latitude": 15.951333333,
+    "state": "Karnataka"
+  },
+  {
+    "wikidata_uri": "http://www.wikidata.org/entity/Q817250",
+    "name": "Pattadakal Group of Monuments",
+    "longitude": 75.816666666,
+    "latitude": 15.948333333,
+    "state": "Karnataka"
+  }
+]

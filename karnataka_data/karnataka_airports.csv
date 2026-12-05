@@ -1,0 +1,6 @@
+airport_id,iata,icao,name,city_id,lat,lng,timezone,is_international,updated_at,city_name
+apt_05897d58,BEN,VBEN,Bengaluru International Airport,cty_17b8ef2f,12.965297,77.610522,Asia/Kolkata,1,2026-08-18T10:00:00+05:30,Bengaluru
+apt_5377e1f8,BEZ,VBEZ,Bengaluru Domestic Terminal,cty_17b8ef2f,13.120879,77.514229,Asia/Kolkata,0,2026-08-18T10:00:00+05:30,Bengaluru
+apt_bc251bfc,GOK,VGOK,Gokarna International Airport,cty_a97c33ad,14.413348,74.290811,Asia/Kolkata,0,2026-08-18T10:00:00+05:30,Gokarna
+apt_058f4de3,HAM,VHAM,Hampi International Airport,cty_bbb31d67,15.433837,76.417438,Asia/Kolkata,0,2026-08-18T10:00:00+05:30,Hampi
+apt_3aac75c3,MYS,VMYS,Mysuru International Airport,cty_8fc1539e,12.143385,76.736828,Asia/Kolkata,1,2026-08-18T10:00:00+05:30,Mysuru

@@ -1,0 +1,425 @@
+matrix_id,origin_poi_id,dest_poi_id,mode,minutes,distance_km,carbon_kg,cost,currency,bearing_deg,updated_at,city_name,origin_poi_name,dest_poi_name
+ptm_896182e6,poi_97a3672d,poi_c07155aa,cab,16,3.613,0.618,89.42,INR,356,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Bengaluru Bird Sanctuary
+ptm_a6c651c3,poi_97a3672d,poi_c07155aa,walk,49,3.613,0.0,0.00,INR,356,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Bengaluru Bird Sanctuary
+ptm_83a1cfac,poi_97a3672d,poi_6f0e4bb1,cab,23,5.906,1.01,128.40,INR,353,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Bengaluru Viewpoint
+ptm_8bc0312f,poi_97a3672d,poi_a2cbcb8a,cab,36,9.988,1.708,197.80,INR,256,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Cycling Loop
+ptm_cd6e7b84,poi_97a3672d,poi_e70a02d6,cab,34,9.232,1.579,184.95,INR,343,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,"Gallery of Modern Art, Bengaluru"
+ptm_67975398,poi_97a3672d,poi_41d6dac1,cab,15,3.198,0.547,82.37,INR,254,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,"Jazz Cellar, Bengaluru"
+ptm_97239bf8,poi_97a3672d,poi_41d6dac1,walk,43,3.198,0.0,0.00,INR,254,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,"Jazz Cellar, Bengaluru"
+ptm_74ba72f3,poi_97a3672d,poi_3bab74a1,cab,36,9.954,1.702,197.22,INR,277,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Lighthouse Beach
+ptm_420ce18c,poi_97a3672d,poi_65bb95f4,cab,40,11.387,1.947,221.58,INR,297,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Riverside Lounge
+ptm_01407c33,poi_97a3672d,poi_aef75f2a,cab,37,10.331,1.767,203.63,INR,263,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Rooftop Live Music
+ptm_69f19806,poi_97a3672d,poi_31a91abe,cab,44,12.641,2.162,242.89,INR,301,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bazaar,Tea Estate Trail
+ptm_5d15d6a4,poi_c07155aa,poi_97a3672d,cab,16,3.613,0.618,89.42,INR,176,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Bengaluru Bazaar
+ptm_c6993eac,poi_c07155aa,poi_97a3672d,walk,49,3.613,0.0,0.00,INR,176,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Bengaluru Bazaar
+ptm_ab8c332a,poi_c07155aa,poi_6f0e4bb1,cab,12,2.304,0.394,67.16,INR,349,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Bengaluru Viewpoint
+ptm_07299774,poi_c07155aa,poi_6f0e4bb1,walk,32,2.304,0.0,0.00,INR,349,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Bengaluru Viewpoint
+ptm_f828e15f,poi_c07155aa,poi_a2cbcb8a,cab,40,11.201,1.915,218.42,INR,237,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Cycling Loop
+ptm_89dbc6ae,poi_c07155aa,poi_e70a02d6,cab,23,5.775,0.988,126.18,INR,334,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,"Gallery of Modern Art, Bengaluru"
+ptm_4254daf6,poi_c07155aa,poi_41d6dac1,cab,21,5.305,0.907,118.18,INR,212,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,"Jazz Cellar, Bengaluru"
+ptm_642fb1dc,poi_c07155aa,poi_3bab74a1,cab,36,9.913,1.695,196.52,INR,256,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Lighthouse Beach
+ptm_8d988401,poi_c07155aa,poi_65bb95f4,cab,36,9.985,1.707,197.75,INR,280,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Riverside Lounge
+ptm_23bb6190,poi_c07155aa,poi_aef75f2a,cab,40,11.149,1.906,217.53,INR,244,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Rooftop Live Music
+ptm_2d3acfcd,poi_c07155aa,poi_31a91abe,cab,39,10.961,1.874,214.34,INR,286,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Bird Sanctuary,Tea Estate Trail
+ptm_6643db5b,poi_6f0e4bb1,poi_97a3672d,cab,23,5.906,1.01,128.40,INR,173,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Bengaluru Bazaar
+ptm_d1c35233,poi_6f0e4bb1,poi_c07155aa,cab,12,2.304,0.394,67.16,INR,169,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Bengaluru Bird Sanctuary
+ptm_8f1ec643,poi_6f0e4bb1,poi_c07155aa,walk,32,2.304,0.0,0.00,INR,169,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Bengaluru Bird Sanctuary
+ptm_9b931fb2,poi_6f0e4bb1,poi_a2cbcb8a,cab,43,12.235,2.092,235.99,INR,227,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Cycling Loop
+ptm_e870cc2e,poi_6f0e4bb1,poi_e70a02d6,cab,16,3.591,0.614,89.04,INR,325,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,"Gallery of Modern Art, Bengaluru"
+ptm_2a5a3181,poi_6f0e4bb1,poi_e70a02d6,walk,48,3.591,0.0,0.00,INR,325,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,"Gallery of Modern Art, Bengaluru"
+ptm_cf5fe4f9,poi_6f0e4bb1,poi_41d6dac1,cab,27,7.16,1.224,149.71,INR,199,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,"Jazz Cellar, Bengaluru"
+ptm_e0656713,poi_6f0e4bb1,poi_3bab74a1,cab,37,10.283,1.758,202.82,INR,243,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Lighthouse Beach
+ptm_8b29e6ba,poi_6f0e4bb1,poi_65bb95f4,cab,34,9.423,1.611,188.19,INR,266,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Riverside Lounge
+ptm_731dc279,poi_6f0e4bb1,poi_aef75f2a,cab,42,11.962,2.046,231.36,INR,233,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Rooftop Live Music
+ptm_10671d18,poi_6f0e4bb1,poi_31a91abe,cab,37,10.136,1.733,200.32,INR,274,2026-08-18T10:00:00+05:30,Bengaluru,Bengaluru Viewpoint,Tea Estate Trail
+ptm_daf4d000,poi_a2cbcb8a,poi_97a3672d,cab,36,9.988,1.708,197.80,INR,76,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Bengaluru Bazaar
+ptm_5740d995,poi_a2cbcb8a,poi_c07155aa,cab,40,11.201,1.915,218.42,INR,57,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Bengaluru Bird Sanctuary
+ptm_27f65f55,poi_a2cbcb8a,poi_6f0e4bb1,cab,43,12.235,2.092,235.99,INR,47,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Bengaluru Viewpoint
+ptm_67657590,poi_a2cbcb8a,poi_e70a02d6,cab,46,13.22,2.261,252.74,INR,32,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,"Gallery of Modern Art, Bengaluru"
+ptm_753610a8,poi_a2cbcb8a,poi_41d6dac1,cab,26,6.793,1.162,143.48,INR,77,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,"Jazz Cellar, Bengaluru"
+ptm_041d2d3e,poi_a2cbcb8a,poi_3bab74a1,cab,16,3.671,0.628,90.41,INR,357,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Lighthouse Beach
+ptm_b6ecd386,poi_a2cbcb8a,poi_3bab74a1,walk,49,3.671,0.0,0.00,INR,357,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Lighthouse Beach
+ptm_e18ce2c9,poi_a2cbcb8a,poi_65bb95f4,cab,29,7.703,1.317,158.95,INR,357,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Riverside Lounge
+ptm_c5008e40,poi_a2cbcb8a,poi_aef75f2a,cab,8,1.224,0.209,48.81,INR,333,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Rooftop Live Music
+ptm_b59b6cd5,poi_a2cbcb8a,poi_aef75f2a,walk,17,1.224,0.0,0.00,INR,333,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Rooftop Live Music
+ptm_ea52d2af,poi_a2cbcb8a,poi_31a91abe,cab,33,9.056,1.549,181.95,INR,353,2026-08-18T10:00:00+05:30,Bengaluru,Cycling Loop,Tea Estate Trail
+ptm_0300a713,poi_e70a02d6,poi_97a3672d,cab,34,9.232,1.579,184.95,INR,163,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Bengaluru Bazaar
+ptm_cdfadcf3,poi_e70a02d6,poi_c07155aa,cab,23,5.775,0.988,126.18,INR,154,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Bengaluru Bird Sanctuary
+ptm_70acc2bd,poi_e70a02d6,poi_6f0e4bb1,cab,16,3.591,0.614,89.04,INR,145,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Bengaluru Viewpoint
+ptm_fa1ac050,poi_e70a02d6,poi_6f0e4bb1,walk,48,3.591,0.0,0.00,INR,145,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Bengaluru Viewpoint
+ptm_601c9604,poi_e70a02d6,poi_a2cbcb8a,cab,46,13.22,2.261,252.74,INR,212,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Cycling Loop
+ptm_8e8e0970,poi_e70a02d6,poi_41d6dac1,cab,35,9.711,1.661,193.08,INR,182,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru","Jazz Cellar, Bengaluru"
+ptm_18d94caf,poi_e70a02d6,poi_3bab74a1,cab,37,10.412,1.78,205.00,INR,223,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Lighthouse Beach
+ptm_023ce174,poi_e70a02d6,poi_65bb95f4,cab,30,8.172,1.397,166.92,INR,244,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Riverside Lounge
+ptm_2556dc32,poi_e70a02d6,poi_aef75f2a,cab,44,12.628,2.159,242.67,INR,216,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Rooftop Live Music
+ptm_4a0887c5,poi_e70a02d6,poi_31a91abe,cab,31,8.379,1.433,170.44,INR,254,2026-08-18T10:00:00+05:30,Bengaluru,"Gallery of Modern Art, Bengaluru",Tea Estate Trail
+ptm_9ec57e19,poi_41d6dac1,poi_97a3672d,cab,15,3.198,0.547,82.37,INR,74,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Bengaluru Bazaar
+ptm_328c4cbf,poi_41d6dac1,poi_97a3672d,walk,43,3.198,0.0,0.00,INR,74,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Bengaluru Bazaar
+ptm_e244d2bb,poi_41d6dac1,poi_c07155aa,cab,21,5.305,0.907,118.18,INR,32,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Bengaluru Bird Sanctuary
+ptm_c975b94d,poi_41d6dac1,poi_6f0e4bb1,cab,27,7.16,1.224,149.71,INR,19,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Bengaluru Viewpoint
+ptm_77456748,poi_41d6dac1,poi_a2cbcb8a,cab,26,6.793,1.162,143.48,INR,257,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Cycling Loop
+ptm_757f323c,poi_41d6dac1,poi_e70a02d6,cab,35,9.711,1.661,193.08,INR,2,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru","Gallery of Modern Art, Bengaluru"
+ptm_af30a67e,poi_41d6dac1,poi_3bab74a1,cab,27,7.129,1.219,149.19,INR,287,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Lighthouse Beach
+ptm_7d9192fa,poi_41d6dac1,poi_65bb95f4,cab,34,9.338,1.597,186.74,INR,311,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Riverside Lounge
+ptm_b34348d1,poi_41d6dac1,poi_aef75f2a,cab,27,7.186,1.229,150.16,INR,266,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Rooftop Live Music
+ptm_9db50931,poi_41d6dac1,poi_31a91abe,cab,38,10.736,1.836,210.51,INR,314,2026-08-18T10:00:00+05:30,Bengaluru,"Jazz Cellar, Bengaluru",Tea Estate Trail
+ptm_929a33e2,poi_3bab74a1,poi_97a3672d,cab,36,9.954,1.702,197.22,INR,97,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Bengaluru Bazaar
+ptm_0b2dd05b,poi_3bab74a1,poi_c07155aa,cab,36,9.913,1.695,196.52,INR,76,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Bengaluru Bird Sanctuary
+ptm_187db2e3,poi_3bab74a1,poi_6f0e4bb1,cab,37,10.283,1.758,202.82,INR,63,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Bengaluru Viewpoint
+ptm_e84f5ca0,poi_3bab74a1,poi_a2cbcb8a,cab,16,3.671,0.628,90.41,INR,177,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Cycling Loop
+ptm_efe12cad,poi_3bab74a1,poi_a2cbcb8a,walk,49,3.671,0.0,0.00,INR,177,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Cycling Loop
+ptm_807dbf1b,poi_3bab74a1,poi_e70a02d6,cab,37,10.412,1.78,205.00,INR,43,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,"Gallery of Modern Art, Bengaluru"
+ptm_01deb107,poi_3bab74a1,poi_41d6dac1,cab,27,7.129,1.219,149.19,INR,107,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,"Jazz Cellar, Bengaluru"
+ptm_98dd3c74,poi_3bab74a1,poi_65bb95f4,cab,17,4.032,0.689,96.54,INR,357,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Riverside Lounge
+ptm_9029af75,poi_3bab74a1,poi_65bb95f4,walk,54,4.032,0.0,0.00,INR,357,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Riverside Lounge
+ptm_2c4fc2a0,poi_3bab74a1,poi_aef75f2a,cab,13,2.602,0.445,72.23,INR,188,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Rooftop Live Music
+ptm_b596881b,poi_3bab74a1,poi_aef75f2a,walk,35,2.602,0.0,0.00,INR,188,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Rooftop Live Music
+ptm_42a44bfc,poi_3bab74a1,poi_31a91abe,cab,22,5.401,0.924,119.81,INR,350,2026-08-18T10:00:00+05:30,Bengaluru,Lighthouse Beach,Tea Estate Trail
+ptm_3b8bd323,poi_65bb95f4,poi_97a3672d,cab,40,11.387,1.947,221.58,INR,117,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Bengaluru Bazaar
+ptm_28ea306c,poi_65bb95f4,poi_c07155aa,cab,36,9.985,1.707,197.75,INR,99,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Bengaluru Bird Sanctuary
+ptm_130de40b,poi_65bb95f4,poi_6f0e4bb1,cab,34,9.423,1.611,188.19,INR,86,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Bengaluru Viewpoint
+ptm_087e2606,poi_65bb95f4,poi_a2cbcb8a,cab,29,7.703,1.317,158.95,INR,177,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Cycling Loop
+ptm_5e4a369a,poi_65bb95f4,poi_e70a02d6,cab,30,8.172,1.397,166.92,INR,64,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,"Gallery of Modern Art, Bengaluru"
+ptm_9f410013,poi_65bb95f4,poi_41d6dac1,cab,34,9.338,1.597,186.74,INR,131,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,"Jazz Cellar, Bengaluru"
+ptm_68037d6f,poi_65bb95f4,poi_3bab74a1,cab,17,4.032,0.689,96.54,INR,177,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Lighthouse Beach
+ptm_628da563,poi_65bb95f4,poi_3bab74a1,walk,54,4.032,0.0,0.00,INR,177,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Lighthouse Beach
+ptm_19e1abab,poi_65bb95f4,poi_aef75f2a,cab,25,6.603,1.129,140.26,INR,181,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Rooftop Live Music
+ptm_3a8da397,poi_65bb95f4,poi_31a91abe,cab,9,1.476,0.252,53.09,INR,331,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Tea Estate Trail
+ptm_be17773d,poi_65bb95f4,poi_31a91abe,walk,21,1.476,0.0,0.00,INR,331,2026-08-18T10:00:00+05:30,Bengaluru,Riverside Lounge,Tea Estate Trail
+ptm_bea4cc1a,poi_aef75f2a,poi_97a3672d,cab,37,10.331,1.767,203.63,INR,82,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Bengaluru Bazaar
+ptm_305fb0b1,poi_aef75f2a,poi_c07155aa,cab,40,11.149,1.906,217.53,INR,64,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Bengaluru Bird Sanctuary
+ptm_e37ace72,poi_aef75f2a,poi_6f0e4bb1,cab,42,11.962,2.046,231.36,INR,53,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Bengaluru Viewpoint
+ptm_f6abcdf0,poi_aef75f2a,poi_a2cbcb8a,cab,8,1.224,0.209,48.81,INR,153,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Cycling Loop
+ptm_9dc8b1fb,poi_aef75f2a,poi_a2cbcb8a,walk,17,1.224,0.0,0.00,INR,153,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Cycling Loop
+ptm_0b69bfd0,poi_aef75f2a,poi_e70a02d6,cab,44,12.628,2.159,242.67,INR,36,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,"Gallery of Modern Art, Bengaluru"
+ptm_64a54952,poi_aef75f2a,poi_41d6dac1,cab,27,7.186,1.229,150.16,INR,86,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,"Jazz Cellar, Bengaluru"
+ptm_46339256,poi_aef75f2a,poi_3bab74a1,cab,13,2.602,0.445,72.23,INR,8,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Lighthouse Beach
+ptm_cc4720f4,poi_aef75f2a,poi_3bab74a1,walk,35,2.602,0.0,0.00,INR,8,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Lighthouse Beach
+ptm_024f3a25,poi_aef75f2a,poi_65bb95f4,cab,25,6.603,1.129,140.26,INR,1,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Riverside Lounge
+ptm_c17883ae,poi_aef75f2a,poi_31a91abe,cab,29,7.916,1.354,162.57,INR,356,2026-08-18T10:00:00+05:30,Bengaluru,Rooftop Live Music,Tea Estate Trail
+ptm_2dec67e7,poi_31a91abe,poi_97a3672d,cab,44,12.641,2.162,242.89,INR,121,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Bengaluru Bazaar
+ptm_6f87efd4,poi_31a91abe,poi_c07155aa,cab,39,10.961,1.874,214.34,INR,106,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Bengaluru Bird Sanctuary
+ptm_36096295,poi_31a91abe,poi_6f0e4bb1,cab,37,10.136,1.733,200.32,INR,94,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Bengaluru Viewpoint
+ptm_39106783,poi_31a91abe,poi_a2cbcb8a,cab,33,9.056,1.549,181.95,INR,173,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Cycling Loop
+ptm_6f9d9784,poi_31a91abe,poi_e70a02d6,cab,31,8.379,1.433,170.44,INR,74,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,"Gallery of Modern Art, Bengaluru"
+ptm_fcd65355,poi_31a91abe,poi_41d6dac1,cab,38,10.736,1.836,210.51,INR,134,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,"Jazz Cellar, Bengaluru"
+ptm_641b94a8,poi_31a91abe,poi_3bab74a1,cab,22,5.401,0.924,119.81,INR,170,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Lighthouse Beach
+ptm_fc949a0b,poi_31a91abe,poi_65bb95f4,cab,9,1.476,0.252,53.09,INR,151,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Riverside Lounge
+ptm_c91c7420,poi_31a91abe,poi_65bb95f4,walk,21,1.476,0.0,0.00,INR,151,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Riverside Lounge
+ptm_219166d4,poi_31a91abe,poi_aef75f2a,cab,29,7.916,1.354,162.57,INR,176,2026-08-18T10:00:00+05:30,Bengaluru,Tea Estate Trail,Rooftop Live Music
+ptm_47666e51,poi_f9454648,poi_465030ce,cab,28,7.588,1.298,157.00,INR,154,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Backwater Channel
+ptm_33e9255d,poi_f9454648,poi_9418fe97,cab,23,5.719,0.978,125.22,INR,47,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Gokarna Bird Sanctuary
+ptm_9588481f,poi_f9454648,poi_2da4d492,cab,34,9.236,1.579,185.01,INR,117,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Gokarna Lake
+ptm_f5bac773,poi_f9454648,poi_f6421157,cab,36,9.902,1.693,196.33,INR,39,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Gokarna Viewpoint
+ptm_579e2beb,poi_f9454648,poi_01e251e5,cab,22,5.502,0.941,121.54,INR,46,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Hot Springs
+ptm_487467ed,poi_f9454648,poi_d10153d7,cab,36,10.052,1.719,198.89,INR,137,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Hot Springs
+ptm_6a2d26f6,poi_f9454648,poi_98ccdcef,cab,22,5.595,0.957,123.12,INR,134,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Kayaking at Gokarna
+ptm_636d2c33,poi_f9454648,poi_f08b4e0f,cab,52,15.085,2.579,284.44,INR,104,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Rooftop Live Music
+ptm_56dffc23,poi_f9454648,poi_82ff3dc4,cab,48,13.783,2.357,262.31,INR,65,2026-08-18T10:00:00+05:30,Gokarna,Ayurveda Centre,Watchtower Terrace
+ptm_a76680b2,poi_465030ce,poi_f9454648,cab,28,7.588,1.298,157.00,INR,334,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Ayurveda Centre
+ptm_ea5d10c4,poi_465030ce,poi_9418fe97,cab,38,10.758,1.84,210.89,INR,5,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Gokarna Bird Sanctuary
+ptm_2b1a58b5,poi_465030ce,poi_2da4d492,cab,22,5.67,0.969,124.38,INR,61,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Gokarna Lake
+ptm_a3cd6017,poi_465030ce,poi_f6421157,cab,51,14.817,2.534,279.89,INR,12,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Gokarna Viewpoint
+ptm_0fe34124,poi_465030ce,poi_01e251e5,cab,38,10.716,1.832,210.17,INR,3,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Hot Springs
+ptm_2c6f7ba7,poi_465030ce,poi_d10153d7,cab,16,3.645,0.623,89.97,INR,97,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Hot Springs
+ptm_cc9373fc,poi_465030ce,poi_d10153d7,walk,49,3.645,0.0,0.00,INR,97,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Hot Springs
+ptm_39daaf63,poi_465030ce,poi_98ccdcef,cab,14,3.077,0.526,80.31,INR,14,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Kayaking at Gokarna
+ptm_b3eec4a1,poi_465030ce,poi_98ccdcef,walk,42,3.077,0.0,0.00,INR,14,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Kayaking at Gokarna
+ptm_f1bffdfc,poi_465030ce,poi_f08b4e0f,cab,42,11.805,2.019,228.69,INR,74,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Rooftop Live Music
+ptm_bc7c7f81,poi_465030ce,poi_82ff3dc4,cab,54,15.688,2.683,294.69,INR,36,2026-08-18T10:00:00+05:30,Gokarna,Backwater Channel,Watchtower Terrace
+ptm_cfb65562,poi_9418fe97,poi_f9454648,cab,23,5.719,0.978,125.22,INR,227,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Ayurveda Centre
+ptm_bc6e35c1,poi_9418fe97,poi_465030ce,cab,38,10.758,1.84,210.89,INR,185,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Backwater Channel
+ptm_36ad80b8,poi_9418fe97,poi_2da4d492,cab,33,8.976,1.535,180.59,INR,153,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Gokarna Lake
+ptm_aafbc7a4,poi_9418fe97,poi_f6421157,cab,18,4.316,0.738,101.38,INR,28,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Gokarna Viewpoint
+ptm_1f23ddf0,poi_9418fe97,poi_f6421157,walk,58,4.316,0.0,0.00,INR,28,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Gokarna Viewpoint
+ptm_682b8c77,poi_9418fe97,poi_01e251e5,cab,5,0.279,0.048,32.74,INR,265,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Hot Springs
+ptm_cbafae63,poi_9418fe97,poi_d10153d7,cab,41,11.509,1.968,223.66,INR,167,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Hot Springs
+ptm_7d4cf4b9,poi_9418fe97,poi_01e251e5,walk,5,0.279,0.0,0.00,INR,265,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Hot Springs
+ptm_737a376a,poi_9418fe97,poi_98ccdcef,cab,29,7.74,1.324,159.58,INR,181,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Kayaking at Gokarna
+ptm_3bb8ab22,poi_9418fe97,poi_f08b4e0f,cab,45,12.856,2.198,246.56,INR,126,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Rooftop Live Music
+ptm_fc0e1ca6,poi_9418fe97,poi_82ff3dc4,cab,31,8.502,1.454,172.53,INR,76,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Bird Sanctuary,Watchtower Terrace
+ptm_ad593518,poi_2da4d492,poi_f9454648,cab,34,9.236,1.579,185.01,INR,297,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Ayurveda Centre
+ptm_3ae99578,poi_2da4d492,poi_465030ce,cab,22,5.67,0.969,124.38,INR,241,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Backwater Channel
+ptm_1b97f5c0,poi_2da4d492,poi_9418fe97,cab,33,8.976,1.535,180.59,INR,333,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Gokarna Bird Sanctuary
+ptm_0d606d7d,poi_2da4d492,poi_f6421157,cab,42,11.972,2.047,231.53,INR,350,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Gokarna Viewpoint
+ptm_71e858ed,poi_2da4d492,poi_01e251e5,cab,33,9.086,1.554,182.46,INR,332,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Hot Springs
+ptm_c01fbe48,poi_2da4d492,poi_d10153d7,cab,15,3.463,0.592,86.88,INR,203,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Hot Springs
+ptm_e9735285,poi_2da4d492,poi_d10153d7,walk,47,3.463,0.0,0.00,INR,203,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Hot Springs
+ptm_a7b63d2b,poi_2da4d492,poi_98ccdcef,cab,18,4.221,0.722,99.75,INR,274,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Kayaking at Gokarna
+ptm_b05ecbfd,poi_2da4d492,poi_98ccdcef,walk,57,4.221,0.0,0.00,INR,274,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Kayaking at Gokarna
+ptm_4a1d348c,poi_2da4d492,poi_f08b4e0f,cab,25,6.4,1.094,136.80,INR,86,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Rooftop Live Music
+ptm_afaf2c5c,poi_2da4d492,poi_82ff3dc4,cab,39,10.854,1.856,212.52,INR,23,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Lake,Watchtower Terrace
+ptm_c12c549d,poi_f6421157,poi_f9454648,cab,36,9.902,1.693,196.33,INR,219,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Ayurveda Centre
+ptm_36cb2292,poi_f6421157,poi_465030ce,cab,51,14.817,2.534,279.89,INR,192,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Backwater Channel
+ptm_ae89eed9,poi_f6421157,poi_9418fe97,cab,18,4.316,0.738,101.38,INR,208,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Gokarna Bird Sanctuary
+ptm_fc33b594,poi_f6421157,poi_9418fe97,walk,58,4.316,0.0,0.00,INR,208,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Gokarna Bird Sanctuary
+ptm_a45abece,poi_f6421157,poi_2da4d492,cab,42,11.972,2.047,231.53,INR,170,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Gokarna Lake
+ptm_59d96ba8,poi_f6421157,poi_01e251e5,cab,19,4.474,0.765,104.06,INR,211,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Hot Springs
+ptm_127a9aa9,poi_f6421157,poi_d10153d7,cab,52,15.0,2.565,283.00,INR,178,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Hot Springs
+ptm_2ba28462,poi_f6421157,poi_01e251e5,walk,60,4.474,0.0,0.00,INR,211,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Hot Springs
+ptm_ac692ff1,poi_f6421157,poi_98ccdcef,cab,42,11.744,2.008,227.66,INR,191,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Kayaking at Gokarna
+ptm_3adcc7c7,poi_f6421157,poi_f08b4e0f,cab,49,14.073,2.406,267.24,INR,143,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Rooftop Live Music
+ptm_b46ff074,poi_f6421157,poi_82ff3dc4,cab,25,6.465,1.106,137.91,INR,106,2026-08-18T10:00:00+05:30,Gokarna,Gokarna Viewpoint,Watchtower Terrace
+ptm_c4ea37b2,poi_01e251e5,poi_f9454648,cab,22,5.502,0.941,121.54,INR,226,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Ayurveda Centre
+ptm_be24d1e0,poi_d10153d7,poi_f9454648,cab,36,10.052,1.719,198.89,INR,317,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Ayurveda Centre
+ptm_a801c141,poi_01e251e5,poi_465030ce,cab,38,10.716,1.832,210.17,INR,183,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Backwater Channel
+ptm_24f47cd6,poi_d10153d7,poi_465030ce,cab,16,3.645,0.623,89.97,INR,277,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Backwater Channel
+ptm_4d6cf763,poi_d10153d7,poi_465030ce,walk,49,3.645,0.0,0.00,INR,277,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Backwater Channel
+ptm_31cd8290,poi_01e251e5,poi_9418fe97,cab,5,0.279,0.048,32.74,INR,85,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Bird Sanctuary
+ptm_24007b6b,poi_d10153d7,poi_9418fe97,cab,41,11.509,1.968,223.66,INR,347,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Bird Sanctuary
+ptm_459515af,poi_01e251e5,poi_9418fe97,walk,5,0.279,0.0,0.00,INR,85,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Bird Sanctuary
+ptm_1f541dbe,poi_01e251e5,poi_2da4d492,cab,33,9.086,1.554,182.46,INR,152,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Lake
+ptm_607b49ee,poi_d10153d7,poi_2da4d492,cab,15,3.463,0.592,86.88,INR,23,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Lake
+ptm_a1a68d31,poi_d10153d7,poi_2da4d492,walk,47,3.463,0.0,0.00,INR,23,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Lake
+ptm_4722879a,poi_01e251e5,poi_f6421157,cab,19,4.474,0.765,104.06,INR,31,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Viewpoint
+ptm_3aa93df1,poi_d10153d7,poi_f6421157,cab,52,15.0,2.565,283.00,INR,358,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Viewpoint
+ptm_930a09e2,poi_01e251e5,poi_f6421157,walk,60,4.474,0.0,0.00,INR,31,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Gokarna Viewpoint
+ptm_d34ea571,poi_01e251e5,poi_d10153d7,cab,41,11.556,1.976,224.46,INR,165,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Hot Springs
+ptm_bfb017d2,poi_d10153d7,poi_01e251e5,cab,41,11.556,1.976,224.46,INR,345,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Hot Springs
+ptm_15dd9b15,poi_01e251e5,poi_98ccdcef,cab,29,7.717,1.32,159.19,INR,179,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Kayaking at Gokarna
+ptm_268d6b97,poi_d10153d7,poi_98ccdcef,cab,19,4.475,0.765,104.07,INR,321,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Kayaking at Gokarna
+ptm_4523a7aa,poi_d10153d7,poi_98ccdcef,walk,60,4.475,0.0,0.00,INR,321,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Kayaking at Gokarna
+ptm_a61236ad,poi_01e251e5,poi_f08b4e0f,cab,46,13.07,2.235,250.20,INR,125,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Rooftop Live Music
+ptm_75fbb53d,poi_d10153d7,poi_f08b4e0f,cab,32,8.576,1.467,173.80,INR,65,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Rooftop Live Music
+ptm_5e177ca1,poi_01e251e5,poi_82ff3dc4,cab,32,8.778,1.501,177.22,INR,77,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Watchtower Terrace
+ptm_9f341eff,poi_d10153d7,poi_82ff3dc4,cab,50,14.317,2.448,271.39,INR,23,2026-08-18T10:00:00+05:30,Gokarna,Hot Springs,Watchtower Terrace
+ptm_d0521b70,poi_98ccdcef,poi_f9454648,cab,22,5.595,0.957,123.12,INR,314,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Ayurveda Centre
+ptm_2c8a4aa7,poi_98ccdcef,poi_465030ce,cab,14,3.077,0.526,80.31,INR,194,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Backwater Channel
+ptm_e461b687,poi_98ccdcef,poi_465030ce,walk,42,3.077,0.0,0.00,INR,194,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Backwater Channel
+ptm_5527ff42,poi_98ccdcef,poi_9418fe97,cab,29,7.74,1.324,159.58,INR,1,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Gokarna Bird Sanctuary
+ptm_d69496db,poi_98ccdcef,poi_2da4d492,cab,18,4.221,0.722,99.75,INR,94,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Gokarna Lake
+ptm_b05c3587,poi_98ccdcef,poi_2da4d492,walk,57,4.221,0.0,0.00,INR,94,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Gokarna Lake
+ptm_6adee0af,poi_98ccdcef,poi_f6421157,cab,42,11.744,2.008,227.66,INR,11,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Gokarna Viewpoint
+ptm_54599d7e,poi_98ccdcef,poi_01e251e5,cab,29,7.717,1.32,159.19,INR,359,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Hot Springs
+ptm_238e3978,poi_98ccdcef,poi_d10153d7,cab,19,4.475,0.765,104.07,INR,141,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Hot Springs
+ptm_a4dbf4a2,poi_98ccdcef,poi_d10153d7,walk,60,4.475,0.0,0.00,INR,141,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Hot Springs
+ptm_53613422,poi_98ccdcef,poi_f08b4e0f,cab,38,10.595,1.812,208.12,INR,89,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Rooftop Live Music
+ptm_25bb01ce,poi_98ccdcef,poi_82ff3dc4,cab,45,12.872,2.201,246.82,INR,41,2026-08-18T10:00:00+05:30,Gokarna,Kayaking at Gokarna,Watchtower Terrace
+ptm_e28e32dc,poi_f08b4e0f,poi_f9454648,cab,52,15.085,2.579,284.44,INR,284,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Ayurveda Centre
+ptm_3d316e5a,poi_f08b4e0f,poi_465030ce,cab,42,11.805,2.019,228.69,INR,254,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Backwater Channel
+ptm_9c8d6ffe,poi_f08b4e0f,poi_9418fe97,cab,45,12.856,2.198,246.56,INR,306,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Gokarna Bird Sanctuary
+ptm_18b9b19a,poi_f08b4e0f,poi_2da4d492,cab,25,6.4,1.094,136.80,INR,266,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Gokarna Lake
+ptm_3453616a,poi_f08b4e0f,poi_f6421157,cab,49,14.073,2.406,267.24,INR,323,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Gokarna Viewpoint
+ptm_9378c345,poi_f08b4e0f,poi_01e251e5,cab,46,13.07,2.235,250.20,INR,305,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Hot Springs
+ptm_bf5e3e8a,poi_f08b4e0f,poi_d10153d7,cab,32,8.576,1.467,173.80,INR,245,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Hot Springs
+ptm_67b08121,poi_f08b4e0f,poi_98ccdcef,cab,38,10.595,1.812,208.12,INR,269,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Kayaking at Gokarna
+ptm_c52b3d90,poi_f08b4e0f,poi_82ff3dc4,cab,35,9.75,1.667,193.75,INR,347,2026-08-18T10:00:00+05:30,Gokarna,Rooftop Live Music,Watchtower Terrace
+ptm_163487ec,poi_82ff3dc4,poi_f9454648,cab,48,13.783,2.357,262.31,INR,245,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Ayurveda Centre
+ptm_81785fa6,poi_82ff3dc4,poi_465030ce,cab,54,15.688,2.683,294.69,INR,216,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Backwater Channel
+ptm_f4deb39a,poi_82ff3dc4,poi_9418fe97,cab,31,8.502,1.454,172.53,INR,256,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Gokarna Bird Sanctuary
+ptm_702da84c,poi_82ff3dc4,poi_2da4d492,cab,39,10.854,1.856,212.52,INR,203,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Gokarna Lake
+ptm_990dc77a,poi_82ff3dc4,poi_f6421157,cab,25,6.465,1.106,137.91,INR,286,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Gokarna Viewpoint
+ptm_13be2ccb,poi_82ff3dc4,poi_01e251e5,cab,32,8.778,1.501,177.22,INR,257,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Hot Springs
+ptm_1a236c7f,poi_82ff3dc4,poi_d10153d7,cab,50,14.317,2.448,271.39,INR,203,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Hot Springs
+ptm_f659990e,poi_82ff3dc4,poi_98ccdcef,cab,45,12.872,2.201,246.82,INR,221,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Kayaking at Gokarna
+ptm_21b704da,poi_82ff3dc4,poi_f08b4e0f,cab,35,9.75,1.667,193.75,INR,167,2026-08-18T10:00:00+05:30,Gokarna,Watchtower Terrace,Rooftop Live Music
+ptm_98d405de,poi_78369b26,poi_0181afcd,cab,31,8.437,1.443,171.42,INR,125,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,"Gallery of Modern Art, Hampi"
+ptm_c8571f0d,poi_78369b26,poi_14a52384,cab,38,10.502,1.796,206.53,INR,155,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Hampi Bazaar
+ptm_6fe22325,poi_78369b26,poi_d9d0c25c,cab,10,1.853,0.317,59.50,INR,323,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Hampi Lake
+ptm_52a373d1,poi_78369b26,poi_d9d0c25c,walk,26,1.853,0.0,0.00,INR,323,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Hampi Lake
+ptm_a1c8fd80,poi_78369b26,poi_ec746686,cab,49,13.987,2.392,265.78,INR,214,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Hampi Stepwell
+ptm_80d00846,poi_78369b26,poi_650bd47a,cab,30,7.92,1.354,162.64,INR,142,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Jain Temple Complex
+ptm_9175b75c,poi_78369b26,poi_cca907ed,cab,25,6.633,1.134,140.76,INR,105,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,North Beach
+ptm_916f2705,poi_78369b26,poi_fe46427e,cab,18,4.361,0.746,102.13,INR,132,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Puppet Museum
+ptm_a3a199a9,poi_78369b26,poi_fe46427e,walk,58,4.361,0.0,0.00,INR,132,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Puppet Museum
+ptm_4558a426,poi_78369b26,poi_aaf09068,cab,27,7.14,1.221,149.38,INR,290,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Rooftop Live Music
+ptm_e4b556eb,poi_78369b26,poi_e66efa5a,cab,22,5.608,0.959,123.33,INR,78,2026-08-18T10:00:00+05:30,Hampi,Fishermen's Cove,Rooftop Live Music
+ptm_b97ffb8a,poi_0181afcd,poi_78369b26,cab,31,8.437,1.443,171.42,INR,305,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Fishermen's Cove
+ptm_5f46ab96,poi_0181afcd,poi_14a52384,cab,21,5.283,0.903,117.82,INR,208,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Hampi Bazaar
+ptm_7abe6325,poi_0181afcd,poi_d9d0c25c,cab,37,10.216,1.747,201.67,INR,309,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Hampi Lake
+ptm_d679dd74,poi_0181afcd,poi_ec746686,cab,56,16.156,2.763,302.66,INR,245,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Hampi Stepwell
+ptm_5061a97c,poi_0181afcd,poi_650bd47a,cab,12,2.378,0.407,68.43,INR,236,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Jain Temple Complex
+ptm_8cf58cfa,poi_0181afcd,poi_650bd47a,walk,33,2.378,0.0,0.00,INR,236,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Jain Temple Complex
+ptm_9d5d28b0,poi_0181afcd,poi_cca907ed,cab,14,3.144,0.538,81.44,INR,351,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",North Beach
+ptm_de7eed5b,poi_0181afcd,poi_cca907ed,walk,43,3.144,0.0,0.00,INR,351,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",North Beach
+ptm_7edff120,poi_0181afcd,poi_fe46427e,cab,18,4.137,0.707,98.33,INR,298,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Puppet Museum
+ptm_3f98f3eb,poi_0181afcd,poi_fe46427e,walk,55,4.137,0.0,0.00,INR,298,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Puppet Museum
+ptm_a7db3154,poi_0181afcd,poi_aaf09068,cab,53,15.437,2.64,290.43,INR,298,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Rooftop Live Music
+ptm_89b010aa,poi_0181afcd,poi_e66efa5a,cab,24,6.188,1.058,133.19,INR,347,2026-08-18T10:00:00+05:30,Hampi,"Gallery of Modern Art, Hampi",Rooftop Live Music
+ptm_79268273,poi_14a52384,poi_78369b26,cab,38,10.502,1.796,206.53,INR,335,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Fishermen's Cove
+ptm_d2990555,poi_14a52384,poi_0181afcd,cab,21,5.283,0.903,117.82,INR,28,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,"Gallery of Modern Art, Hampi"
+ptm_0c82f6e7,poi_14a52384,poi_d9d0c25c,cab,43,12.32,2.107,237.44,INR,333,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Hampi Lake
+ptm_2e8f7845,poi_14a52384,poi_ec746686,cab,44,12.373,2.116,238.35,INR,260,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Hampi Stepwell
+ptm_3e175f30,poi_14a52384,poi_650bd47a,cab,15,3.367,0.576,85.24,INR,9,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Jain Temple Complex
+ptm_218c4e2f,poi_14a52384,poi_650bd47a,walk,45,3.367,0.0,0.00,INR,9,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Jain Temple Complex
+ptm_177726a8,poi_14a52384,poi_cca907ed,cab,30,8.018,1.371,164.30,INR,14,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,North Beach
+ptm_c6914034,poi_14a52384,poi_fe46427e,cab,26,6.719,1.149,142.22,INR,350,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Puppet Museum
+ptm_ada4799b,poi_14a52384,poi_aaf09068,cab,56,16.329,2.792,305.59,INR,317,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Rooftop Live Music
+ptm_d1fdc04a,poi_14a52384,poi_e66efa5a,cab,38,10.745,1.837,210.66,INR,6,2026-08-18T10:00:00+05:30,Hampi,Hampi Bazaar,Rooftop Live Music
+ptm_beb18ea9,poi_d9d0c25c,poi_78369b26,cab,10,1.853,0.317,59.50,INR,143,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Fishermen's Cove
+ptm_8aa11414,poi_d9d0c25c,poi_78369b26,walk,26,1.853,0.0,0.00,INR,143,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Fishermen's Cove
+ptm_4d90284d,poi_d9d0c25c,poi_0181afcd,cab,37,10.216,1.747,201.67,INR,129,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,"Gallery of Modern Art, Hampi"
+ptm_e3eb668b,poi_d9d0c25c,poi_14a52384,cab,43,12.32,2.107,237.44,INR,153,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Hampi Bazaar
+ptm_b9d38e19,poi_d9d0c25c,poi_ec746686,cab,51,14.704,2.514,277.97,INR,207,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Hampi Stepwell
+ptm_96957103,poi_d9d0c25c,poi_650bd47a,cab,35,9.773,1.671,194.14,INR,142,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Jain Temple Complex
+ptm_1f51b6d7,poi_d9d0c25c,poi_cca907ed,cab,30,8.178,1.398,167.02,INR,113,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,North Beach
+ptm_eb77b8e8,poi_d9d0c25c,poi_fe46427e,cab,24,6.189,1.058,133.21,INR,135,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Puppet Museum
+ptm_8d221cb0,poi_d9d0c25c,poi_aaf09068,cab,22,5.684,0.972,124.63,INR,280,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Rooftop Live Music
+ptm_dfd1c7ca,poi_d9d0c25c,poi_e66efa5a,cab,25,6.606,1.13,140.30,INR,93,2026-08-18T10:00:00+05:30,Hampi,Hampi Lake,Rooftop Live Music
+ptm_49f96bf3,poi_ec746686,poi_78369b26,cab,49,13.987,2.392,265.78,INR,34,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Fishermen's Cove
+ptm_1cf97be5,poi_ec746686,poi_0181afcd,cab,56,16.156,2.763,302.66,INR,65,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,"Gallery of Modern Art, Hampi"
+ptm_291aa0e8,poi_ec746686,poi_14a52384,cab,44,12.373,2.116,238.35,INR,80,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Hampi Bazaar
+ptm_fbd26529,poi_ec746686,poi_d9d0c25c,cab,51,14.704,2.514,277.97,INR,27,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Hampi Lake
+ptm_0070ceee,poi_ec746686,poi_650bd47a,cab,48,13.816,2.363,262.87,INR,67,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Jain Temple Complex
+ptm_8ca9566b,poi_ec746686,poi_cca907ed,cab,59,17.27,2.953,321.59,INR,55,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,North Beach
+ptm_8c64fc42,poi_ec746686,poi_fe46427e,cab,49,14.052,2.403,266.88,INR,52,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Puppet Museum
+ptm_1d71f757,poi_ec746686,poi_aaf09068,cab,49,14.08,2.408,267.35,INR,4,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Rooftop Live Music
+ptm_edcc91d3,poi_ec746686,poi_e66efa5a,cab,63,18.425,3.151,341.22,INR,46,2026-08-18T10:00:00+05:30,Hampi,Hampi Stepwell,Rooftop Live Music
+ptm_325d3686,poi_650bd47a,poi_78369b26,cab,30,7.92,1.354,162.64,INR,322,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Fishermen's Cove
+ptm_84dea722,poi_650bd47a,poi_0181afcd,cab,12,2.378,0.407,68.43,INR,56,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,"Gallery of Modern Art, Hampi"
+ptm_768468d8,poi_650bd47a,poi_0181afcd,walk,33,2.378,0.0,0.00,INR,56,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,"Gallery of Modern Art, Hampi"
+ptm_04ab9740,poi_650bd47a,poi_14a52384,cab,15,3.367,0.576,85.24,INR,189,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Hampi Bazaar
+ptm_1bafb814,poi_650bd47a,poi_14a52384,walk,45,3.367,0.0,0.00,INR,189,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Hampi Bazaar
+ptm_7c70b828,poi_650bd47a,poi_d9d0c25c,cab,35,9.773,1.671,194.14,INR,322,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Hampi Lake
+ptm_0f47f094,poi_650bd47a,poi_ec746686,cab,48,13.816,2.363,262.87,INR,247,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Hampi Stepwell
+ptm_2ee6b595,poi_650bd47a,poi_cca907ed,cab,19,4.678,0.8,107.53,INR,18,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,North Beach
+ptm_ef3b0f04,poi_650bd47a,poi_fe46427e,cab,16,3.694,0.632,90.79,INR,333,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Puppet Museum
+ptm_16e633af,poi_650bd47a,poi_fe46427e,walk,50,3.694,0.0,0.00,INR,333,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Puppet Museum
+ptm_55b73bd6,poi_650bd47a,poi_aaf09068,cab,50,14.488,2.477,274.29,INR,307,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Rooftop Live Music
+ptm_a86d3709,poi_650bd47a,poi_e66efa5a,cab,28,7.384,1.263,153.54,INR,4,2026-08-18T10:00:00+05:30,Hampi,Jain Temple Complex,Rooftop Live Music
+ptm_3e56ed49,poi_cca907ed,poi_78369b26,cab,25,6.633,1.134,140.76,INR,286,2026-08-18T10:00:00+05:30,Hampi,North Beach,Fishermen's Cove
+ptm_a1a0948b,poi_cca907ed,poi_0181afcd,cab,14,3.144,0.538,81.44,INR,171,2026-08-18T10:00:00+05:30,Hampi,North Beach,"Gallery of Modern Art, Hampi"
+ptm_40e84156,poi_cca907ed,poi_0181afcd,walk,43,3.144,0.0,0.00,INR,171,2026-08-18T10:00:00+05:30,Hampi,North Beach,"Gallery of Modern Art, Hampi"
+ptm_fe66d5dd,poi_cca907ed,poi_14a52384,cab,30,8.018,1.371,164.30,INR,194,2026-08-18T10:00:00+05:30,Hampi,North Beach,Hampi Bazaar
+ptm_719a7cbe,poi_cca907ed,poi_d9d0c25c,cab,30,8.178,1.398,167.02,INR,293,2026-08-18T10:00:00+05:30,Hampi,North Beach,Hampi Lake
+ptm_ef47b932,poi_cca907ed,poi_ec746686,cab,59,17.27,2.953,321.59,INR,235,2026-08-18T10:00:00+05:30,Hampi,North Beach,Hampi Stepwell
+ptm_0dccbbca,poi_cca907ed,poi_650bd47a,cab,19,4.678,0.8,107.53,INR,198,2026-08-18T10:00:00+05:30,Hampi,North Beach,Jain Temple Complex
+ptm_08e14fc0,poi_cca907ed,poi_fe46427e,cab,15,3.354,0.574,85.02,INR,250,2026-08-18T10:00:00+05:30,Hampi,North Beach,Puppet Museum
+ptm_ac60393c,poi_cca907ed,poi_fe46427e,walk,45,3.354,0.0,0.00,INR,250,2026-08-18T10:00:00+05:30,Hampi,North Beach,Puppet Museum
+ptm_fcc1efe6,poi_cca907ed,poi_aaf09068,cab,48,13.763,2.354,261.98,INR,288,2026-08-18T10:00:00+05:30,Hampi,North Beach,Rooftop Live Music
+ptm_68937866,poi_cca907ed,poi_e66efa5a,cab,14,3.06,0.523,80.02,INR,343,2026-08-18T10:00:00+05:30,Hampi,North Beach,Rooftop Live Music
+ptm_1479a3c0,poi_cca907ed,poi_e66efa5a,walk,41,3.06,0.0,0.00,INR,343,2026-08-18T10:00:00+05:30,Hampi,North Beach,Rooftop Live Music
+ptm_c1a180eb,poi_fe46427e,poi_78369b26,cab,18,4.361,0.746,102.13,INR,312,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Fishermen's Cove
+ptm_7327d8e0,poi_fe46427e,poi_78369b26,walk,58,4.361,0.0,0.00,INR,312,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Fishermen's Cove
+ptm_d763e4f2,poi_fe46427e,poi_0181afcd,cab,18,4.137,0.707,98.33,INR,118,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,"Gallery of Modern Art, Hampi"
+ptm_d6f04a50,poi_fe46427e,poi_0181afcd,walk,55,4.137,0.0,0.00,INR,118,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,"Gallery of Modern Art, Hampi"
+ptm_1a497294,poi_fe46427e,poi_14a52384,cab,26,6.719,1.149,142.22,INR,170,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Hampi Bazaar
+ptm_7a8411f0,poi_fe46427e,poi_d9d0c25c,cab,24,6.189,1.058,133.21,INR,315,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Hampi Lake
+ptm_bde5c698,poi_fe46427e,poi_ec746686,cab,49,14.052,2.403,266.88,INR,232,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Hampi Stepwell
+ptm_c97b333b,poi_fe46427e,poi_650bd47a,cab,16,3.694,0.632,90.79,INR,153,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Jain Temple Complex
+ptm_6a40498f,poi_fe46427e,poi_650bd47a,walk,50,3.694,0.0,0.00,INR,153,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Jain Temple Complex
+ptm_71971482,poi_fe46427e,poi_cca907ed,cab,15,3.354,0.574,85.02,INR,70,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,North Beach
+ptm_8c715f2b,poi_fe46427e,poi_cca907ed,walk,45,3.354,0.0,0.00,INR,70,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,North Beach
+ptm_d0c93f75,poi_fe46427e,poi_aaf09068,cab,40,11.3,1.932,220.10,INR,298,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Rooftop Live Music
+ptm_1803d264,poi_fe46427e,poi_e66efa5a,cab,19,4.65,0.795,107.05,INR,29,2026-08-18T10:00:00+05:30,Hampi,Puppet Museum,Rooftop Live Music
+ptm_0b44b42b,poi_aaf09068,poi_78369b26,cab,27,7.14,1.221,149.38,INR,110,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Fishermen's Cove
+ptm_00eba0cd,poi_e66efa5a,poi_78369b26,cab,22,5.608,0.959,123.33,INR,258,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Fishermen's Cove
+ptm_f9d65191,poi_aaf09068,poi_0181afcd,cab,53,15.437,2.64,290.43,INR,118,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,"Gallery of Modern Art, Hampi"
+ptm_e542c342,poi_e66efa5a,poi_0181afcd,cab,24,6.188,1.058,133.19,INR,167,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,"Gallery of Modern Art, Hampi"
+ptm_dcc76fc2,poi_aaf09068,poi_14a52384,cab,56,16.329,2.792,305.59,INR,137,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Bazaar
+ptm_f5af818e,poi_e66efa5a,poi_14a52384,cab,38,10.745,1.837,210.66,INR,186,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Bazaar
+ptm_4928cadc,poi_aaf09068,poi_d9d0c25c,cab,22,5.684,0.972,124.63,INR,100,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Lake
+ptm_fbe74156,poi_e66efa5a,poi_d9d0c25c,cab,25,6.606,1.13,140.30,INR,273,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Lake
+ptm_863b9cf4,poi_aaf09068,poi_ec746686,cab,49,14.08,2.408,267.35,INR,184,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Stepwell
+ptm_dbc29074,poi_e66efa5a,poi_ec746686,cab,63,18.425,3.151,341.22,INR,226,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Hampi Stepwell
+ptm_8601c9ab,poi_aaf09068,poi_650bd47a,cab,50,14.488,2.477,274.29,INR,127,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Jain Temple Complex
+ptm_cc430df7,poi_e66efa5a,poi_650bd47a,cab,28,7.384,1.263,153.54,INR,184,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Jain Temple Complex
+ptm_647d0966,poi_aaf09068,poi_cca907ed,cab,48,13.763,2.354,261.98,INR,108,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,North Beach
+ptm_bbef5419,poi_e66efa5a,poi_cca907ed,cab,14,3.06,0.523,80.02,INR,163,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,North Beach
+ptm_f8560403,poi_e66efa5a,poi_cca907ed,walk,41,3.06,0.0,0.00,INR,163,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,North Beach
+ptm_63206536,poi_aaf09068,poi_fe46427e,cab,40,11.3,1.932,220.10,INR,118,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Puppet Museum
+ptm_358df5e6,poi_e66efa5a,poi_fe46427e,cab,19,4.65,0.795,107.05,INR,209,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Puppet Museum
+ptm_53413171,poi_aaf09068,poi_e66efa5a,cab,43,12.269,2.098,236.58,INR,96,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Rooftop Live Music
+ptm_262c196f,poi_e66efa5a,poi_aaf09068,cab,43,12.269,2.098,236.58,INR,276,2026-08-18T10:00:00+05:30,Hampi,Rooftop Live Music,Rooftop Live Music
+ptm_550e537f,poi_55ce6c84,poi_8df3456f,cab,50,14.259,2.438,270.40,INR,144,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Crocodile Park
+ptm_ce3ea6bb,poi_55ce6c84,poi_3ca459f1,cab,37,10.416,1.781,205.08,INR,146,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Fishermen's Cove
+ptm_c8c05a01,poi_55ce6c84,poi_9737e8e9,cab,52,14.887,2.546,281.08,INR,141,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Fishermen's Cove
+ptm_2068bcba,poi_55ce6c84,poi_5c5a5450,cab,27,7.092,1.213,148.56,INR,101,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Hot Springs
+ptm_04faca51,poi_55ce6c84,poi_b95f08bb,cab,27,7.276,1.244,151.70,INR,82,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Mysuru Stepwell
+ptm_bd7c8e00,poi_55ce6c84,poi_666004ed,cab,43,12.105,2.07,233.79,INR,175,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Rock Climbing Wall
+ptm_5dd22650,poi_55ce6c84,poi_231377ba,cab,32,8.619,1.474,174.52,INR,88,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Rock Garden
+ptm_88f8b360,poi_55ce6c84,poi_c66c8fbc,cab,29,7.769,1.328,160.07,INR,188,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Sunset Point
+ptm_499baec2,poi_55ce6c84,poi_9a0ae1b1,cab,47,13.483,2.306,257.21,INR,178,2026-08-18T10:00:00+05:30,Mysuru,Chhatri Complex,Yoga Shala
+ptm_c261b39e,poi_8df3456f,poi_55ce6c84,cab,50,14.259,2.438,270.40,INR,324,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Chhatri Complex
+ptm_3582d37c,poi_8df3456f,poi_3ca459f1,cab,17,3.879,0.663,93.94,INR,317,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Fishermen's Cove
+ptm_cb0c276f,poi_8df3456f,poi_9737e8e9,cab,8,1.037,0.177,45.63,INR,90,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Fishermen's Cove
+ptm_7ba76405,poi_8df3456f,poi_3ca459f1,walk,52,3.879,0.0,0.00,INR,317,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Fishermen's Cove
+ptm_19c6576e,poi_8df3456f,poi_9737e8e9,walk,15,1.037,0.0,0.00,INR,90,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Fishermen's Cove
+ptm_c1590a03,poi_8df3456f,poi_5c5a5450,cab,37,10.206,1.745,201.50,INR,352,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Hot Springs
+ptm_d5da76fb,poi_8df3456f,poi_b95f08bb,cab,44,12.542,2.145,241.22,INR,355,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Mysuru Stepwell
+ptm_a9090158,poi_8df3456f,poi_666004ed,cab,28,7.367,1.26,153.24,INR,266,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Rock Climbing Wall
+ptm_e3b33977,poi_8df3456f,poi_231377ba,cab,42,11.776,2.014,228.19,INR,1,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Rock Garden
+ptm_1926ecd2,poi_8df3456f,poi_c66c8fbc,cab,37,10.249,1.753,202.23,INR,292,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Sunset Point
+ptm_c47f2fd4,poi_8df3456f,poi_9a0ae1b1,cab,30,8.104,1.386,165.77,INR,256,2026-08-18T10:00:00+05:30,Mysuru,Crocodile Park,Yoga Shala
+ptm_e7c55d9d,poi_3ca459f1,poi_55ce6c84,cab,37,10.416,1.781,205.08,INR,326,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Chhatri Complex
+ptm_8b3a4f1a,poi_9737e8e9,poi_55ce6c84,cab,52,14.887,2.546,281.08,INR,321,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Chhatri Complex
+ptm_5eac8cdf,poi_3ca459f1,poi_8df3456f,cab,17,3.879,0.663,93.94,INR,137,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Crocodile Park
+ptm_82c46790,poi_9737e8e9,poi_8df3456f,cab,8,1.037,0.177,45.63,INR,270,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Crocodile Park
+ptm_7a3045b4,poi_3ca459f1,poi_8df3456f,walk,52,3.879,0.0,0.00,INR,137,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Crocodile Park
+ptm_d3e155c9,poi_9737e8e9,poi_8df3456f,walk,15,1.037,0.0,0.00,INR,270,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Crocodile Park
+ptm_4659acfe,poi_3ca459f1,poi_9737e8e9,cab,19,4.641,0.794,106.90,INR,128,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Fishermen's Cove
+ptm_d31737c3,poi_9737e8e9,poi_3ca459f1,cab,19,4.641,0.794,106.90,INR,308,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Fishermen's Cove
+ptm_92a2a241,poi_3ca459f1,poi_5c5a5450,cab,28,7.351,1.257,152.97,INR,9,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Hot Springs
+ptm_4d3d70c7,poi_9737e8e9,poi_5c5a5450,cab,37,10.396,1.778,204.73,INR,346,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Hot Springs
+ptm_03453968,poi_3ca459f1,poi_b95f08bb,cab,35,9.747,1.667,193.71,INR,8,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Mysuru Stepwell
+ptm_ccec3efd,poi_9737e8e9,poi_b95f08bb,cab,45,12.674,2.167,243.46,INR,350,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Mysuru Stepwell
+ptm_d7e33cc1,poi_3ca459f1,poi_666004ed,cab,23,5.801,0.992,126.63,INR,234,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Rock Climbing Wall
+ptm_e654717f,poi_9737e8e9,poi_666004ed,cab,31,8.403,1.437,170.84,INR,266,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Rock Climbing Wall
+ptm_fed6e891,poi_3ca459f1,poi_231377ba,cab,34,9.371,1.603,187.31,INR,18,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Rock Garden
+ptm_2ada0a78,poi_9737e8e9,poi_231377ba,cab,42,11.794,2.017,228.51,INR,356,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Rock Garden
+ptm_e0c0073d,poi_3ca459f1,poi_c66c8fbc,cab,26,6.941,1.187,145.99,INR,278,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Sunset Point
+ptm_bf19abff,poi_9737e8e9,poi_c66c8fbc,cab,40,11.215,1.918,218.65,INR,290,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Sunset Point
+ptm_d3c57930,poi_3ca459f1,poi_9a0ae1b1,cab,27,7.097,1.214,148.65,INR,227,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Yoga Shala
+ptm_d307964a,poi_9737e8e9,poi_9a0ae1b1,cab,33,9.116,1.559,182.97,INR,258,2026-08-18T10:00:00+05:30,Mysuru,Fishermen's Cove,Yoga Shala
+ptm_38ef3501,poi_5c5a5450,poi_55ce6c84,cab,27,7.092,1.213,148.56,INR,282,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Chhatri Complex
+ptm_e09ef325,poi_5c5a5450,poi_8df3456f,cab,37,10.206,1.745,201.50,INR,172,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Crocodile Park
+ptm_011cae2c,poi_5c5a5450,poi_3ca459f1,cab,28,7.351,1.257,152.97,INR,189,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Fishermen's Cove
+ptm_0f34e292,poi_5c5a5450,poi_9737e8e9,cab,37,10.396,1.778,204.73,INR,166,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Fishermen's Cove
+ptm_866d5e36,poi_5c5a5450,poi_b95f08bb,cab,12,2.399,0.41,68.78,INR,6,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Mysuru Stepwell
+ptm_2c2ab748,poi_5c5a5450,poi_b95f08bb,walk,33,2.399,0.0,0.00,INR,6,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Mysuru Stepwell
+ptm_e1c8a79e,poi_5c5a5450,poi_666004ed,cab,43,12.163,2.08,234.78,INR,209,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Rock Climbing Wall
+ptm_9a869845,poi_5c5a5450,poi_231377ba,cab,12,2.361,0.404,68.14,INR,45,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Rock Garden
+ptm_b74d1f62,poi_5c5a5450,poi_231377ba,walk,32,2.361,0.0,0.00,INR,45,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Rock Garden
+ptm_849ad9a9,poi_5c5a5450,poi_c66c8fbc,cab,37,10.206,1.745,201.50,INR,232,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Sunset Point
+ptm_bac99883,poi_5c5a5450,poi_9a0ae1b1,cab,48,13.653,2.335,260.09,INR,208,2026-08-18T10:00:00+05:30,Mysuru,Hot Springs,Yoga Shala
+ptm_5009d079,poi_b95f08bb,poi_55ce6c84,cab,27,7.276,1.244,151.70,INR,262,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Chhatri Complex
+ptm_673e199b,poi_b95f08bb,poi_8df3456f,cab,44,12.542,2.145,241.22,INR,175,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Crocodile Park
+ptm_61749af8,poi_b95f08bb,poi_3ca459f1,cab,35,9.747,1.667,193.71,INR,189,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Fishermen's Cove
+ptm_122bb848,poi_b95f08bb,poi_9737e8e9,cab,45,12.674,2.167,243.46,INR,170,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Fishermen's Cove
+ptm_c1668878,poi_b95f08bb,poi_5c5a5450,cab,12,2.399,0.41,68.78,INR,186,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Hot Springs
+ptm_00902b29,poi_b95f08bb,poi_5c5a5450,walk,33,2.399,0.0,0.00,INR,186,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Hot Springs
+ptm_45b49370,poi_b95f08bb,poi_666004ed,cab,50,14.406,2.463,272.91,INR,205,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Rock Climbing Wall
+ptm_34db93f9,poi_b95f08bb,poi_231377ba,cab,9,1.573,0.269,54.74,INR,117,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Rock Garden
+ptm_917ece37,poi_b95f08bb,poi_231377ba,walk,22,1.573,0.0,0.00,INR,117,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Rock Garden
+ptm_029f6311,poi_b95f08bb,poi_c66c8fbc,cab,42,12.003,2.052,232.05,INR,224,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Sunset Point
+ptm_d3968582,poi_b95f08bb,poi_9a0ae1b1,cab,55,15.906,2.72,298.40,INR,205,2026-08-18T10:00:00+05:30,Mysuru,Mysuru Stepwell,Yoga Shala
+ptm_9dab6c4d,poi_666004ed,poi_55ce6c84,cab,43,12.105,2.07,233.79,INR,355,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Chhatri Complex
+ptm_c71c9417,poi_666004ed,poi_8df3456f,cab,28,7.367,1.26,153.24,INR,86,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Crocodile Park
+ptm_4b1f5ea3,poi_666004ed,poi_3ca459f1,cab,23,5.801,0.992,126.63,INR,54,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Fishermen's Cove
+ptm_dae3aff7,poi_666004ed,poi_9737e8e9,cab,31,8.403,1.437,170.84,INR,86,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Fishermen's Cove
+ptm_3826f1d4,poi_666004ed,poi_5c5a5450,cab,43,12.163,2.08,234.78,INR,29,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Hot Springs
+ptm_cbfaeced,poi_666004ed,poi_b95f08bb,cab,50,14.406,2.463,272.91,INR,25,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Mysuru Stepwell
+ptm_39477a67,poi_666004ed,poi_231377ba,cab,50,14.449,2.471,273.62,INR,32,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Rock Garden
+ptm_f85a8760,poi_666004ed,poi_c66c8fbc,cab,20,4.873,0.833,110.85,INR,334,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Sunset Point
+ptm_7192bf99,poi_666004ed,poi_9a0ae1b1,cab,9,1.505,0.257,53.59,INR,200,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Yoga Shala
+ptm_acfed13b,poi_666004ed,poi_9a0ae1b1,walk,21,1.505,0.0,0.00,INR,200,2026-08-18T10:00:00+05:30,Mysuru,Rock Climbing Wall,Yoga Shala
+ptm_734d351c,poi_231377ba,poi_55ce6c84,cab,32,8.619,1.474,174.52,INR,268,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Chhatri Complex
+ptm_7b1c1b47,poi_231377ba,poi_8df3456f,cab,42,11.776,2.014,228.19,INR,181,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Crocodile Park
+ptm_de069b84,poi_231377ba,poi_3ca459f1,cab,34,9.371,1.603,187.31,INR,198,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Fishermen's Cove
+ptm_e0fdb0df,poi_231377ba,poi_9737e8e9,cab,42,11.794,2.017,228.51,INR,176,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Fishermen's Cove
+ptm_9ec3e44e,poi_231377ba,poi_5c5a5450,cab,12,2.361,0.404,68.14,INR,225,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Hot Springs
+ptm_19b45bab,poi_231377ba,poi_5c5a5450,walk,32,2.361,0.0,0.00,INR,225,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Hot Springs
+ptm_75001294,poi_231377ba,poi_b95f08bb,cab,9,1.573,0.269,54.74,INR,297,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Mysuru Stepwell
+ptm_8aa11d9f,poi_231377ba,poi_b95f08bb,walk,22,1.573,0.0,0.00,INR,297,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Mysuru Stepwell
+ptm_b01f45e2,poi_231377ba,poi_666004ed,cab,50,14.449,2.471,273.62,INR,212,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Rock Climbing Wall
+ptm_bfdd59a7,poi_231377ba,poi_c66c8fbc,cab,44,12.552,2.146,241.38,INR,231,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Sunset Point
+ptm_25d2a4ad,poi_231377ba,poi_9a0ae1b1,cab,55,15.927,2.723,298.75,INR,210,2026-08-18T10:00:00+05:30,Mysuru,Rock Garden,Yoga Shala
+ptm_07a6a13e,poi_c66c8fbc,poi_55ce6c84,cab,29,7.769,1.328,160.07,INR,8,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Chhatri Complex
+ptm_77e26142,poi_c66c8fbc,poi_8df3456f,cab,37,10.249,1.753,202.23,INR,112,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Crocodile Park
+ptm_a9ea6122,poi_c66c8fbc,poi_3ca459f1,cab,26,6.941,1.187,145.99,INR,98,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Fishermen's Cove
+ptm_a57c97e8,poi_c66c8fbc,poi_9737e8e9,cab,40,11.215,1.918,218.65,INR,110,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Fishermen's Cove
+ptm_701dc894,poi_c66c8fbc,poi_5c5a5450,cab,37,10.206,1.745,201.50,INR,52,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Hot Springs
+ptm_00ce50c9,poi_c66c8fbc,poi_b95f08bb,cab,42,12.003,2.052,232.05,INR,44,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Mysuru Stepwell
+ptm_d77e3035,poi_c66c8fbc,poi_666004ed,cab,20,4.873,0.833,110.85,INR,154,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Rock Climbing Wall
+ptm_b1bf52c9,poi_c66c8fbc,poi_231377ba,cab,44,12.552,2.146,241.38,INR,51,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Rock Garden
+ptm_ed58430f,poi_c66c8fbc,poi_9a0ae1b1,cab,23,6.011,1.028,130.18,INR,164,2026-08-18T10:00:00+05:30,Mysuru,Sunset Point,Yoga Shala
+ptm_abdde940,poi_9a0ae1b1,poi_55ce6c84,cab,47,13.483,2.306,257.21,INR,358,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Chhatri Complex
+ptm_5990a160,poi_9a0ae1b1,poi_8df3456f,cab,30,8.104,1.386,165.77,INR,76,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Crocodile Park
+ptm_0a1b9f63,poi_9a0ae1b1,poi_3ca459f1,cab,27,7.097,1.214,148.65,INR,47,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Fishermen's Cove
+ptm_e30df901,poi_9a0ae1b1,poi_9737e8e9,cab,33,9.116,1.559,182.97,INR,78,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Fishermen's Cove
+ptm_d33baea7,poi_9a0ae1b1,poi_5c5a5450,cab,48,13.653,2.335,260.09,INR,28,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Hot Springs
+ptm_4b8aaf87,poi_9a0ae1b1,poi_b95f08bb,cab,55,15.906,2.72,298.40,INR,25,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Mysuru Stepwell
+ptm_e8797992,poi_9a0ae1b1,poi_666004ed,cab,9,1.505,0.257,53.59,INR,20,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Rock Climbing Wall
+ptm_382660be,poi_9a0ae1b1,poi_666004ed,walk,21,1.505,0.0,0.00,INR,20,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Rock Climbing Wall
+ptm_d3b76cd2,poi_9a0ae1b1,poi_231377ba,cab,55,15.927,2.723,298.75,INR,30,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Rock Garden
+ptm_fbd5aaa9,poi_9a0ae1b1,poi_c66c8fbc,cab,23,6.011,1.028,130.18,INR,344,2026-08-18T10:00:00+05:30,Mysuru,Yoga Shala,Sunset Point
