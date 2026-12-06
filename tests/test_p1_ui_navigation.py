@@ -138,3 +138,15 @@ def test_tactile_button_tokens_and_reduced_motion():
     assert "box-shadow: 4px 4px 0 var(--red)" in ui_text
     assert "prefers-reduced-motion" in ui_text
     assert "reduced_motion_css" in ui_text
+
+
+def test_reduced_motion_does_not_break_svg_transforms():
+    """Ensure reduced-motion CSS never applies transform: none to * (breaks Plotly SVGs)."""
+    import re
+    from cultureroute.ui_components import _build_editorial_css
+
+    for is_reduced in (False, True):
+        css = _build_editorial_css(is_reduced)
+        for match in re.finditer(r"\*,\s*\*:before,\s*\*:after\s*\{([^}]*)\}", css):
+            assert "transform:" not in match.group(1)
+

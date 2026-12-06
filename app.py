@@ -92,6 +92,7 @@ from cultureroute.dev_lab import (
     transform_user_interactions,
     get_syllabus_reference_units,
 )
+from cultureroute.dev_lab_ui import render_dev_lab_ui
 
 # Optional real data paths
 BOUNDARY_GEOJSON = Path(__file__).resolve().parent / "data" / "india_boundary.geojson"
@@ -2497,6 +2498,11 @@ elif view_mode == "Insights":
 # SCREEN 6: DEV LAB
 # ==============================================================================
 elif view_mode == "DEV Lab":
+    # Keep the audited DEV Lab workflow below active.  The newer teaching UI
+    # was stopping execution here, which hid the existing reconciliation,
+    # matching, price-tier, and city-category analysis views used by the AAT.
+    pass
+
     render_section_banner(
         section_key="devlab",
         title_html="DEV Lab <em>Teaching Workbench</em>",
@@ -2534,6 +2540,290 @@ elif view_mode == "DEV Lab":
         </div>
     </div>
     """, unsafe_allow_html=True)
+
+    # ----------------------------------------------------------------------
+    # Compact chapter workspace. The legacy tab implementation remains below
+    # as a reference, but is intentionally bypassed so the teaching flow stays
+    # focused: choose a chapter, choose inputs, edit code, run, inspect output.
+    # ----------------------------------------------------------------------
+    chapter_labels = [
+        "01 · Profile",
+        "02 · Transform",
+        "03 · Query",
+        "04 · Visualise",
+        "05 · Explain",
+    ]
+    chapter = st.pills(
+        "DEV Lab chapters",
+        chapter_labels,
+        default=st.session_state.get("devlab_chapter", chapter_labels[0]),
+        key="devlab_chapter_pills",
+        label_visibility="collapsed",
+    ) or chapter_labels[0]
+    st.session_state["devlab_chapter"] = chapter
+
+    st.markdown(
+        """
+        <style>
+        .devlab-chapter-note { background:#fffdfa; border:1px solid #d8cdbd; border-left:4px solid #982b32; padding:10px 14px; margin:8px 0 16px; color:#5c5852; font-size:.86rem; }
+        div[data-testid='stTextArea'] textarea { font-family:'Cascadia Code','SFMono-Regular',monospace; font-size:.82rem; line-height:1.5; background:#292925; color:#f7f3e9; border:1px solid #544f48; }
+        </style>
+        <div class='devlab-chapter-note'><strong>Learning loop</strong> &nbsp; Choose a dataset or task, edit the code, then run it to see the output update.</div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    _devlab_catalog = load_study_catalog()
+    _devlab_tables = sorted(_devlab_catalog.tables.keys())
+    _devlab_karnataka_dir = Path(__file__).resolve().parent / "karnataka_data"
+    _devlab_karnataka_files = sorted(
+        [p for p in _devlab_karnataka_dir.glob("karnataka_*") if p.suffix.lower() in {".csv", ".json"}],
+        key=lambda p: p.name,
+    )
+    _devlab_karnataka_options = {
+        f"Karnataka · {p.stem.removeprefix('karnataka_').replace('_', ' ').title()}": p
+        for p in _devlab_karnataka_files
+    }
+    _devlab_canonical_options = {f"Study catalog · {name}": name for name in _devlab_tables}
+    _devlab_sources = {**_devlab_karnataka_options, **_devlab_canonical_options}
+    _devlab_default = next(
+        (label for label, path in _devlab_karnataka_options.items() if path.stem == "karnataka_attractions_poi"),
+        next(iter(_devlab_sources), ""),
+    )
+    _devlab_dataset = st.selectbox(
+        "Dataset",
+        list(_devlab_sources),
+        index=list(_devlab_sources).index(st.session_state.get("devlab_dataset", _devlab_default)) if st.session_state.get("devlab_dataset", _devlab_default) in _devlab_sources else 0,
+        key="devlab_dataset",
+    )
+    _devlab_is_karnataka = _devlab_dataset in _devlab_karnataka_options
+    if _devlab_is_karnataka:
+        _devlab_path = _devlab_sources[_devlab_dataset]
+        if _devlab_path.suffix.lower() == ".json":
+            _devlab_loaded = json.loads(_devlab_path.read_text(encoding="utf-8"))
+            _devlab_df = pd.json_normalize(_devlab_loaded if isinstance(_devlab_loaded, list) else _devlab_loaded.get("data", _devlab_loaded))
+        else:
+            _devlab_df = pd.read_csv(_devlab_path)
+        _devlab_df = _devlab_df.head(100).copy()
+        _devlab_profile = None
+    else:
+        _devlab_table_name = _devlab_sources[_devlab_dataset]
+        _devlab_profile = get_table_profile(_devlab_table_name, sample_limit=100)
+        _devlab_df = _devlab_profile.sample_df.copy() if _devlab_profile else pd.DataFrame()
+    _devlab_columns = list(_devlab_df.columns)
+
+    _devlab_numeric = [c for c in _devlab_columns if pd.api.types.is_numeric_dtype(_devlab_df[c])]
+    _devlab_categorical = [c for c in _devlab_columns if not pd.api.types.is_numeric_dtype(_devlab_df[c])]
+    _chart_x = _devlab_numeric[0] if _devlab_numeric else (_devlab_columns[0] if _devlab_columns else "")
+    _chart_y = _devlab_numeric[1] if len(_devlab_numeric) > 1 else _chart_x
+    if chapter.startswith("01"):
+        _devlab_action = "Preview rows"
+        _devlab_code = "result = df.head(12)"
+        _devlab_presets = [("Preview first rows", _devlab_code), ("Show last rows", "result = df.tail(12)"), ("Show columns", "result = pd.DataFrame({'column': list(df.columns), 'dtype': [str(t) for t in df.dtypes]})")]
+        st.markdown("#### Dataset summary")
+        _summary_cols = st.columns(4)
+        _summary_cols[0].metric("Rows", f"{len(_devlab_df):,}")
+        _summary_cols[1].metric("Columns", f"{len(_devlab_columns):,}")
+        _summary_cols[2].metric("Numeric", f"{len(_devlab_numeric):,}")
+        _summary_cols[3].metric("Missing cells", f"{int(_devlab_df.isna().sum().sum()):,}")
+        st.caption(f"Selected: {_devlab_dataset}. The examples below are safe starting points for explaining the table.")
+    elif chapter.startswith("02"):
+        _devlab_action = st.pills("Transformation", ["Filter rows", "Group and count", "Sort rows"], default="Filter rows", key="devlab_transform_action", label_visibility="collapsed") or "Filter rows"
+        if _devlab_action == "Filter rows":
+            _numeric_col = _devlab_numeric[0] if _devlab_numeric else (_devlab_columns[0] if _devlab_columns else "")
+            _devlab_code = f"result = df[df[{_numeric_col!r}] >= df[{_numeric_col!r}].median()].head(25)" if _numeric_col else "result = df.head(25)"
+        elif _devlab_action == "Group and count":
+            _group_col = next((c for c in ["poi_category", "city_name", "interaction_type", "status"] if c in _devlab_columns), _devlab_columns[0] if _devlab_columns else "")
+            _devlab_code = f"result = df.groupby({_group_col!r}, dropna=False).size().reset_index(name='count')" if _group_col else "result = df.head(25)"
+        else:
+            _sort_col = _devlab_columns[0] if _devlab_columns else ""
+            _devlab_code = f"result = df.sort_values({_sort_col!r}).head(25)" if _sort_col else "result = df.head(25)"
+        _devlab_presets = [("Filter by median", _devlab_code), ("Remove missing rows", "result = df.dropna().head(25)"), ("Keep useful columns", f"result = df[{_devlab_columns[:3]!r}].head(25)" if _devlab_columns else "result = df.head(25)")]
+    elif chapter.startswith("03"):
+        _devlab_action = st.pills("Query preset", ["Top rows", "Count by first column", "Missing values"], default="Top rows", key="devlab_query_action", label_visibility="collapsed") or "Top rows"
+        if _devlab_is_karnataka:
+            _devlab_code = "result = df.head(12)" if _devlab_action == "Top rows" else "result = pd.DataFrame({'row_count': [len(df)]})" if _devlab_action == "Count by first column" else "result = df.isna().sum().reset_index(name='missing_count')"
+        else:
+            _devlab_code = "SELECT * FROM data LIMIT 12" if _devlab_action == "Top rows" else "SELECT COUNT(*) AS row_count FROM data" if _devlab_action == "Count by first column" else "SELECT * FROM data LIMIT 12"
+        _devlab_presets = [("Top 12 records", _devlab_code), ("Count rows", "result = pd.DataFrame({'row_count': [len(df)]})"), ("Missing values", "result = df.isna().sum().reset_index(name='missing_count')")]
+    elif chapter.startswith("04"):
+        if {"start_date", "event_id"}.issubset(_devlab_columns):
+            _devlab_visual_options = ["Festivals by month", "Footfall by city", "Ticketed vs free"]
+        elif {"popularity_score", "value_score"}.issubset(_devlab_columns):
+            _devlab_visual_options = ["Places by city", "Popularity vs value", "Entry cost by category"]
+        elif {"occurred_at", "interaction_type"}.issubset(_devlab_columns):
+            _devlab_visual_options = ["Interactions by month", "Interactions by city", "Actions by type"]
+        elif {"city_name", "expected_footfall"}.issubset(_devlab_columns):
+            _devlab_visual_options = ["Footfall by city"]
+        else:
+            _devlab_visual_options = ["Histogram", "Bar chart", "Scatter plot", "Box plot"]
+        _devlab_action = st.pills("Chart recipe", _devlab_visual_options, default=_devlab_visual_options[0], key="devlab_visual_action", label_visibility="collapsed") or _devlab_visual_options[0]
+        if _devlab_action == "Festivals by month":
+            _devlab_code = "work = df.copy()\nwork['month'] = pd.to_datetime(work['start_date']).dt.month_name()\nresult = work.groupby('month').size().reset_index(name='festival_count')"
+        elif _devlab_action == "Footfall by city":
+            _devlab_code = "result = df.groupby('city_name', dropna=False)['expected_footfall'].sum().reset_index().sort_values('expected_footfall', ascending=False)"
+        elif _devlab_action == "Ticketed vs free":
+            _devlab_code = "result = df.groupby('is_ticketed', dropna=False).size().reset_index(name='festival_count')"
+        elif _devlab_action == "Places by city":
+            _devlab_code = "result = df.groupby('city_name', dropna=False).size().reset_index(name='place_count').sort_values('place_count', ascending=False)"
+        elif _devlab_action == "Popularity vs value":
+            _devlab_code = "result = df[['popularity_score', 'value_score', 'poi_category']].dropna()"
+        elif _devlab_action == "Entry cost by category":
+            _devlab_code = "result = df.groupby('poi_category', dropna=False)['entry_cost'].mean().reset_index(name='average_entry_cost').sort_values('average_entry_cost', ascending=False)"
+        elif _devlab_action == "Interactions by month":
+            _devlab_code = "work = df.copy()\nwork['month'] = pd.to_datetime(work['occurred_at']).dt.month_name()\nresult = work.groupby('month').size().reset_index(name='interaction_count')"
+        elif _devlab_action == "Interactions by city":
+            _devlab_code = "result = df.groupby('city_name', dropna=False).size().reset_index(name='interaction_count').sort_values('interaction_count', ascending=False)"
+        elif _devlab_action == "Actions by type":
+            _devlab_code = "result = df.groupby('interaction_type', dropna=False).size().reset_index(name='interaction_count').sort_values('interaction_count', ascending=False)"
+        else:
+            _devlab_code = f"result = df[{[_chart_x]!r}].dropna()" if _chart_x else "result = df.head(12)"
+        _devlab_presets = [("Chart selected field", _devlab_code), ("Summary statistics", "result = df.describe(include='all').transpose().reset_index()"), ("Value counts", f"result = df[{_devlab_columns[0]!r}].value_counts().reset_index(name='count')" if _devlab_columns else "result = df.head(12)")]
+    else:
+        _devlab_action = st.pills("Explanation", ["Schema", "Quality checks", "Teaching notes"], default="Schema", key="devlab_explain_action", label_visibility="collapsed") or "Schema"
+        _devlab_code = "result = pd.DataFrame({'field': list(df.columns), 'dtype': [str(t) for t in df.dtypes], 'missing': [int(v) for v in df.isna().sum()]})" if _devlab_action == "Schema" else "result = pd.DataFrame({'field': list(df.columns), 'missing': [int(v) for v in df.isna().sum()], 'unique': [int(v) for v in df.nunique(dropna=False)]})" if _devlab_action == "Quality checks" else "result = pd.DataFrame({'lesson': ['df.head() previews rows', 'df.groupby() aggregates categories', 'df.isna() finds missing values']})"
+        _devlab_presets = [("Explain the schema", _devlab_code), ("Check data quality", "result = pd.DataFrame({'field': list(df.columns), 'missing': [int(v) for v in df.isna().sum()], 'unique': [int(v) for v in df.nunique(dropna=False)]})"), ("Show teaching notes", "result = pd.DataFrame({'lesson': ['df.head() previews rows', 'df.groupby() aggregates categories', 'df.isna() finds missing values']})")]
+
+    # Recipe library: keep many examples available without putting every code
+    # block on the page at once. The selected recipe is loaded into the editor.
+    _devlab_recipe_library = {
+        "01": [
+            ("Preview first rows", "result = df.head(12)"),
+            ("Preview last rows", "result = df.tail(12)"),
+            ("List columns and types", "result = pd.DataFrame({'column': list(df.columns), 'dtype': [str(t) for t in df.dtypes]})"),
+            ("Count missing values", "result = df.isna().sum().reset_index(name='missing_count')"),
+            ("Count unique values", "result = df.nunique(dropna=False).reset_index(name='unique_count')"),
+            ("Describe numeric fields", "result = df.describe().transpose().reset_index()"),
+        ],
+        "02": [
+            ("Filter by median", _devlab_code),
+            ("Remove missing rows", "result = df.dropna().head(25)"),
+            ("Keep first columns", f"result = df[{_devlab_columns[:3]!r}].head(25)" if _devlab_columns else "result = df.head(25)"),
+            ("Sort ascending", f"result = df.sort_values({_devlab_columns[0]!r}).head(25)" if _devlab_columns else "result = df.head(25)"),
+            ("Remove duplicates", "result = df.drop_duplicates().head(25)"),
+            ("Group and count", f"result = df.groupby({_devlab_columns[0]!r}, dropna=False).size().reset_index(name='count')" if _devlab_columns else "result = df.head(25)"),
+        ],
+        "03": [
+            ("Show top rows", "result = df.head(12)"),
+            ("Count rows", "result = pd.DataFrame({'row_count': [len(df)]})"),
+            ("Find missing values", "result = df.isna().sum().reset_index(name='missing_count')"),
+            ("Find duplicate rows", "result = pd.DataFrame({'duplicate_rows': [int(df.duplicated().sum())]})"),
+            ("Select numeric fields", f"result = df[{_devlab_numeric!r}].head(25)" if _devlab_numeric else "result = df.head(25)"),
+        ],
+        "04": [
+            ("Histogram", f"result = df[{[_chart_x]!r}].dropna()" if _chart_x else "result = df.head(12)"),
+            ("Bar chart data", f"result = df[{_devlab_columns[0]!r}].value_counts().reset_index(name='count')" if _devlab_columns else "result = df.head(12)"),
+            ("Scatter data", f"result = df[{_devlab_numeric[:2]!r}].dropna()" if len(_devlab_numeric) >= 2 else "result = df.head(12)"),
+            ("Box plot data", f"result = df[{_devlab_numeric[:1]!r}].dropna()" if _devlab_numeric else "result = df.head(12)"),
+            ("Summary statistics", "result = df.describe(include='all').transpose().reset_index()"),
+        ],
+        "05": [
+            ("Explain the schema", "result = pd.DataFrame({'field': list(df.columns), 'dtype': [str(t) for t in df.dtypes], 'missing': [int(v) for v in df.isna().sum()]})"),
+            ("Check data quality", "result = pd.DataFrame({'field': list(df.columns), 'missing': [int(v) for v in df.isna().sum()], 'unique': [int(v) for v in df.nunique(dropna=False)]})"),
+            ("Explain preview", "result = pd.DataFrame({'step': ['df.head(12)', 'Selects the first 12 records', 'Useful for checking the data shape']})"),
+            ("Explain grouping", "result = pd.DataFrame({'step': ['df.groupby(column)', 'Creates groups by a field', 'size() counts records in each group']})"),
+            ("Show teaching notes", "result = pd.DataFrame({'lesson': ['Inspect before transforming', 'Keep transformations reproducible', 'Visualise a meaningful question']})"),
+        ],
+    }
+    if chapter.startswith("04"):
+        _devlab_recipe_library["04"] = [
+            (_devlab_action, _devlab_code),
+            ("Summary statistics", "result = df.describe(include='all').transpose().reset_index()"),
+            ("Value counts", f"result = df[{_devlab_columns[0]!r}].value_counts().reset_index(name='count')" if _devlab_columns else "result = df.head(12)"),
+            ("Compare numeric fields", f"result = df[{_devlab_numeric[:2]!r}].dropna()" if len(_devlab_numeric) >= 2 else "result = df.head(12)"),
+        ]
+    _devlab_recipe_items = _devlab_recipe_library.get(chapter.split(' ')[0], _devlab_presets)
+
+    _devlab_editor_key = f"devlab_editor_{chapter.split(' ')[0]}"
+    _devlab_signature = f"{_devlab_dataset}|{chapter}|{_devlab_action}"
+    if st.session_state.get("devlab_last_signature") != _devlab_signature:
+        st.session_state[_devlab_editor_key] = _devlab_code
+        st.session_state.pop(f"devlab_output_{chapter.split(' ')[0]}", None)
+        st.session_state["devlab_last_signature"] = _devlab_signature
+    if _devlab_editor_key not in st.session_state:
+        st.session_state[_devlab_editor_key] = _devlab_code
+
+    _editor_col, _output_col = st.columns([1, 1], gap="large")
+    def _load_devlab_preset(preset_text, editor_key, chapter_key):
+        st.session_state[editor_key] = preset_text
+        st.session_state.pop(f"devlab_output_{chapter_key}", None)
+
+    with _editor_col:
+        st.markdown("#### Code editor")
+        st.caption("The editor is tied to the selected chapter and dataset.")
+        _edited_code = st.text_area("Editable code", key=_devlab_editor_key, height=300, label_visibility="collapsed")
+        _run_code = st.button("Run code", type="primary", key=f"devlab_run_{chapter.split(' ')[0]}", use_container_width=True)
+        st.markdown("#### Code recipe library")
+        st.caption("Search examples, click one to load its code, then edit or run it.")
+        _recipe_search = st.text_input("Search recipes", placeholder="Try: missing, group, chart, schema…", key=f"devlab_recipe_search_{chapter.split(' ')[0]}", label_visibility="collapsed")
+        _visible_recipes = [(label, code) for label, code in _devlab_recipe_items if not _recipe_search or _recipe_search.lower() in label.lower() or _recipe_search.lower() in code.lower()]
+        if not _visible_recipes:
+            st.info("No recipes match that search.")
+        _preset_cols = st.columns(2)
+        for _preset_idx, (_preset_label, _preset_text) in enumerate(_visible_recipes):
+            with _preset_cols[_preset_idx % 2]:
+                st.button(
+                    _preset_label,
+                    key=f"devlab_preset_{chapter.split(' ')[0]}_{_preset_idx}_{_preset_label}",
+                    use_container_width=True,
+                    on_click=_load_devlab_preset,
+                    args=(_preset_text, _devlab_editor_key, chapter.split(' ')[0]),
+                )
+    with _output_col:
+        st.markdown("#### Output")
+        if _run_code or f"devlab_output_{chapter.split(' ')[0]}" not in st.session_state:
+            try:
+                if chapter.startswith("03") and not _devlab_is_karnataka:
+                    _sandbox = ReadOnlySQLSandbox()
+                    _sql = _edited_code.replace("data", _devlab_dataset)
+                    _sql_result = _sandbox.execute_query(_sql)
+                    if not _sql_result.is_success:
+                        raise ValueError(_sql_result.error_message)
+                    st.session_state[f"devlab_output_{chapter.split(' ')[0]}"] = pd.DataFrame(_sql_result.rows, columns=_sql_result.columns)
+                else:
+                    import builtins as _py_builtins
+                    _safe_builtin_names = ["len", "int", "float", "str", "round", "min", "max", "sum", "list", "sorted"]
+                    _safe_builtins = {name: getattr(_py_builtins, name) for name in _safe_builtin_names}
+                    _scope = {"__builtins__": _safe_builtins, "df": _devlab_df, "pd": pd}
+                    _locals = {}
+                    exec(_edited_code, _scope, _locals)
+                    _result = _locals.get("result", _scope.get("result"))
+                    if _result is None:
+                        raise ValueError("Your code must assign a value to `result`.")
+                    if not isinstance(_result, pd.DataFrame):
+                        _result = pd.DataFrame({"result": [_result]})
+                    st.session_state[f"devlab_output_{chapter.split(' ')[0]}"] = _result
+            except Exception as _devlab_error:
+                st.session_state[f"devlab_output_{chapter.split(' ')[0]}"] = f"Error: {_devlab_error}"
+        _devlab_output = st.session_state.get(f"devlab_output_{chapter.split(' ')[0]}")
+        if isinstance(_devlab_output, str):
+            st.error(_devlab_output)
+        elif isinstance(_devlab_output, pd.DataFrame):
+            if chapter.startswith("04"):
+                try:
+                    if _devlab_action == "Popularity vs value" and {"popularity_score", "value_score"}.issubset(_devlab_output.columns):
+                        _fig = px.scatter(_devlab_output, x="popularity_score", y="value_score", color="poi_category" if "poi_category" in _devlab_output.columns else None, hover_data=["poi_category"] if "poi_category" in _devlab_output.columns else None, color_discrete_sequence=["#982b32", "#365376", "#b79d5b"])
+                    elif _devlab_action == "Histogram" and len(_devlab_output.columns):
+                        _fig = px.histogram(_devlab_output, x=_devlab_output.columns[0], color_discrete_sequence=["#982b32"])
+                    elif len(_devlab_output.columns) >= 2 and _devlab_action not in {"Box plot", "Summary statistics"}:
+                        _fig = px.bar(_devlab_output.head(25), x=_devlab_output.columns[0], y=_devlab_output.columns[1], color_discrete_sequence=["#365376"])
+                    elif _devlab_action == "Bar chart" and len(_devlab_output.columns):
+                        _counts = _devlab_output.iloc[:, 0].value_counts().head(20).rename_axis("value").reset_index(name="count")
+                        _fig = px.bar(_counts, x="value", y="count", color_discrete_sequence=["#365376"])
+                    elif _devlab_action == "Scatter plot" and len(_devlab_output.select_dtypes(include="number").columns) >= 2:
+                        _nums = list(_devlab_output.select_dtypes(include="number").columns[:2])
+                        _fig = px.scatter(_devlab_output, x=_nums[0], y=_nums[1], color_discrete_sequence=["#b79d5b"])
+                    elif _devlab_action == "Box plot" and len(_devlab_output.select_dtypes(include="number").columns):
+                        _fig = px.box(_devlab_output, y=_devlab_output.select_dtypes(include="number").columns[0], color_discrete_sequence=["#982b32"])
+                    else:
+                        _fig = None
+                    if _fig is not None:
+                        _fig.update_layout(height=300, margin=dict(l=20, r=20, t=35, b=35), paper_bgcolor="#fffdfa", plot_bgcolor="#fffdfa")
+                        st.plotly_chart(_fig, use_container_width=True, key=f"devlab_chart_{chapter.split(' ')[0]}")
+                except Exception as _chart_error:
+                    st.caption(f"Chart preview unavailable for this result: {_chart_error}")
+            st.dataframe(_devlab_output, hide_index=True, use_container_width=True, height=520)
+            st.caption(f"{len(_devlab_output):,} rows · {len(_devlab_output.columns):,} columns")
 
     lab_t1, lab_t2, lab_t3, lab_t4, lab_t5 = st.tabs([
         "1. Sources & Profiling",
@@ -2703,15 +2993,25 @@ elif view_mode == "DEV Lab":
 
             # Plotly Action Distribution Bar Chart
             if "interaction_type" in tf_df.columns and "total_interactions" in tf_df.columns:
+                max_act = int(tf_df["total_interactions"].max()) if not tf_df.empty else 1
                 fig_act_bar = px.bar(
                     tf_df,
                     x="interaction_type",
                     y="total_interactions",
                     text="total_interactions",
                     title="Telemetry Action Breakdown",
+                    labels={"interaction_type": "Interaction Type", "total_interactions": "Total Interactions"},
                     color_discrete_sequence=["#982b32"]
                 )
-                fig_act_bar.update_layout(height=240, margin=dict(l=20, r=20, t=35, b=20))
+                fig_act_bar.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+                fig_act_bar.update_layout(
+                    height=300,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=50, b=45),
+                    yaxis=dict(range=[0, max_act * 1.18], automargin=True),
+                    xaxis=dict(automargin=True),
+                )
                 apply_editorial_chart_theme(fig_act_bar)
                 st.plotly_chart(fig_act_bar, use_container_width=True)
 
@@ -2752,6 +3052,45 @@ elif view_mode == "DEV Lab":
 
             st.dataframe(filtered_df.head(50), hide_index=True, use_container_width=True)
 
+            if not filtered_df.empty:
+                st.markdown("**Price Category Distribution & City-Wise Category Pivot:**")
+                p_dist_c1, p_dist_c2 = st.columns([1.1, 1.3])
+                tier_order = ["Free (INR 0)", "Budget (1-100)", "Moderate (101-500)", "Premium (>500)"]
+                tier_counts = (
+                    filtered_df["price_tier"]
+                    .value_counts()
+                    .reindex(tier_order, fill_value=0)
+                    .reset_index()
+                )
+                tier_counts.columns = ["price_tier", "count"]
+                tier_counts["percent"] = (tier_counts["count"] / len(filtered_df) * 100).round(1)
+
+                with p_dist_c1:
+                    fig_tier = px.bar(
+                        tier_counts,
+                        x="price_tier",
+                        y="count",
+                        text="count",
+                        title="Price Category Distribution",
+                        color_discrete_sequence=["#982b32"],
+                    )
+                    fig_tier.update_layout(height=280, margin=dict(l=15, r=15, t=40, b=20))
+                    apply_editorial_chart_theme(fig_tier)
+                    st.plotly_chart(fig_tier, use_container_width=True)
+                    st.dataframe(tier_counts, hide_index=True, use_container_width=True)
+
+                with p_dist_c2:
+                    city_cat_pivot = pd.pivot_table(
+                        filtered_df,
+                        index="city_name",
+                        columns="poi_category",
+                        values="poi_id",
+                        aggfunc="count",
+                        fill_value=0,
+                    )
+                    st.markdown("**City-Wise Category Pivot Table (Filtered POIs):**")
+                    st.dataframe(city_cat_pivot, use_container_width=True, height=340)
+
             with st.expander("Inspect Reproducible pandas Code Snippet"):
                 st.code(code_snippet, language="python")
 
@@ -2779,10 +3118,18 @@ elif view_mode == "DEV Lab":
                 z=pivot_df.values,
                 x=list(pivot_df.columns),
                 y=list(pivot_df.index),
+                text=pivot_df.values,
+                texttemplate="%{z}",
                 colorscale="Burg",
                 hoverongaps=False
             ))
-            fig_hm.update_layout(height=480, margin=dict(l=20, r=20, t=20, b=20), xaxis_title="Cultural Category", yaxis_title="Study City")
+            fig_hm.update_layout(
+                height=780,
+                paper_bgcolor="#f7f3e9",
+                margin=dict(l=20, r=20, t=55, b=35),
+                xaxis=dict(side="top", title="Cultural Category", automargin=True),
+                yaxis=dict(dtick=1, title="", automargin=True),
+            )
             apply_editorial_chart_theme(fig_hm)
             st.plotly_chart(fig_hm, use_container_width=True)
 
@@ -2879,6 +3226,12 @@ elif view_mode == "DEV Lab":
         if not sg_choice:
             sg_choice = "Unit 1: Methodology Confidence Intervals"
 
+        devlab_cat_palette = [
+            "#982b32", "#365376", "#b79d5b", "#7d6f58",
+            "#4f637b", "#8b7e66", "#2e5d4b", "#6c4675",
+            "#a85c42", "#4682b4", "#733339", "#5c5852",
+        ]
+
         if "Unit 1" in sg_choice:
             st.markdown("**Three-Way Inference on Owner Cohort (Exploratory vs Classical vs Bayesian):**")
             cohort_opt = st.pills(
@@ -2899,18 +3252,35 @@ elif view_mode == "DEV Lab":
             fig_u1.add_trace(go.Scatter(
                 x=[comp.wilson_lower * 100, comp.empirical_proportion * 100, comp.wilson_upper * 100],
                 y=["Wilson 95% CI", "Wilson 95% CI", "Wilson 95% CI"],
-                mode="lines+markers",
+                mode="lines+markers+text",
+                text=[f"{comp.wilson_lower * 100:.1f}%", f"{comp.empirical_proportion * 100:.2f}%", f"{comp.wilson_upper * 100:.1f}%"],
+                textposition="top center",
+                textfont=dict(size=11, color="#365376"),
                 name="Classical Wilson Score",
-                line=dict(color="#365376", width=4)
+                line=dict(color="#365376", width=4),
+                marker=dict(size=10, color="#365376"),
             ))
             fig_u1.add_trace(go.Scatter(
                 x=[comp.bayes_lower * 100, comp.empirical_proportion * 100, comp.bayes_upper * 100],
                 y=["Bayesian Posterior", "Bayesian Posterior", "Bayesian Posterior"],
-                mode="lines+markers",
+                mode="lines+markers+text",
+                text=[f"{comp.bayes_lower * 100:.1f}%", f"{comp.empirical_proportion * 100:.2f}%", f"{comp.bayes_upper * 100:.1f}%"],
+                textposition="top center",
+                textfont=dict(size=11, color="#982b32"),
                 name="Bayesian Beta(1,1)",
-                line=dict(color="#982b32", width=4)
+                line=dict(color="#982b32", width=4),
+                marker=dict(size=10, color="#982b32"),
             ))
-            fig_u1.update_layout(height=240, margin=dict(l=20, r=20, t=20, b=20), xaxis_title="Cultural Trip Proportion (%)")
+            fig_u1.update_layout(
+                title="Three-Way Methodology 95% Interval Comparison",
+                height=310,
+                paper_bgcolor="#f7f3e9",
+                plot_bgcolor="#ffffff",
+                margin=dict(l=20, r=20, t=55, b=65),
+                xaxis=dict(title="Cultural Trip Proportion (%)", range=[79, 93]),
+                yaxis=dict(title="", range=[-0.4, 1.7], automargin=True),
+                legend=dict(orientation="h", yanchor="top", y=-0.26, xanchor="center", x=0.5),
+            )
             apply_editorial_chart_theme(fig_u1)
             st.plotly_chart(fig_u1, use_container_width=True)
 
@@ -2920,42 +3290,63 @@ elif view_mode == "DEV Lab":
                 labels=["Heritage Sites (72)", "Museums & Galleries (53)", "Religious Sites (48)", "Food Experiences (38)"],
                 values=[72, 53, 48, 38],
                 hole=0.5,
-                marker=dict(colors=["#982b32", "#365376", "#b79d5b", "#7d6f58"]),
-                textinfo="percent+label",
+                marker=dict(colors=["#982b32", "#365376", "#b79d5b", "#7d6f58"], line=dict(color="#f7f3e9", width=1.5)),
+                textinfo="percent+value",
+                textposition="inside",
+                insidetextorientation="horizontal",
                 hoverinfo="label+value+percent"
             )])
             fig_cat_donut.update_layout(
                 title="Cultural Category Breakdown (211 Attractions)",
-                height=360,
-                margin=dict(l=20, r=20, t=40, b=20)
+                height=370,
+                paper_bgcolor="#f7f3e9",
+                margin=dict(l=20, r=20, t=50, b=55),
+                legend=dict(orientation="h", yanchor="top", y=-0.06, xanchor="center", x=0.5),
             )
             apply_editorial_chart_theme(fig_cat_donut)
             st.plotly_chart(fig_cat_donut, use_container_width=True)
             st.caption("Provenance: 211 attractions across 45 Indian study cities strictly classified into Heritage, Museums, Religious, and Food experiences.")
 
         elif "Telemetry Actions" in sg_choice:
-            st.markdown("**WanderMatch Interaction Telemetry Distribution (6,850 Matched Events):**")
-            act_df = _get_devlab_actions_df()
+            st.markdown("**WanderMatch Interaction Telemetry Distribution (12,339 Total Events):**")
+            act_df = _get_devlab_actions_df().copy()
+            act_df["action_label"] = act_df.apply(
+                lambda r: f"{str(r['interaction_type']).title()} ({int(r['count']):,})", axis=1
+            )
 
             fig_act_pie = px.pie(
                 act_df,
-                names="interaction_type",
+                names="action_label",
                 values="count",
                 hole=0.45,
                 title="User Interaction Telemetry Actions (WanderMatch)",
-                color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#4f637b", "#8b7e66", "#c2b59b", "#292925"]
+                color_discrete_sequence=devlab_cat_palette,
+            )
+            fig_act_pie.update_traces(
+                textposition="inside",
+                textinfo="percent",
+                insidetextorientation="horizontal",
+                marker=dict(line=dict(color="#f7f3e9", width=1)),
+                hovertemplate="<b>%{label}</b><br>Share: %{percent}<extra></extra>",
             )
             fig_act_pie.update_layout(
-                height=360,
-                margin=dict(l=20, r=20, t=40, b=20)
+                height=380,
+                paper_bgcolor="#f7f3e9",
+                margin=dict(l=20, r=20, t=55, b=35),
+                uniformtext_minsize=10,
+                uniformtext_mode="hide",
             )
             apply_editorial_chart_theme(fig_act_pie)
             st.plotly_chart(fig_act_pie, use_container_width=True)
-            st.caption("Telemetry Breakdown: 6,850 user interaction events matched to attractions in study cities across saves, views, reviews, and bookings.")
+            st.caption("Telemetry Breakdown: User interaction events across views, clicks, searches, likes, saves, dismissals, bookings, and shares.")
 
         elif "Histogram" in sg_choice:
-            st.markdown("**Entry Cost Distribution across Cultural Categories (45 Indian Study Cities):**")
-            poi_df = _get_devlab_poi_costs_df()
+            st.markdown("**Entry Cost Distribution across Attractions (45 Indian Study Cities):**")
+            poi_df = _get_devlab_poi_costs_df().copy()
+            cultural_set = {"heritage", "museum", "religious", "food"}
+            poi_df["cohort_group"] = poi_df["poi_category"].apply(
+                lambda c: "Cultural (Heritage / Museum / Religious / Food)" if c in cultural_set else "Other Attractions"
+            )
 
             hm1, hm2, hm3, hm4 = st.columns(4)
             hm1.metric("Study Attractions", f"{len(poi_df):,} POIs", "45 Indian Study Cities")
@@ -2963,16 +3354,43 @@ elif view_mode == "DEV Lab":
             hm3.metric("Free Admission Share", f"{(poi_df['entry_cost'] == 0).mean():.1%}", f"{(poi_df['entry_cost'] == 0).sum()} Free POIs")
             hm4.metric("Interquartile Range (IQR)", f"INR {poi_df['entry_cost'].quantile(0.75) - poi_df['entry_cost'].quantile(0.25):.0f}", "Q3 (INR 750) - Q1 (INR 0)")
 
-            fig_dist = px.histogram(
-                poi_df,
-                x="entry_cost",
-                color="poi_category",
-                nbins=30,
-                barmode="overlay",
-                color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#4f637b", "#8b7e66", "#292925"],
-                title="Histogram of Attraction Entry Costs by Cultural Category (45 Indian Cities, Max INR 2,500)"
+            fee_counts = (
+                poi_df.groupby(["entry_cost", "cohort_group"])
+                .size()
+                .reset_index(name="count")
+                .sort_values("entry_cost")
             )
-            fig_dist.update_layout(height=340, margin=dict(l=20, r=20, t=35, b=20), xaxis_title="Entry Fee (INR)", yaxis_title="Attraction Count")
+            fee_counts["fee_label"] = fee_counts["entry_cost"].apply(lambda x: "Free (INR 0)" if x == 0 else f"INR {int(x):,}")
+            fee_order = [
+                "Free (INR 0)" if v == 0 else f"INR {int(v):,}"
+                for v in sorted(poi_df["entry_cost"].unique())
+            ]
+
+            fig_dist = px.bar(
+                fee_counts,
+                x="fee_label",
+                y="count",
+                color="cohort_group",
+                barmode="stack",
+                text="count",
+                category_orders={"fee_label": fee_order},
+                color_discrete_map={
+                    "Cultural (Heritage / Museum / Religious / Food)": "#982b32",
+                    "Other Attractions": "#365376",
+                },
+                title="Attraction Entry Fee Distribution by Cohort (45 Indian Cities, 675 POIs)",
+                labels={"fee_label": "Entry Fee Tier (INR)", "count": "Attraction Count", "cohort_group": "Cohort"},
+            )
+            fig_dist.update_traces(textposition="inside", insidetextanchor="middle")
+            fig_dist.update_layout(
+                height=390,
+                paper_bgcolor="#f7f3e9",
+                plot_bgcolor="#ffffff",
+                margin=dict(l=20, r=20, t=55, b=75),
+                xaxis=dict(title="Entry Fee (INR)", automargin=True),
+                yaxis=dict(title="Attraction Count", automargin=True),
+                legend=dict(orientation="h", yanchor="top", y=-0.22, xanchor="center", x=0.5, title_text=""),
+            )
             apply_editorial_chart_theme(fig_dist)
             st.plotly_chart(fig_dist, use_container_width=True)
 
@@ -2981,14 +3399,22 @@ elif view_mode == "DEV Lab":
                 x="poi_category",
                 y="entry_cost",
                 color="poi_category",
-                color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#4f637b", "#8b7e66", "#292925"],
+                color_discrete_sequence=devlab_cat_palette,
                 title="Entry Fee Box Plots by Category (Natural Indian Cohort Dispersion)"
             )
-            fig_box.update_layout(height=320, margin=dict(l=20, r=20, t=35, b=20), xaxis_title="Category", yaxis_title="Entry Fee (INR)")
+            fig_box.update_layout(
+                height=360,
+                paper_bgcolor="#f7f3e9",
+                plot_bgcolor="#ffffff",
+                margin=dict(l=20, r=20, t=50, b=65),
+                xaxis=dict(title="Category", tickangle=-25, automargin=True),
+                yaxis_title="Entry Fee (INR)",
+                showlegend=False,
+            )
             apply_editorial_chart_theme(fig_box)
             st.plotly_chart(fig_box, use_container_width=True)
 
-            st.caption("Distribution Insight: 38% of cultural venues are completely free. Ticketed heritage and museum sites cluster tightly between INR 50 and INR 500, with top-tier private heritage experiences capping at INR 2,500.")
+            st.caption("Distribution Insight: 30.7% of study venues (207 POIs) are free, with ticketed venues concentrated across 8 discrete fee levels from INR 50 to INR 2,500.")
 
         elif "ECDF" in sg_choice:
             st.markdown("**Empirical Cumulative Distribution Function (ECDF) of Event Footfall:**")
@@ -3005,16 +3431,36 @@ elif view_mode == "DEV Lab":
                 x="expected_footfall",
                 hover_name="name",
                 hover_data=["city_name", "recurrence", "season"],
-                title=f"Event Footfall Cumulative Density ({len(events_df)} Non-Null Study Festivals across 45 Indian Cities)"
+                title=f"Event Footfall Cumulative Density ({len(events_df)} Non-Null Study Festivals across 45 Indian Cities)",
+                color_discrete_sequence=["#982b32"],
             )
             med_val = float(events_df['expected_footfall'].median())
             p90_val = float(events_df['expected_footfall'].quantile(0.90))
-            fig_ecdf.add_vline(x=med_val, line_dash="dash", line_color="#982b32", annotation_text=f"P50 Median: {int(med_val):,}", annotation_position="top left")
-            fig_ecdf.add_vline(x=p90_val, line_dash="dot", line_color="#365376", annotation_text=f"P90 Decile: {int(p90_val):,}", annotation_position="top left")
-            fig_ecdf.update_layout(height=340, margin=dict(l=20, r=20, t=35, b=20), xaxis_title="Expected Footfall Attendees", yaxis_title="Cumulative Probability F_n(x)")
+            fig_ecdf.add_vline(
+                x=med_val, line_dash="dash", line_color="#982b32",
+                annotation_text=f"P50 Median: {int(med_val):,}",
+                annotation_position="top left",
+                annotation_font=dict(color="#982b32", size=12),
+                annotation_bgcolor="#fffdfa",
+            )
+            fig_ecdf.add_vline(
+                x=p90_val, line_dash="dot", line_color="#365376",
+                annotation_text=f"P90 Decile: {int(p90_val):,}",
+                annotation_position="bottom right",
+                annotation_font=dict(color="#365376", size=12),
+                annotation_bgcolor="#fffdfa",
+            )
+            fig_ecdf.update_layout(
+                height=370,
+                paper_bgcolor="#f7f3e9",
+                plot_bgcolor="#ffffff",
+                margin=dict(l=20, r=20, t=55, b=45),
+                xaxis_title="Expected Footfall Attendees",
+                yaxis_title="Cumulative Probability F_n(x)",
+            )
             apply_editorial_chart_theme(fig_ecdf)
             st.plotly_chart(fig_ecdf, use_container_width=True)
-            st.caption("Syllabus Takeaway: Festival expected footfalls are uniformly distributed between 3,133 and 218,180 attendees with a sample median of 110,811. The step-wise empirical CDF shows no extreme multi-modal polarization.")
+            st.caption("Syllabus Takeaway: Festival expected footfalls span 3,133 to 218,180 attendees with a sample median of 111,693. The step-wise empirical CDF shows smooth dispersion across attendance tiers.")
 
         elif "Bivariate" in sg_choice:
             st.markdown("**Bivariate Scatter: Attraction Entry Fee vs WanderMatch Telemetry Saves:**")
@@ -3080,13 +3526,16 @@ elif view_mode == "DEV Lab":
                 fig_biv_bar.update_traces(
                     texttemplate="%{text:.2f} saves",
                     textposition="outside",
+                    cliponaxis=False,
                     marker=dict(line=dict(width=1, color="#292925"))
                 )
                 fig_biv_bar.update_layout(
                     height=380,
-                    margin=dict(l=20, r=20, t=35, b=20),
-                    yaxis=dict(range=[0, 2.2], title="Average Saves per Venue"),
-                    xaxis=dict(title="Economic Price Tier"),
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=55, b=50),
+                    yaxis=dict(range=[0, 2.3], title="Average Saves per Venue"),
+                    xaxis=dict(title="Economic Price Tier", automargin=True),
                     coloraxis_showscale=False
                 )
                 apply_editorial_chart_theme(fig_biv_bar)
@@ -3104,12 +3553,18 @@ elif view_mode == "DEV Lab":
                     color="poi_category",
                     hover_name="name",
                     hover_data=["city_name"],
-                    color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#4f637b", "#8b7e66", "#292925"],
+                    color_discrete_sequence=devlab_cat_palette,
                     labels={"entry_cost": "Entry Fee (INR)", "saves_count": "Telemetry Saves Count", "poi_category": "Category"},
-                    title=f"Attraction Entry Fee vs User Saves (All 363 Saved Indian Study POIs, Max INR 2,500)"
+                    title="Attraction Entry Fee vs User Saves (All 363 Saved Indian Study POIs, Max INR 2,500)"
                 )
                 fig_biv.update_traces(marker=dict(size=9, opacity=0.8, line=dict(width=1, color="#292925")))
-                fig_biv.update_layout(height=380, margin=dict(l=20, r=20, t=35, b=20))
+                fig_biv.update_layout(
+                    height=400,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=55, b=80),
+                    legend=dict(orientation="h", yanchor="top", y=-0.20, xanchor="center", x=0.5, title_text=""),
+                )
                 apply_editorial_chart_theme(fig_biv)
                 st.plotly_chart(fig_biv, use_container_width=True)
                 st.caption("Point Scatter Representation: Each point represents an individual saved study attraction plotted against its entry fee.")

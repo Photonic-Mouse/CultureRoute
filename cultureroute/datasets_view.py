@@ -36,13 +36,28 @@ from cultureroute.dev_lab import (
     export_dataframe_to_csv,
     SENSITIVE_COLUMNS,
 )
+from cultureroute.folder_explorer import render_folder_explorer
+
+
+EDITORIAL_CATEGORY_PALETTE = [
+    "#982b32", "#365376", "#b79d5b", "#733339",
+    "#4f637b", "#8b7e66", "#2e5d4b", "#6c4675",
+    "#a85c42", "#4682b4", "#7d6f58", "#5c5852",
+]
 
 
 @st.cache_data(ttl=3600)
 def _get_datasets_summary_dfs() -> tuple[pd.DataFrame, pd.DataFrame]:
     with open_study_cache() as conn:
         cat_rows = conn.execute(
-            "SELECT poi_category, count(*) as count FROM activities_poi GROUP BY poi_category ORDER BY count DESC"
+            """
+            SELECT p.poi_category, count(*) as count
+            FROM activities_poi p
+            JOIN cities c ON c.city_id = p.city_id
+            WHERE c.country_code = 'IN'
+            GROUP BY p.poi_category
+            ORDER BY count DESC
+            """
         ).fetchall()
         telemetry_rows = conn.execute(
             "SELECT interaction_type, count(*) as count FROM user_interactions GROUP BY interaction_type ORDER BY count DESC"
@@ -104,6 +119,57 @@ def render_datasets_screen() -> None:
     )
     st.markdown("Reconciled **24 Canonical Tables** and 48,728 rows from SmartTrip (1).zip and WanderMatch.zip.")
 
+    st.markdown("""
+    <div style="background: #ffffff; border: 1.5px solid #b6afa3; border-left: 4px solid #365376; padding: 12px 16px; margin: 10px 0 8px;">
+        <div style="font-family: Georgia, serif; font-size: 0.98rem; font-weight: bold; color: #292925;">
+            Choose Dataset Folder or Source
+        </div>
+        <div style="font-size: 0.82rem; color: #5c5852; margin-top: 2px;">
+            Switch between the full 24-table study database, the dedicated <code>karnataka_data/</code> folder, all extracted CSVs (<code>data_csv/</code>), geospatial files (<code>data/</code>), or upload a file.
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    source_options = [
+        "Study Database (24 Tables)",
+        "karnataka_data (Karnataka)",
+        "data_csv (All CSVs)",
+        "data (GeoJSON & UN/LOCODE)",
+        "Upload Custom File",
+    ]
+    qp_source = str(st.query_params.get("source", "")).lower().strip()
+    qp_folder = str(st.query_params.get("folder", "")).lower().strip()
+    default_source = "Study Database (24 Tables)"
+    if qp_source == "folder":
+        if qp_folder == "data_csv":
+            default_source = "data_csv (All CSVs)"
+        elif qp_folder == "data":
+            default_source = "data (GeoJSON & UN/LOCODE)"
+        elif qp_folder == "upload":
+            default_source = "Upload Custom File"
+        else:
+            default_source = "karnataka_data (Karnataka)"
+
+    selected_source = st.pills(
+        "Dataset Folder or Source",
+        source_options,
+        default=default_source,
+        key="f2_dataset_source_pills",
+        label_visibility="collapsed",
+    ) or default_source
+
+    if selected_source != "Study Database (24 Tables)":
+        folder_map = {
+            "karnataka_data (Karnataka)": "karnataka_data",
+            "data_csv (All CSVs)": "data_csv",
+            "data (GeoJSON & UN/LOCODE)": "data",
+        }
+        render_folder_explorer(
+            preselected_folder=folder_map.get(selected_source),
+            preselected_upload=(selected_source == "Upload Custom File"),
+        )
+        return
+
     catalog = load_study_catalog()
     all_table_names = sorted(list(catalog.tables.keys()))
 
@@ -134,17 +200,20 @@ def render_datasets_screen() -> None:
         origin_pie = go.Figure(data=[go.Pie(
             labels=["SmartTrip-Only (10 Tables)", "WanderMatch-Only (6 Tables)", "Shared Verified (8 Tables)"],
             values=[21300, 16101, 11327],
-            hole=0.5,
-            marker=dict(colors=["#982b32", "#365376", "#eee3a6"]),
-            textinfo="percent+label",
-            hoverinfo="label+value+percent"
+            hole=0.48,
+            marker=dict(colors=["#982b32", "#365376", "#b79d5b"], line=dict(color="#f7f3e9", width=1.5)),
+            textinfo="percent",
+            textposition="inside",
+            insidetextorientation="horizontal",
+            hovertemplate="<b>%{label}</b><br>Rows: %{value:,}<br>Share: %{percent}<extra></extra>",
         )])
         origin_pie.update_layout(
             title="48,728 Canonical Rows by Origin Pack",
-            height=260,
+            height=320,
             paper_bgcolor="#f7f3e9",
-            margin=dict(l=10, r=10, t=35, b=10),
-            showlegend=False
+            margin=dict(l=15, r=15, t=50, b=55),
+            showlegend=True,
+            legend=dict(orientation="h", yanchor="top", y=-0.06, xanchor="center", x=0.5, font=dict(size=11)),
         )
         apply_editorial_chart_theme(origin_pie)
         st.plotly_chart(origin_pie, use_container_width=True)
@@ -155,26 +224,31 @@ def render_datasets_screen() -> None:
             {"Table": t.table_name, "Rows": t.row_count, "Pack": t.origin_pack}
             for t in top_tables
         ])
+        max_rows = int(top_tbl_df["Rows"].max()) if not top_tbl_df.empty else 1
         top_bar = px.bar(
             top_tbl_df,
             x="Rows",
             y="Table",
             orientation="h",
             color="Pack",
-            color_discrete_map={"SmartTrip": "#982b32", "WanderMatch": "#365376", "shared": "#5c5852"},
+            text="Rows",
+            color_discrete_map={"SmartTrip": "#982b32", "WanderMatch": "#365376", "shared": "#7d6f58"},
             title="Top 8 Study Tables by Row Volume"
         )
+        top_bar.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
         top_bar.update_layout(
-            height=260,
+            height=320,
             paper_bgcolor="#f7f3e9",
             plot_bgcolor="#ffffff",
-            margin=dict(l=10, r=10, t=35, b=10),
-            yaxis=dict(autorange="reversed")
+            margin=dict(l=20, r=40, t=50, b=55),
+            yaxis=dict(autorange="reversed", title="", automargin=True),
+            xaxis=dict(title="Row Count", range=[0, max_rows * 1.2], automargin=True),
+            legend=dict(orientation="h", yanchor="top", y=-0.22, xanchor="center", x=0.5, title_text=""),
         )
         apply_editorial_chart_theme(top_bar)
         st.plotly_chart(top_bar, use_container_width=True)
 
-    # Row 2: Cultural Category and Telemetry Distributions
+    # Row 2: Attraction Category and Telemetry Distributions
     cat_df_summary, telem_df_summary = _get_datasets_summary_dfs()
     v_c3, v_c4 = st.columns(2)
     with v_c3:
@@ -183,35 +257,49 @@ def render_datasets_screen() -> None:
                 cat_df_summary,
                 names="poi_category",
                 values="count",
-                title="Cultural POI Distribution (675 Attractions across 45 Cities)",
-                color_discrete_sequence=["#982b32", "#365376", "#733339", "#4f637b", "#8b7e66", "#d4af37"],
+                title="Attraction Categories (675 Indian Study POIs)",
+                color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
                 hole=0.45
             )
+            cat_fig.update_traces(
+                textposition="inside",
+                textinfo="percent",
+                insidetextorientation="horizontal",
+                marker=dict(line=dict(color="#f7f3e9", width=1)),
+            )
             cat_fig.update_layout(
-                height=260,
+                height=320,
                 paper_bgcolor="#f7f3e9",
-                margin=dict(l=10, r=10, t=35, b=10),
-                showlegend=True
+                margin=dict(l=15, r=15, t=50, b=20),
+                showlegend=True,
+                uniformtext_minsize=10,
+                uniformtext_mode="hide",
+                legend=dict(font=dict(size=11)),
             )
             apply_editorial_chart_theme(cat_fig)
             st.plotly_chart(cat_fig, use_container_width=True)
 
     with v_c4:
         if not telem_df_summary.empty:
+            max_telem = int(telem_df_summary["count"].max())
             telem_bar = px.bar(
                 telem_df_summary,
                 x="interaction_type",
                 y="count",
                 color="interaction_type",
-                color_discrete_sequence=["#982b32", "#365376", "#733339", "#4f637b"],
-                title="User Telemetry Distribution (WanderMatch 10,000+ Interactions)",
+                text="count",
+                color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
+                title="User Telemetry Distribution (12,339 Interactions)",
                 labels={"interaction_type": "Interaction Type", "count": "Event Count"}
             )
+            telem_bar.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
             telem_bar.update_layout(
-                height=260,
+                height=320,
                 paper_bgcolor="#f7f3e9",
                 plot_bgcolor="#ffffff",
-                margin=dict(l=10, r=10, t=35, b=10),
+                margin=dict(l=20, r=20, t=50, b=50),
+                yaxis=dict(range=[0, max_telem * 1.18], automargin=True),
+                xaxis=dict(automargin=True),
                 showlegend=False
             )
             apply_editorial_chart_theme(telem_bar)
@@ -421,17 +509,31 @@ def render_datasets_screen() -> None:
             p_c1, p_c2 = st.columns(2)
             with p_c1:
                 c_df = _run_cached_df_query(
-                    "SELECT poi_category, count(*) as cnt FROM activities_poi GROUP BY poi_category ORDER BY cnt DESC"
+                    """
+                    SELECT p.poi_category, count(*) as cnt
+                    FROM activities_poi p
+                    JOIN cities c ON c.city_id = p.city_id
+                    WHERE c.country_code = 'IN'
+                    GROUP BY p.poi_category
+                    ORDER BY cnt DESC
+                    """
                 )
                 fig_c = px.pie(
                     c_df,
                     names="poi_category",
                     values="cnt",
                     hole=0.45,
-                    title="Attraction Categories (675 POIs)",
-                    color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#5c5852", "#a89f91"]
+                    title="Attraction Categories (675 Indian POIs)",
+                    color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
                 )
-                fig_c.update_layout(height=320, paper_bgcolor="#f7f3e9")
+                fig_c.update_traces(textposition="inside", textinfo="percent", insidetextorientation="horizontal")
+                fig_c.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    margin=dict(l=15, r=15, t=50, b=20),
+                    uniformtext_minsize=10,
+                    uniformtext_mode="hide",
+                )
                 apply_editorial_chart_theme(fig_c)
                 st.plotly_chart(fig_c, use_container_width=True)
 
@@ -447,7 +549,15 @@ def render_datasets_screen() -> None:
                     title="Entry Fee Distribution by Accessibility",
                     color_discrete_sequence=["#982b32", "#365376", "#b79d5b"]
                 )
-                fig_fee.update_layout(height=320, paper_bgcolor="#f7f3e9", plot_bgcolor="#ffffff", xaxis_title="Entry Fee (INR)", yaxis_title="POIs Count")
+                fig_fee.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=50, b=65),
+                    xaxis_title="Entry Fee (INR)",
+                    yaxis_title="POIs Count",
+                    legend=dict(orientation="h", yanchor="top", y=-0.22, xanchor="center", x=0.5, title_text=""),
+                )
                 apply_editorial_chart_theme(fig_fee)
                 st.plotly_chart(fig_fee, use_container_width=True)
 
@@ -463,9 +573,16 @@ def render_datasets_screen() -> None:
                     values="cnt",
                     hole=0.45,
                     title="Telemetry Interactions Breakdown (12,339 Events)",
-                    color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#5c5852", "#8b7e66", "#a89f91"]
+                    color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
                 )
-                fig_int.update_layout(height=320, paper_bgcolor="#f7f3e9")
+                fig_int.update_traces(textposition="inside", textinfo="percent", insidetextorientation="horizontal")
+                fig_int.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    margin=dict(l=15, r=15, t=50, b=20),
+                    uniformtext_minsize=10,
+                    uniformtext_mode="hide",
+                )
                 apply_editorial_chart_theme(fig_int)
                 st.plotly_chart(fig_int, use_container_width=True)
 
@@ -480,7 +597,14 @@ def render_datasets_screen() -> None:
                     title="Dwell Duration Distribution (seconds)",
                     color_discrete_sequence=["#365376"]
                 )
-                fig_dwell.update_layout(height=320, paper_bgcolor="#f7f3e9", plot_bgcolor="#ffffff", xaxis_title="Dwell Seconds", yaxis_title="Event Count")
+                fig_dwell.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=50, b=45),
+                    xaxis_title="Dwell Seconds",
+                    yaxis_title="Event Count",
+                )
                 apply_editorial_chart_theme(fig_dwell)
                 st.plotly_chart(fig_dwell, use_container_width=True)
 
@@ -498,7 +622,14 @@ def render_datasets_screen() -> None:
                     title="Top 15 Indian Study Cities by Population",
                     color_discrete_sequence=["#982b32"]
                 )
-                fig_cty.update_layout(height=340, paper_bgcolor="#f7f3e9", plot_bgcolor="#ffffff", yaxis=dict(autorange="reversed"))
+                fig_cty.update_layout(
+                    height=380,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=25, t=50, b=45),
+                    yaxis=dict(autorange="reversed", title="", automargin=True),
+                    xaxis=dict(title="Population", automargin=True),
+                )
                 apply_editorial_chart_theme(fig_cty)
                 st.plotly_chart(fig_cty, use_container_width=True)
 
@@ -506,15 +637,25 @@ def render_datasets_screen() -> None:
                 l_df = _run_cached_df_query(
                     "SELECT primary_language, count(*) as cnt FROM cities WHERE country_code='IN' GROUP BY primary_language ORDER BY cnt DESC"
                 )
-                fig_lang = px.pie(
+                max_lang = int(l_df["cnt"].max()) if not l_df.empty else 1
+                fig_lang = px.bar(
                     l_df,
-                    names="primary_language",
-                    values="cnt",
-                    hole=0.45,
+                    x="cnt",
+                    y="primary_language",
+                    orientation="h",
+                    text="cnt",
                     title="Primary Language Distribution (45 Cities)",
-                    color_discrete_sequence=["#365376", "#982b32", "#b79d5b", "#7d6f58", "#5c5852"]
+                    color_discrete_sequence=["#365376"],
                 )
-                fig_lang.update_layout(height=340, paper_bgcolor="#f7f3e9")
+                fig_lang.update_traces(textposition="outside", cliponaxis=False)
+                fig_lang.update_layout(
+                    height=380,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=30, t=50, b=45),
+                    yaxis=dict(autorange="reversed", title="Language", automargin=True),
+                    xaxis=dict(title="Cities Count", range=[0, max_lang * 1.18], automargin=True),
+                )
                 apply_editorial_chart_theme(fig_lang)
                 st.plotly_chart(fig_lang, use_container_width=True)
 
@@ -530,9 +671,16 @@ def render_datasets_screen() -> None:
                     values="cnt",
                     hole=0.45,
                     title="Guide Domain Specialization Breakdown",
-                    color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58"]
+                    color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
                 )
-                fig_spec.update_layout(height=320, paper_bgcolor="#f7f3e9")
+                fig_spec.update_traces(textposition="inside", textinfo="percent", insidetextorientation="horizontal")
+                fig_spec.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    margin=dict(l=15, r=15, t=50, b=20),
+                    uniformtext_minsize=10,
+                    uniformtext_mode="hide",
+                )
                 apply_editorial_chart_theme(fig_spec)
                 st.plotly_chart(fig_spec, use_container_width=True)
 
@@ -545,7 +693,14 @@ def render_datasets_screen() -> None:
                     title="Guide Rating vs Experience (Years)",
                     color_discrete_sequence=["#365376"]
                 )
-                fig_g.update_layout(height=320, paper_bgcolor="#f7f3e9", plot_bgcolor="#ffffff", xaxis_title="Years Experience", yaxis_title="Rating (1-5)")
+                fig_g.update_layout(
+                    height=350,
+                    paper_bgcolor="#f7f3e9",
+                    plot_bgcolor="#ffffff",
+                    margin=dict(l=20, r=20, t=50, b=45),
+                    xaxis_title="Years Experience",
+                    yaxis_title="Rating (1-5)",
+                )
                 apply_editorial_chart_theme(fig_g)
                 st.plotly_chart(fig_g, use_container_width=True)
 
@@ -556,15 +711,43 @@ def render_datasets_screen() -> None:
                 gen_df = _run_cached_df_query(
                     f'SELECT "{cat_col}", count(*) as cnt FROM "{profile.table_name}" GROUP BY "{cat_col}" ORDER BY cnt DESC LIMIT 10'
                 )
-                fig_gen = px.pie(
-                    gen_df,
-                    names=cat_col,
-                    values="cnt",
-                    hole=0.45,
-                    title=f"Distribution of '{cat_col}' in {profile.table_name}",
-                    color_discrete_sequence=["#982b32", "#365376", "#b79d5b", "#7d6f58", "#5c5852"]
-                )
-                fig_gen.update_layout(height=320, paper_bgcolor="#f7f3e9")
+                if len(gen_df) > 6:
+                    max_gen = int(gen_df["cnt"].max()) if not gen_df.empty else 1
+                    fig_gen = px.bar(
+                        gen_df,
+                        x="cnt",
+                        y=cat_col,
+                        orientation="h",
+                        text="cnt",
+                        title=f"Top '{cat_col}' Values in {profile.table_name}",
+                        color_discrete_sequence=["#982b32"],
+                    )
+                    fig_gen.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+                    fig_gen.update_layout(
+                        height=350,
+                        paper_bgcolor="#f7f3e9",
+                        plot_bgcolor="#ffffff",
+                        margin=dict(l=20, r=35, t=50, b=45),
+                        yaxis=dict(autorange="reversed", title="", automargin=True),
+                        xaxis=dict(title="Row Count", range=[0, max_gen * 1.18], automargin=True),
+                    )
+                else:
+                    fig_gen = px.pie(
+                        gen_df,
+                        names=cat_col,
+                        values="cnt",
+                        hole=0.45,
+                        title=f"Distribution of '{cat_col}' in {profile.table_name}",
+                        color_discrete_sequence=EDITORIAL_CATEGORY_PALETTE,
+                    )
+                    fig_gen.update_traces(textposition="inside", textinfo="percent", insidetextorientation="horizontal")
+                    fig_gen.update_layout(
+                        height=350,
+                        paper_bgcolor="#f7f3e9",
+                        margin=dict(l=15, r=15, t=50, b=20),
+                        uniformtext_minsize=10,
+                        uniformtext_mode="hide",
+                    )
                 apply_editorial_chart_theme(fig_gen)
                 st.plotly_chart(fig_gen, use_container_width=True)
             else:

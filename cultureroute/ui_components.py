@@ -57,13 +57,32 @@ def configure_editorial_plotly_theme() -> None:
 
 def apply_editorial_chart_theme(fig):
     """Explicitly enforce warm-paper light font/hover/axis colors on any Plotly figure."""
+    bg_updates = {}
+    if getattr(fig.layout, "paper_bgcolor", None) is None:
+        bg_updates["paper_bgcolor"] = "#f7f3e9"
+    if getattr(fig.layout, "plot_bgcolor", None) is None:
+        bg_updates["plot_bgcolor"] = "#ffffff"
     fig.update_layout(
         font=dict(color="#292925", family="Trebuchet MS, Segoe UI, sans-serif"),
+        title_font=dict(color="#292925", size=14),
         hoverlabel=dict(bgcolor="#ffffff", bordercolor="#b6afa3", font=dict(color="#292925")),
         legend=dict(font=dict(color="#292925")),
+        **bg_updates,
     )
-    fig.update_xaxes(tickfont=dict(color="#5c5852"), title_font=dict(color="#292925"), gridcolor="#ede8dc", linecolor="#b6afa3")
-    fig.update_yaxes(tickfont=dict(color="#5c5852"), title_font=dict(color="#292925"), gridcolor="#ede8dc", linecolor="#b6afa3")
+    fig.update_xaxes(
+        tickfont=dict(color="#5c5852"),
+        title_font=dict(color="#292925"),
+        gridcolor="#ede8dc",
+        linecolor="#b6afa3",
+        automargin=True,
+    )
+    fig.update_yaxes(
+        tickfont=dict(color="#5c5852"),
+        title_font=dict(color="#292925"),
+        gridcolor="#ede8dc",
+        linecolor="#b6afa3",
+        automargin=True,
+    )
     return fig
 
 
@@ -92,12 +111,27 @@ def inject_editorial_css() -> None:
     st.markdown(_build_editorial_css(is_reduced), unsafe_allow_html=True)
 
 
-@lru_cache(maxsize=2)
 def _build_editorial_css(is_reduced: bool) -> str:
     reduced_motion_css = """
+    html {
+        scroll-behavior: auto !important;
+    }
     *, *:before, *:after {
         transition: none !important;
         animation: none !important;
+    }
+    .cr-nav-link:hover,
+    .cr-nav-link.is-active,
+    .hero-photo:hover,
+    .hero-photo:hover img,
+    .place-card:hover .place-art,
+    .place-card:hover .place-art img,
+    .button:hover,
+    .stButton > button:hover,
+    .stDownloadButton > button:hover,
+    [data-testid="stPills"] button:hover,
+    [data-testid="stSidebarCollapseButton"] button:hover,
+    [data-testid="stExpandSidebarButton"]:hover {
         transform: none !important;
     }
     """ if is_reduced else ""
@@ -1584,10 +1618,36 @@ def _build_editorial_css(is_reduced: bool) -> str:
         }}
     }}
 
+    /* Protect Plotly charts from clipping or global CSS overrides */
+    [data-testid="stPlotlyChart"],
+    [data-testid="stPlotlyChart"] .js-plotly-plot,
+    [data-testid="stPlotlyChart"] .plot-container {{
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow: visible !important;
+    }}
+
+    /* Reduced motion: never apply transform: none to * (which breaks SVG/Plotly transforms) */
     @media (prefers-reduced-motion: reduce) {{
+        html {{
+            scroll-behavior: auto !important;
+        }}
         *, *:before, *:after {{
             transition: none !important;
             animation: none !important;
+        }}
+        .cr-nav-link:hover,
+        .cr-nav-link.is-active,
+        .hero-photo:hover,
+        .hero-photo:hover img,
+        .place-card:hover .place-art,
+        .place-card:hover .place-art img,
+        .button:hover,
+        .stButton > button:hover,
+        .stDownloadButton > button:hover,
+        [data-testid="stPills"] button:hover,
+        [data-testid="stSidebarCollapseButton"] button:hover,
+        [data-testid="stExpandSidebarButton"]:hover {{
             transform: none !important;
         }}
     }}
